@@ -43,9 +43,11 @@ if(where==='mirror'&&S.examined.mirror_uv)return '🪞 镜子背面的刻痕你�
 if(where==='wall'&&S.examined.wall_uv)return '🧱 墙上的荧光契约你已经读过了，线索已记录。';}
 if(where==='bed'&&uv&&!penAvailable()&&S.examined.bed_uv)return '🛏️ 床单上的荧光指印你已经看过了，它们仍指向衣柜。';
 if(where==='mirror'&&!uv&&S.flags['mirv_'+D])return '🪞 镜子里的东西你今天已经看过了。再盯下去只会让它看清你。';
-if(where==='door'&&D<=3&&S.flags['peep_'+D]&&!S.flags.neighborPending&&!neighborAvailable())return '👁 猫眼你今天已经看过了，走廊还是那个样子。别再看了。';
+if(where==='door'&&D<=3&&S.flags['peep_'+D]&&!S.flags.neighborPending&&!neighborAvailable()&&!doorNotePending())return '👁 猫眼你今天已经看过了，走廊还是那个样子。别再看了。';
 if(where==='wardrobe'&&!S.boxOpened&&D>=3&&S.flags['wd_'+D])return '🚪 衣柜深处那只生锈铁盒还在。<br><button onclick="openLock()" class="mt-2 px-3 py-1.5 bg-green-800 rounded">🔓 尝试开锁</button>';
 return null;}
+// 门这份档案（D3 起）还没收走时，不允许用“猫眼今天看过了”把探索挡掉，否则它永远拿不到
+function doorNotePending(){try{var C=CT();if(!C||!C.notes||!Array.isArray(S.flags.notes))return false;var n=C.notes.find(function(x){return x.where==='door';});return !!(n&&S.day>=n.minDay&&!S.flags.notes.includes(n.id));}catch(e){console.error('doorNotePending failed',e);return false;}}
 // 紫光笔是否仍可在床底拿到：Day1 00:00 首次出现；错过后Day2起被塞回床板缝
 function penAvailable(){return !has('紫光验钞笔')&&((S.day===1&&PHASES[S.phaseIdx]===0)||S.day>=2);}
 // 场景被覆盖后，重新补回仍未解决的一次性交互（终极抉择按钮、邻居隔门选项），不额外扣资源
@@ -172,7 +174,7 @@ if(where==='wardrobe'){
 if(S.boxOpened){scene('🚪 衣柜已空，只剩血手印和一张退租单复印件。黄铜钥匙在你兜里发烫。');}
 else if(D>=3){S.flags['wd_'+D]=true;scene('🚪 衣柜深处渗水，衣服后藏着一只 <b>生锈铁盒</b>，4位密码锁。你闻到血腥味。<br><button onclick="openLock()" class="mt-2 px-3 py-1.5 bg-green-800 rounded">🔓 尝试开锁</button>');modSan(-2,'衣柜渗水');}
 else scene('🚪 衣柜里挂着前任的外套，口袋有半张车票：<b>7月1×</b>日，日期被血糊住。后半截也许在手机记录里。');}
-if(where==='door'){if(signPending()){showSign();}else if(!neighborEvent()){S.flags['peep_'+D]=true;openPeephole();}}
+if(where==='door'){if(signPending()){showSign();}else if(!neighborEvent()){S.flags['peep_'+D]=true;openPeephole();}try{collectNote('door');}catch(e){console.error('collectNote(door) failed',e);}}
 else if(where==='hall'||where==='r444'){try{G.Scene&&G.Scene.place(where)}catch(e){console.error('Scene.place failed',e);}}
 else{try{lookExtra(where);collectNote(where);}catch(e){console.error('lookExtra/collectNote failed',e);}}
 if(uv&&!S.over&&Math.random()<0.5)modSan(-1,'紫光灼眼');
