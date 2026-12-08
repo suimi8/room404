@@ -25,6 +25,17 @@ function over(){var s=st();return !!(s&&s.over);}
 function sanity(){var s=st();return s&&typeof s.sanity==='number'?s.sanity:100;}
 function curPhase(){var s=st();if(!s)return 21;var P=G.PHASES||[21,0,3,6];return P[s.phaseIdx];}
 function isOn(){return enabledFlag;}
+/* ---- 难度档演出配置（easy/normal/hard/nightmare）----
+ * evtP：时段事件概率加成；evtN：单时段事件条数上限；extra：额外叠加轮数；
+ * quiet：静默音概率倍率；idle：静默轮询间隔(ms)；expl：探索惊吓概率倍率；
+ * jump：jump 触发概率倍率；aggro：高强度演出层级(0/1/2)。
+ * 难度不再只影响理智数值，而是真正改变恐怖演出密度与强度。 */
+var DFP={
+easy:{evtP:-0.12,evtN:1,extra:0,quiet:0.6,idle:24000,expl:0.6,jump:0.4,aggro:0},
+normal:{evtP:0,evtN:2,extra:0,quiet:1,idle:18000,expl:1,jump:1,aggro:0},
+hard:{evtP:0.12,evtN:3,extra:1,quiet:1.45,idle:13000,expl:1.5,jump:1.8,aggro:1},
+nightmare:{evtP:0.22,evtN:4,extra:2,quiet:1.9,idle:9000,expl:2.1,jump:2.5,aggro:2}};
+function dfp(){var s=null;try{s=st();}catch(e){}return DFP[(s&&s.diff)||'normal']||DFP.normal;}
 /* snd：所有音效统一经此，遵守特效开关；游戏结束后不再出声 */
 function snd(name,a){if(!enabledFlag||over())return;safe(function(){if(typeof G[name]==='function')G[name](a);},'snd:'+name);}
 /* 结局后：停掉全部计时器、清空浮层、撤掉残留动画类 */
@@ -195,7 +206,7 @@ case 'breath':snd('breathSound');edgeFx(2200);break;
 case 'phone':phoneBuzz();break;
 case 'lights':torchFx(Math.random()<0.4&&(p===0||p===3));blackoutFx(380);snd('waterDrip');break;
 default:break;}
-if(sanity()<35)snd('heartbeat',1.5);}
+var AG=dfp().aggro;if(AG>=1&&Math.random()<0.2*AG){edgeFx(1400);if(AG>=2)tearFx();}if(sanity()<35)snd('heartbeat',1.5);}
 
 /* ---- 事件抽取 ---- */
 function flg(k){var s=st();return !!(s&&s.flags&&s.flags[k]);}
@@ -217,7 +228,7 @@ if(s.day<e.minDay||s.day>e.maxDay)continue;
 if(e.phases&&e.phases.indexOf(ph)<0)continue;
 if(e.once&&s.flags&&s.flags['evt_'+e.id])continue;
 if(lastEvtIds.indexOf(e.id)>=0)continue;
-if(e.kind==='abrupt'&&((s.flags&&+s.flags.abruptCount)||0)>=2)continue;
+if(e.kind==='abrupt'&&((s.flags&&+s.flags.abruptCount)||0)>=(2+dfp().aggro))continue;
 if(typeof e.cond==='function'){var ok=false;try{ok=!!e.cond(s);}catch(er){fail('cond:'+e.id,er);ok=false;}if(!ok)continue;}
 if(filter&&!filter(e))continue;
 out.push(e);}
@@ -248,6 +259,7 @@ try{
 var s=st();if(!s||s.over)return;
 var ph=curPhase();
 exploreDone={}; /* 新时段重置探索惊吓计数 */
+var PF=dfp(); /* 当前难度档演出配置 */
 if(calmPhase())return; /* Day3 21:00：纯日常，无异象 */
 var n=0,forced=false;
 if(s.day===1&&ph===3&&!(s.flags&&s.flags.hz_opening)){
@@ -255,11 +267,14 @@ if(s.day===1&&ph===3&&!(s.flags&&s.flags.hz_opening)){
 if(!s.flags)s.flags={};s.flags.hz_opening=true;forced=true;n=1;}
 else{
 var base=ph===3?0.8:ph===0?0.6:ph===21?0.3:0.25;
-var p=Math.min(0.95,base+(100-sanity())/100*0.3);
+var p=Math.min(0.95,base+(100-sanity())/100*0.3+PF.evtP);
 /* 已遵守假规则(只读 S.flags.obeyedFakeRule)：后续夜晚事件概率加成 */
 if(s.day>=3&&ph!==21&&flg('obeyedFakeRule'))p=Math.min(0.95,p+0.12);
 if(Math.random()<p)n=1;
-if(n===1&&s.day>=3&&Math.random()<p*0.4)n=2;}
+if(n===1&&s.day>=3&&Math.random()<p*0.4)n=2;
+/* 难度：easy 单时段最多 1 条；hard/nightmare 允许叠加额外异象 */
+n=Math.min(n,PF.evtN);
+while(PF.extra>0&&n<PF.evtN&&Math.random()<p*0.55)n++;}
 var c=candidates(forced?function(e){return (Math.abs(e.san)||0)<=2;}:null);
 /* 03:00 优先抽取“异化日常物件”(tag:'daily')：有可选项时 80% 只在其中抽 */
 var dailyPool=null;
@@ -274,7 +289,9 @@ c.splice(c.indexOf(e),1);
 /* 同一时段最多抽一条突发惊吓，避免两条同时触发突破整局2次上限 */
 if(e.kind==='abrupt')c=c.filter(function(x){return x.kind!=='abrupt';});}
 if(n===0&&ph===3&&sanity()<50)laterCtx(function(){snd('footsteps',4);},900);
-if(s.day>=4&&sanity()<30&&Math.random()<0.35)laterCtx(function(){jump();},3200);
+if(s.day>=4&&sanity()<30&&Math.random()<0.35*PF.jump)laterCtx(function(){jump();},3200);
+/* 高难度：深夜追加一次高强度演出链 */
+if(PF.aggro>=1&&ph===3&&Math.random()<0.18*PF.aggro){laterCtx(function(){jump();},2600);laterCtx(function(){blackout(520);},3500);laterCtx(function(){shakeScreen();},4400);}
 }catch(e){fail('onPhase',e);}}
 
 var EXPLORE={
@@ -293,7 +310,7 @@ var arr=EXPLORE[where];if(!arr)return;
 /* 每阶段每地点各自计数：每个 day-phase-where 最多一次 */
 var key=s.day+'-'+curPhase()+'-'+where;
 if(exploreDone[key])return;
-var p=0.05+(100-sanity())/100*0.25+(curPhase()===3||curPhase()===0?0.05:0);
+var p=(0.05+(100-sanity())/100*0.25+(curPhase()===3||curPhase()===0?0.05:0))*dfp().expl;
 if(Math.random()>=p)return;
 exploreDone[key]=true;
 var it=pick(arr);
@@ -311,7 +328,7 @@ if(modalOpen())return; /* 玩家处于模态/锁弹窗时不触发 */
 if(calmPhase())return; /* Day3 21:00：长静默，onQuiet 静音 */
 var sa=sanity();
 var ph=curPhase();
-var p=0.08+(100-sa)/100*0.25+((ph===0||ph===3)?0.08:0);
+var p=(0.08+(100-sa)/100*0.25+((ph===0||ph===3)?0.08:0))*dfp().quiet;
 if(Math.random()>=p)return;
 var r=Math.random();
 if(r<0.22)snd('waterDrip');
@@ -323,7 +340,10 @@ else if(sa<45)torchFx(Math.random()<0.25);
 else snd('lowRumble');
 }catch(e){fail('onQuiet',e);}}
 
-function reset(){clearAll();cleaned=false;lastEvtIds=[];exploreDone={};lastFlash=lastJump=lastBlack=lastWeak=0;}
+function scheduleIdle(){
+if(idleTimer){clearTimeout(idleTimer);idleTimer=null;}
+idleTimer=setTimeout(function(){safe(onQuiet,'idle');scheduleIdle();},dfp().idle);}
+function reset(){clearAll();cleaned=false;lastEvtIds=[];exploreDone={};lastFlash=lastJump=lastBlack=lastWeak=0;scheduleIdle();}
 
 function init(){
 try{
@@ -336,12 +356,12 @@ d.body.classList.toggle('hz-off',!enabledFlag);
 cleaned=false;
 if(!inited){
 inited=true;
-idleTimer=setInterval(function(){safe(onQuiet,'idle');},18000);
+scheduleIdle();
 }
 }catch(e){fail('init',e);}}
 
 var Horror={
-init:init,onPhase:onPhase,onExplore:onExplore,onQuiet:onQuiet,
+init:init,onPhase:onPhase,onExplore:onExplore,onQuiet:onQuiet,refresh:scheduleIdle,
 jump:jump,whisper:whisper,flash:flash,blackout:blackout,shakeScreen:shakeScreen,mirrorFace:mirrorFace,phoneBuzz:phoneBuzz,
 weak:weak,reset:reset,stop:clearAll};
 Object.defineProperty(Horror,'enabled',{enumerable:true,configurable:true,

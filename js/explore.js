@@ -262,7 +262,7 @@ const nt=C.notes.find(x=>x.where===where&&S.day>=x.minDay&&!S.flags.notes.includ
 if(!nt)return;
 S.flags.notes.push(nt.id);
 sceneAppend('<div class="mt-2 text-purple-300">📓 你发现了一份遗留档案：《'+nt.title+'》（已收入“档案”标签）</div>');
-log('📓 获得档案：'+nt.title);ding();save(true);}
+log('📓 获得档案：'+nt.title);try{renderNotes();}catch(e){console.error('renderNotes failed',e);}ding();save(true);}
 function renderNotes(){
 const C=CT(),list=document.getElementById('notesList'),prog=document.getElementById('notesProg');
 if(!list||!prog)return;

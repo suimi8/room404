@@ -53,7 +53,7 @@ function hideModal(id){document.getElementById(id).classList.add('hidden');}
 (function(){
 if(typeof renderTop!=='function')return;
 const _rt=renderTop;
-renderTop=function(){const r=_rt.apply(this,arguments);try{renderGoal();}catch(e){console.error('renderGoal failed',e);}return r;};
+renderTop=function(){const r=_rt.apply(this,arguments);try{renderGoal();}catch(e){console.error('renderGoal failed',e);}try{renderNotes();}catch(e){console.error('renderNotes failed',e);}return r;};
 })();
 
 function hasSave(){try{return !!localStorage.getItem(saveKey());}catch(e){console.error(e);return false;}}
@@ -74,7 +74,7 @@ if(hasSave()){
 gameConfirm('已有一份存档。<br><b class="blood">开始新游戏会覆盖它，旧的进度将无法找回。</b><br>确定要重新签署合同吗？',()=>{hideModal('rulesModal');startNew(diff);},{yes:'覆盖并重新开始',no:'保留存档'});
 return;}
 hideModal('rulesModal');startNew(diff);});
-function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';S.dials=[0,0,0,0];dialPaint();enterGame();renderTop();renderChat();renderContract();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
+function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}S.dials=[0,0,0,0];dialPaint();enterGame();renderTop();renderChat();renderContract();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
 const _go=()=>{try{G.Scene&&G.Scene.onPhase()}catch(e){console.error(e);}};
 try{if(G.Story)G.Story.prologue(_go);else _go();}catch(e){console.error('Story.prologue failed',e);_go();}}
 document.getElementById('btnLoad').onclick=()=>{
@@ -83,7 +83,7 @@ warnFirst(doLoad);};
 function doLoad(){
 const s=load();
 if(!s){toast('没有存档，先签署合同吧。');return;}
-initAudio();S=s;
+initAudio();S=s;try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}
 try{const c=loadCheckpoint();if(!c||s.day>c.day)saveCheckpoint();}catch(e){console.error(e);}
 dialPaint();enterGame();
 scene(STORY[S.day+'-'+PHASES[S.phaseIdx]]||'噩梦继续…');
@@ -98,7 +98,7 @@ document.getElementById('btnHelp').onclick=()=>document.getElementById('helpBox'
 function retryFromCheckpoint(){
 const s=loadCheckpoint();
 if(!s){toast('没有可用的检查点。');return;}
-initAudio();S=s;dialPaint();enterGame();
+initAudio();S=s;try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}dialPaint();enterGame();
 scene(STORY[S.day+'-'+PHASES[S.phaseIdx]]||'时间退回了清晨…');
 renderTop();renderChat();renderContract();
 log('🌅 时间退回了 '+fmtT()+'。');
