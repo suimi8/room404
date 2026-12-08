@@ -85,7 +85,7 @@ const ENDING_SFX={1:function(){scare();},3:function(){ding();},4:function(){ding
 function ending(n,opts){
 opts=opts||{};
 if(!S||S.over)return;S.over=true;
-if(!opts.debug){try{localStorage.removeItem(SAVE_KEY);}catch(e){console.error('clear save failed',e);}}
+if(!opts.debug){try{localStorage.removeItem(saveKey());}catch(e){console.error('clear save failed',e);}}
 stopHeart();
 const m=document.getElementById('endingModal'),c=document.getElementById('endingCard');
 m.classList.remove('hidden');

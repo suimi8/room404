@@ -238,8 +238,9 @@ var ENDS={
 var NAMES=(window.G&&G.ENDING_NAMES)||{1:'违约代价',2:'完美租客',3:'连夜逃离',4:'真相大白',5:'替身',6:'邻居',7:'镜中人',8:'血指印',9:'金牌中介',10:'灰烬',11:'安魂',12:'疯语'}; // 唯一来源：data.js 的 ENDING_NAMES
 function addEndings(){try{if(G.ENDINGS){for(var k in ENDS)G.ENDINGS[k]=ENDS[k];}}catch(e){console.error('addEndings failed',e);}}
 addEndings();
-function got(){try{return JSON.parse(localStorage.getItem('room404_endings'))||[];}catch(e){console.error('read endings failed',e);return [];}}
-function recordEnding(n){try{var a=got();if(a.indexOf(n)<0){a.push(n);localStorage.setItem('room404_endings',JSON.stringify(a));}}catch(e){console.error('recordEnding failed',e);}}
+function endingsKey(){return (window.G&&G.Player)?G.Player.key('endings'):'room404_endings_default';}
+function got(){try{return JSON.parse(localStorage.getItem(endingsKey()))||[];}catch(e){console.error('read endings failed',e);return [];}}
+function recordEnding(n){try{var a=got();if(a.indexOf(n)<0){a.push(n);localStorage.setItem(endingsKey(),JSON.stringify(a));}}catch(e){console.error('recordEnding failed',e);}}
 function paintGallery(){
 try{
 var box=document.getElementById('endingGallery');

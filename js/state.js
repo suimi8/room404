@@ -10,6 +10,10 @@ G.S=null;
 Object.defineProperty(window,'S',{configurable:true,get(){return G.S;},set(v){G.S=v;}});
 const SAVE_KEY='room404_save';
 const CHECKPOINT_KEY='room404_checkpoint';
+/* 玩家维度：存档键带上玩家 ID，同一台电脑换人玩进度互不干扰。
+ * 无玩家系统时回退到旧的固定键，保证旧存档仍可读取。 */
+function saveKey(){return (window.G&&G.Player)?G.Player.key('save'):SAVE_KEY;}
+function checkpointKey(){return (window.G&&G.Player)?G.Player.key('checkpoint'):CHECKPOINT_KEY;}
 const SAVE_VERSION=2;
 const LOG_MAX=100;
 const DIFFS=['easy','normal','hard','nightmare'];
@@ -46,16 +50,16 @@ return s;}
 /* save(silent)：silent 为真时不写日志（自动存档用）；未传参（如每日06:00）则显示日志 */
 function save(silent){
 if(!S||S.over)return false;
-try{localStorage.setItem(SAVE_KEY,JSON.stringify(S));}catch(e){console.error('save failed',e);if(!silent)log('⚠ 无法写入存档（浏览器禁用了本地存储）');return false;}
+try{localStorage.setItem(saveKey(),JSON.stringify(S));}catch(e){console.error('save failed',e);if(!silent)log('⚠ 无法写入存档（浏览器禁用了本地存储）');return false;}
 if(!silent)log('💾 已自动存档 Day'+S.day);
 return true;}
-function load(){try{const raw=localStorage.getItem(SAVE_KEY);if(!raw)return null;const s=JSON.parse(raw);return isObj(s)?migrate(s):null;}catch(e){console.error('load failed',e);return null}}
+function load(){try{const raw=localStorage.getItem(saveKey());if(!raw)return null;const s=JSON.parse(raw);return isObj(s)?migrate(s):null;}catch(e){console.error('load failed',e);return null}}
 /* 检查点存档：每日 06:00 自动存档时额外写入一份副本。结局触发后主存档会被删除，
  * 但检查点保留，供“回到当天清晨”的重试入口使用（调试结局不写入） */
-function saveCheckpoint(){if(!S)return false;try{localStorage.setItem(CHECKPOINT_KEY,JSON.stringify(S));return true;}catch(e){console.error('checkpoint save failed',e);return false;}}
-function loadCheckpoint(){try{const raw=localStorage.getItem(CHECKPOINT_KEY);if(!raw)return null;const s=JSON.parse(raw);return isObj(s)?migrate(s):null;}catch(e){console.error('checkpoint load failed',e);return null}}
-function hasCheckpoint(){try{return !!localStorage.getItem(CHECKPOINT_KEY);}catch(e){console.error(e);return false;}}
-function clearCheckpoint(){try{localStorage.removeItem(CHECKPOINT_KEY);}catch(e){console.error(e);}}
+function saveCheckpoint(){if(!S)return false;try{localStorage.setItem(checkpointKey(),JSON.stringify(S));return true;}catch(e){console.error('checkpoint save failed',e);return false;}}
+function loadCheckpoint(){try{const raw=localStorage.getItem(checkpointKey());if(!raw)return null;const s=JSON.parse(raw);return isObj(s)?migrate(s):null;}catch(e){console.error('checkpoint load failed',e);return null}}
+function hasCheckpoint(){try{return !!localStorage.getItem(checkpointKey());}catch(e){console.error(e);return false;}}
+function clearCheckpoint(){try{localStorage.removeItem(checkpointKey());}catch(e){console.error(e);}}
 function has(i){return !!S&&S.inv.includes(i)}
 function addItem(i){if(!has(i)){S.inv.push(i);renderInv();ding();log('🎒 获得道具【'+i+'】');try{if(G.voiceText)setTimeout(function(){G.voiceText('找到了'+i,0.9);},250);}catch(e){}save(true);}}
 function addClue(id,txt){if(!S.clues.includes(id)){S.clues.push(id);renderClueCnt();log('🔦 <span class="neon-purple">紫光线索'+S.clues.length+'/5：'+txt+'</span>');buzz();try{if(G.voiceText)setTimeout(function(){G.voiceText('发现线索：'+txt,0.9);},250);}catch(e){}if(S.clues.length>=5)log('✨ 集齐5条隐藏线索！真相拼图完整——别忘了黎明前发证据。');renderContract();save(true);}}

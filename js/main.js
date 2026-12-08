@@ -56,7 +56,7 @@ const _rt=renderTop;
 renderTop=function(){const r=_rt.apply(this,arguments);try{renderGoal();}catch(e){console.error('renderGoal failed',e);}return r;};
 })();
 
-function hasSave(){try{return !!localStorage.getItem(SAVE_KEY);}catch(e){console.error(e);return false;}}
+function hasSave(){try{return !!localStorage.getItem(saveKey());}catch(e){console.error(e);return false;}}
 /* 恐怖内容提醒：开始/读档前先确认；弹窗内可直接开关声音（与右上角 🔊 共用同一静音状态） */
 function warnFirst(cb){
 const m=document.getElementById('warnModal');if(!m){cb();return;}
@@ -126,6 +126,51 @@ if(which==='notes'){renderNotes();const n=document.getElementById('notesPane');i
 document.getElementById('btnBreath').onclick=()=>{if(S)holdBreath();};
 document.getElementById('btnLookContract').onclick=()=>{clickS();showPane('contract');};
 Object.assign(G,{setPhone,showPane});
+
+/* ---- 玩家档案面板：切换 / 新建 / 删除玩家，进度各自独立 ---- */
+(function(){
+var P=window.G&&G.Player;
+var sel=document.getElementById('playerSel');
+var nm=document.getElementById('playerName');
+var add=document.getElementById('btnPlayerAdd');
+var del=document.getElementById('btnPlayerDel');
+if(!P||!sel)return;
+function esc(s){return String(s).replace(/&/g,String.fromCharCode(38)).replace(/</g,String.fromCharCode(60)).replace(/>/g,String.fromCharCode(62)).replace(/"/g,String.fromCharCode(34)).replace(/'/g,String.fromCharCode(39));}
+function hasSaveOf(id){try{return !!window.localStorage.getItem('room404_save_'+id);}catch(e){return false;}}
+function paint(){
+var a=P.list(),c=P.current();
+var h='';
+for(var i=0;i<a.length;i++)h+='<option value="'+a[i].id+'"'+(c&&c.id===a[i].id?' selected':'')+'>'+esc(a[i].name)+(hasSaveOf(a[i].id)?'（有存档）':'')+'</option>';
+sel.innerHTML=h;
+var load=document.getElementById('btnLoad');
+if(load&&c)load.textContent=hasSaveOf(c.id)?'🌙 继续噩梦（读取存档）':'🌙 继续噩梦（该玩家暂无存档）';
+/* 顶栏也显示当前玩家，避免玩到一半换人 */
+try{
+var bar=document.querySelector('#gameScreen .sticky');
+if(bar){
+var tag=document.getElementById('stPlayer');
+if(!tag){tag=document.createElement('span');tag.id='stPlayer';tag.className='text-xs text-neutral-500';bar.insertBefore(tag,bar.firstChild);}
+tag.textContent='👤 '+(c?c.name:'—');
+}
+}catch(e){}
+}
+P.ensure();paint();
+sel.onchange=function(){if(P.select(sel.value)){paint();toast('已切换玩家：'+P.current().name);}};
+add.onclick=function(){
+var v=(nm.value||'').trim();
+if(!v){toast('先给新玩家起个名字');return;}
+P.create(v);nm.value='';paint();toast('已新建玩家：'+P.current().name);
+};
+del.onclick=function(){
+var c=P.current();if(!c)return;
+gameConfirm('删除玩家 <b>'+esc(c.name)+'</b>？<br>该玩家的存档、检查点与结局图鉴会被<b class="blood">永久删除</b>，无法找回。',function(){
+P.remove(c.id);P.ensure();paint();toast('已删除该玩家');
+},{yes:'永久删除',no:'取消'});
+};
+var back=document.getElementById('btnTitle');
+if(back)back.addEventListener('click',function(){setTimeout(paint,60);});
+window.G.paintPlayers=paint;
+})();
 document.querySelectorAll('.cbtn').forEach(b=>b.onclick=()=>{clickS();ding();S.contact=b.dataset.c;renderChat();});
 // 热点：鼠标/触屏点击 + 键盘（Enter/空格）
 [['hot-bed','bed'],['hot-wardrobe','wardrobe'],['hot-ac','ac'],['hot-mirror','mirror'],['hot-desk','desk'],['hot-door','door'],['hot-wall','wall'],['hot-hall','hall'],['hot-r444','r444']].forEach(([id,w])=>{
