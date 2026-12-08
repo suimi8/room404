@@ -14,6 +14,7 @@ html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC","PingFang 
 .toast-item{background:rgba(20,16,20,.95);border:1px solid #5a2a2a;color:#e5d5d5;font-size:.8rem;padding:.45rem .9rem;border-radius:.4rem;box-shadow:0 0 18px rgba(120,0,0,.35);transition:opacity .4s}
 #peepEmoji{width:150px;height:240px;font-size:0;line-height:0;color:transparent;text-shadow:none;background:no-repeat center/contain url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'><path fill='black' d='M50 6c-9 0-16 7-16 17 0 8 4 14 9 17-14 3-24 12-24 28v38c0 4 3 6 6 6h2v42h9V112h6v42h9V112h6v42h9v-42h2c3 0 6-2 6-6V85c0-16-10-25-24-28 5-3 9-9 9-17 0-10-7-17-16-17z' transform='translate(0 0) scale(.95 .98) translate(2.5 0)'/></svg>");filter:drop-shadow(0 0 6px rgba(160,255,190,.35))}
 </style>
+<link rel="stylesheet" href="css/tailwind.css">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <!-- 预加载热点基础图（已压缩到约 40KB/张），点热点时几乎无等待 -->
 <link rel="preload" as="image" href="assets/scene/bed.webp">
@@ -114,7 +115,7 @@ html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC","PingFang 
 <div class="p-3 bg-[#0d0d10] flex flex-col min-h-0 overflow-hidden">
 <div class="text-xs tracking-widest text-neutral-500 shrink-0">📜 入住守则 · 📓 档案 · 📝 日志</div>
 <!-- PHONE：右下角浮窗，有新消息时自动弹出并震动，可点击收起 -->
-<button id="phoneFab" aria-label="打开手机" class="fixed bottom-3 right-3 z-[54] w-14 h-14 rounded-full bg-neutral-900 border border-neutral-600 text-2xl shadow-lg">📱<span id="phoneBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">!</span></button>
+<button id="phoneFab" aria-label="打开手机" class="fixed bottom-3 right-3 z-[54] w-14 h-14 rounded-full bg-neutral-900 border border-neutral-600 text-2xl shadow-lg" style="position:fixed;right:12px;bottom:12px;z-index:54;width:56px;height:56px;border-radius:9999px;background:#111;border:1px solid #555;color:#ddd;font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.8)">📱<span id="phoneBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">!</span></button>
 <style>
 /* 关键布局不依赖 Tailwind CDN：CDN 不可用或未加载时，手机浮窗与配图框仍按下面显示 */
 #phonePane{position:fixed;right:12px;bottom:12px;z-index:55;width:min(430px,95vw);height:min(700px,88vh);background:#04070a;border:2px solid #4a4a4a;border-radius:20px;box-shadow:0 14px 50px rgba(0,0,0,.9);overflow:hidden}
@@ -124,17 +125,17 @@ html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC","PingFang 
 #sceneImg{display:none}
 #sceneImg:not(.hidden){display:block!important;height:28%;min-height:150px;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#000;border:1px solid #333;border-radius:8px;overflow:hidden}
 </style>
-<div id="phonePane" class="hidden fixed bottom-3 right-3 z-[55] w-[400px] max-w-[96vw] h-[680px] max-h-[88vh] flex flex-col rounded-[28px] border-[6px] border-neutral-700 bg-black shadow-2xl overflow-hidden">
-<div class="bg-neutral-900 px-3 py-2 text-xs flex justify-between"><span>微信 · 深夜模式</span><span class="flex items-center gap-2"><span id="phoneClock" class="text-green-300">21:00</span><button id="phoneClose" aria-label="收起手机" class="px-1.5 rounded bg-neutral-700 hover:bg-neutral-600">✕</button></span></div>
-<div class="flex text-xs border-b border-neutral-800 bg-black">
+<div id="phonePane" class="hidden" style="position:fixed;right:12px;bottom:12px;z-index:55;width:min(430px,95vw);height:min(700px,88vh);display:flex;flex-direction:column;background:#04070a;border:2px solid #4a4a4a;border-radius:20px;overflow:hidden;box-shadow:0 14px 50px rgba(0,0,0,.9)">
+<div class="bg-neutral-900 px-3 py-2 text-xs flex justify-between" style="background:#171717;padding:8px 12px;font-size:12px;display:flex;justify-content:space-between"><span>微信 · 深夜模式</span><span class="flex items-center gap-2"><span id="phoneClock" class="text-green-300">21:00</span><button id="phoneClose" aria-label="收起手机" class="px-1.5 rounded bg-neutral-700 hover:bg-neutral-600">✕</button></span></div>
+<div class="flex text-xs border-b border-neutral-800 bg-black" style="display:flex;font-size:12px;border-bottom:1px solid #262626;background:#000">
 <button data-c="landlord" class="cbtn flex-1 py-1.5 bg-neutral-800">房东</button>
 <button data-c="agent" class="cbtn flex-1 py-1.5">中介小陈</button>
 <button data-c="delivery" class="cbtn flex-1 py-1.5">外卖员</button>
 <button data-c="neighbor" class="cbtn flex-1 py-1.5">404邻居?</button>
 <button data-c="diary" id="cbtnDiary" class="cbtn flex-1 py-1.5 hidden">备忘录</button>
 </div>
-<div id="chatBox" class="flex-1 min-h-0 overflow-y-auto scrollthin p-2 space-y-2 bg-[#0a0f0d]"></div>
-<div id="choiceBox" class="p-2 space-y-1 bg-black border-t border-neutral-800 max-h-[38%] overflow-y-auto scrollthin"></div>
+<div id="chatBox" class="flex-1 min-h-0 overflow-y-auto scrollthin p-2 space-y-2 bg-[#0a0f0d]" style="flex:1 1 auto;min-height:0;overflow-y:auto;padding:8px;background:#0a0f0d"></div>
+<div id="choiceBox" class="p-2 space-y-1 bg-black border-t border-neutral-800 max-h-[38%] overflow-y-auto scrollthin" style="padding:8px;background:#000;border-top:1px solid #262626;max-height:38%;overflow-y:auto"></div>
 </div>
 <!-- CONTRACT -->
 <div id="contractPane" class="mt-2 flex-1 basis-0 min-h-0 border border-yellow-900/60 rounded overflow-y-auto scrollthin">
