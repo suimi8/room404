@@ -29,7 +29,10 @@ if(S.over)return;
 renderContract();
 renderChat();}
 function renderChat(){
+if(!S||!S.contact){console.error('renderChat: 没有进行中的存档');return;}
+if(typeof CHATS==='undefined'){console.error('renderChat: CHATS 未定义（data.js 未加载）');return;}
 const c=S.contact,box=document.getElementById('chatBox'),ch=document.getElementById('choiceBox');
+if(!box||!ch){console.error('renderChat: chatBox/choiceBox 不存在');return;}
 box.innerHTML='';ch.innerHTML='';
 S.chat=S.chat||{};if(CHATS[c]&&typeof S.chat[c]!=='number')S.chat[c]=0;
 if(!CHATS[c]||!CHATS[c].length)return;

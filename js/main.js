@@ -74,7 +74,7 @@ if(hasSave()){
 gameConfirm('已有一份存档。<br><b class="blood">开始新游戏会覆盖它，旧的进度将无法找回。</b><br>确定要重新签署合同吗？',()=>{hideModal('rulesModal');startNew(diff);},{yes:'覆盖并重新开始',no:'保留存档'});
 return;}
 hideModal('rulesModal');startNew(diff);});
-function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';S.dials=[0,0,0,0];dialPaint();enterGame();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
+function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';S.dials=[0,0,0,0];dialPaint();enterGame();renderTop();renderChat();renderContract();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
 const _go=()=>{try{G.Scene&&G.Scene.onPhase()}catch(e){console.error(e);}};
 try{if(G.Story)G.Story.prologue(_go);else _go();}catch(e){console.error('Story.prologue failed',e);_go();}}
 document.getElementById('btnLoad').onclick=()=>{
@@ -116,7 +116,7 @@ const p=document.getElementById('phonePane'),f=document.getElementById('phoneFab
 if(!p)return;
 p.classList.toggle('hidden',!open);
 if(f)f.classList.toggle('hidden',!!open);
-if(open){if(b)b.classList.add('hidden');try{renderChat();}catch(e){}}}
+if(open){if(b)b.classList.add('hidden');try{renderChat();}catch(e){console.error('renderChat failed in setPhone',e);}}}
 function showPane(which){
 if(which==='phone'){setPhone(true);return;}
 if(which==='contract'){renderContract();const c=document.getElementById('contractPane');if(c)c.scrollIntoView({block:'nearest'});}
