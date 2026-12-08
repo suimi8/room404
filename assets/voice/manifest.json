@@ -1,0 +1,98 @@
+[
+ {
+  "id": "door_01",
+  "who": "door",
+  "text": "查水表。开一下门。",
+  "file": "assets/voice/door_01.wav"
+ },
+ {
+  "id": "door_02",
+  "who": "door",
+  "text": "快开门，是我，房东。",
+  "file": "assets/voice/door_02.wav"
+ },
+ {
+  "id": "door_03",
+  "who": "door",
+  "text": "你睡了吗？我知道你醒着。",
+  "file": "assets/voice/door_03.wav"
+ },
+ {
+  "id": "door_04",
+  "who": "door",
+  "text": "多亏你按我说的做了。",
+  "file": "assets/voice/door_04.wav"
+ },
+ {
+  "id": "laohe_01",
+  "who": "laohe",
+  "text": "新来的……你睡了吗？我是对门的老何。我有话想对你说。",
+  "file": "assets/voice/laohe_01.wav"
+ },
+ {
+  "id": "laohe_02",
+  "who": "laohe",
+  "text": "这楼里，日子不往前走。我自己也数不清了。",
+  "file": "assets/voice/laohe_02.wav"
+ },
+ {
+  "id": "laohe_03",
+  "who": "laohe",
+  "text": "你要是需要有人带你走另一条路，敲墙三下，我听得见。",
+  "file": "assets/voice/laohe_03.wav"
+ },
+ {
+  "id": "laohe_04",
+  "who": "laohe",
+  "text": "我是第一个。三十年了，门不认我。",
+  "file": "assets/voice/laohe_04.wav"
+ },
+ {
+  "id": "mirror_01",
+  "who": "mirror",
+  "text": "快走。",
+  "file": "assets/voice/mirror_01.wav"
+ },
+ {
+  "id": "mirror_02",
+  "who": "mirror",
+  "text": "谢谢。那你，替我。",
+  "file": "assets/voice/mirror_02.wav"
+ },
+ {
+  "id": "mirror_03",
+  "who": "mirror",
+  "text": "换你进来。",
+  "file": "assets/voice/mirror_03.wav"
+ },
+ {
+  "id": "agent_01",
+  "who": "agent",
+  "text": "签这里就行，别看了，都是格式条款。",
+  "file": "assets/voice/agent_01.wav"
+ },
+ {
+  "id": "agent_02",
+  "who": "agent",
+  "text": "恭喜呀，续约一个月，价格不变。",
+  "file": "assets/voice/agent_02.wav"
+ },
+ {
+  "id": "agent_03",
+  "who": "agent",
+  "text": "听话的租客，我们最疼了。快转正了哦。",
+  "file": "assets/voice/agent_03.wav"
+ },
+ {
+  "id": "ghost_01",
+  "who": "ghost",
+  "text": "他们都说我是失踪。其实我就在你脚下的那一层。",
+  "file": "assets/voice/ghost_01.wav"
+ },
+ {
+  "id": "ghost_02",
+  "who": "ghost",
+  "text": "谢谢你，看见了我们。",
+  "file": "assets/voice/ghost_02.wav"
+ }
+]

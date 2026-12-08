@@ -1,0 +1,1136 @@
+{
+    "searchQuery": {
+        "forceSpecificAssetId": false,
+        "category": [],
+        "assetId": [],
+        "dataType": [
+            "Material"
+        ],
+        "creationMethod": null,
+        "queryString": "grunge",
+        "sort": "Popular",
+        "createdUsingAssetId": null,
+        "basedOnAssetId": null,
+        "variationsOfAssetId": null,
+        "limit": 6,
+        "offset": 0
+    },
+    "numberOfResults": 10,
+    "nextPageHttp": "https://ambientcg.com/api/v2/full_json?type=material&q=grunge&sort=popular&limit=6&offset=6&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "currentPageHttp": "https://ambientcg.com/api/v2/full_json?type=material&q=grunge&sort=popular&limit=6&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "foundAssets": [
+        {
+            "assetId": "WoodSiding008",
+            "releaseDate": "2018-12-12 00:00:00",
+            "earlyReleaseDate": "2018-12-12 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 111082,
+            "downloadCountMonth": 10046,
+            "downloadCountWeek": 3115,
+            "popularityScore": 6.586363176812615,
+            "tags": [
+                "8",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 008",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding008",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_1K-JPG.zip",
+                                    "fileName": "WoodSiding008_1K-JPG.zip",
+                                    "size": 6941998,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_2K-JPG.zip",
+                                    "fileName": "WoodSiding008_2K-JPG.zip",
+                                    "size": 21910270,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_4K-JPG.zip",
+                                    "fileName": "WoodSiding008_4K-JPG.zip",
+                                    "size": 76698883,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_8K-JPG.zip",
+                                    "fileName": "WoodSiding008_8K-JPG.zip",
+                                    "size": 301152436,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_1K-PNG.zip",
+                                    "fileName": "WoodSiding008_1K-PNG.zip",
+                                    "size": 15190147,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_2K-PNG.zip",
+                                    "fileName": "WoodSiding008_2K-PNG.zip",
+                                    "size": 54164495,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_4K-PNG.zip",
+                                    "fileName": "WoodSiding008_4K-PNG.zip",
+                                    "size": 202391763,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding008_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding008_8K-PNG.zip",
+                                    "fileName": "WoodSiding008_8K-PNG.zip",
+                                    "size": 786636098,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Color.jpg?39030&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Displacement.jpg?4738&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_NormalDX.jpg?81381&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Roughness.jpg?11332&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_AmbientOcclusion.jpg?26276&metalness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Metalness.jpg?28691",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Color.jpg?96428,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Displacement.jpg?31841,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_NormalDX.jpg?9607,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Roughness.jpg?68816,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_AmbientOcclusion.jpg?22573,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding008/WoodSiding008_SQ_Metalness.jpg?67677&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion,Metalness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion",
+                "metalness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding008.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding008.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding008.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding008.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding008.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding008.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding008.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding008.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding008.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding008.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding008.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding008.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding008.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding008.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding008.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding008.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding008.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding008.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding008.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding008.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding008.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding008.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding008.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding008.webp"
+            }
+        },
+        {
+            "assetId": "WoodSiding005",
+            "releaseDate": "2018-12-09 00:00:00",
+            "earlyReleaseDate": "2018-12-09 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 94674,
+            "downloadCountMonth": 5110,
+            "downloadCountWeek": 1359,
+            "popularityScore": 5.754837410570983,
+            "tags": [
+                "5",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 005",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding005",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_1K-JPG.zip",
+                                    "fileName": "WoodSiding005_1K-JPG.zip",
+                                    "size": 6602378,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_2K-JPG.zip",
+                                    "fileName": "WoodSiding005_2K-JPG.zip",
+                                    "size": 21017782,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_4K-JPG.zip",
+                                    "fileName": "WoodSiding005_4K-JPG.zip",
+                                    "size": 72969587,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_8K-JPG.zip",
+                                    "fileName": "WoodSiding005_8K-JPG.zip",
+                                    "size": 290638157,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_1K-PNG.zip",
+                                    "fileName": "WoodSiding005_1K-PNG.zip",
+                                    "size": 14920526,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_2K-PNG.zip",
+                                    "fileName": "WoodSiding005_2K-PNG.zip",
+                                    "size": 53705037,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_4K-PNG.zip",
+                                    "fileName": "WoodSiding005_4K-PNG.zip",
+                                    "size": 200884938,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding005_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding005_8K-PNG.zip",
+                                    "fileName": "WoodSiding005_8K-PNG.zip",
+                                    "size": 780031161,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Color.jpg?26045&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Displacement.jpg?96459&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_NormalDX.jpg?80823&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Roughness.jpg?37776&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_AmbientOcclusion.jpg?92840",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Color.jpg?10064,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Displacement.jpg?4310,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_NormalDX.jpg?92031,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_Roughness.jpg?73265,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding005/WoodSiding005_SQ_AmbientOcclusion.jpg?47902&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding005.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding005.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding005.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding005.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding005.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding005.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding005.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding005.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding005.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding005.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding005.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding005.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding005.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding005.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding005.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding005.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding005.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding005.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding005.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding005.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding005.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding005.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding005.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding005.webp"
+            }
+        },
+        {
+            "assetId": "WoodSiding007",
+            "releaseDate": "2018-12-11 00:00:00",
+            "earlyReleaseDate": "2018-12-11 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 64068,
+            "downloadCountMonth": 3694,
+            "downloadCountWeek": 962,
+            "popularityScore": 4.220572394139628,
+            "tags": [
+                "7",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 007",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding007",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_1K-JPG.zip",
+                                    "fileName": "WoodSiding007_1K-JPG.zip",
+                                    "size": 6899550,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_2K-JPG.zip",
+                                    "fileName": "WoodSiding007_2K-JPG.zip",
+                                    "size": 22429579,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_4K-JPG.zip",
+                                    "fileName": "WoodSiding007_4K-JPG.zip",
+                                    "size": 78374958,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_8K-JPG.zip",
+                                    "fileName": "WoodSiding007_8K-JPG.zip",
+                                    "size": 314463409,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_1K-PNG.zip",
+                                    "fileName": "WoodSiding007_1K-PNG.zip",
+                                    "size": 15247170,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_2K-PNG.zip",
+                                    "fileName": "WoodSiding007_2K-PNG.zip",
+                                    "size": 55161800,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_4K-PNG.zip",
+                                    "fileName": "WoodSiding007_4K-PNG.zip",
+                                    "size": 207333966,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding007_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding007_8K-PNG.zip",
+                                    "fileName": "WoodSiding007_8K-PNG.zip",
+                                    "size": 824237805,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Color.jpg?69690&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Displacement.jpg?86971&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_NormalDX.jpg?37290&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Roughness.jpg?84768&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_AmbientOcclusion.jpg?67728",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Color.jpg?28413,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Displacement.jpg?27246,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_NormalDX.jpg?94103,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_Roughness.jpg?91361,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding007/WoodSiding007_SQ_AmbientOcclusion.jpg?50234&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding007.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding007.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding007.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding007.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding007.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding007.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding007.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding007.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding007.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding007.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding007.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding007.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding007.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding007.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding007.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding007.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding007.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding007.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding007.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding007.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding007.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding007.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding007.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding007.webp"
+            }
+        },
+        {
+            "assetId": "WoodSiding006",
+            "releaseDate": "2018-12-10 00:00:00",
+            "earlyReleaseDate": "2018-12-10 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 50785,
+            "downloadCountMonth": 2861,
+            "downloadCountWeek": 667,
+            "popularityScore": 3.5517248639704637,
+            "tags": [
+                "6",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 006",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding006",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_1K-JPG.zip",
+                                    "fileName": "WoodSiding006_1K-JPG.zip",
+                                    "size": 6681781,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_2K-JPG.zip",
+                                    "fileName": "WoodSiding006_2K-JPG.zip",
+                                    "size": 21541325,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_4K-JPG.zip",
+                                    "fileName": "WoodSiding006_4K-JPG.zip",
+                                    "size": 75023295,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_8K-JPG.zip",
+                                    "fileName": "WoodSiding006_8K-JPG.zip",
+                                    "size": 298959041,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_1K-PNG.zip",
+                                    "fileName": "WoodSiding006_1K-PNG.zip",
+                                    "size": 15136229,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_2K-PNG.zip",
+                                    "fileName": "WoodSiding006_2K-PNG.zip",
+                                    "size": 54686473,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_4K-PNG.zip",
+                                    "fileName": "WoodSiding006_4K-PNG.zip",
+                                    "size": 204869392,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding006_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding006_8K-PNG.zip",
+                                    "fileName": "WoodSiding006_8K-PNG.zip",
+                                    "size": 801779671,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Color.jpg?1705&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Displacement.jpg?12230&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_NormalDX.jpg?50897&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Roughness.jpg?43115&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_AmbientOcclusion.jpg?81234",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Color.jpg?31794,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Displacement.jpg?3114,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_NormalDX.jpg?11040,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_Roughness.jpg?86568,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding006/WoodSiding006_SQ_AmbientOcclusion.jpg?71890&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding006.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding006.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding006.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding006.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding006.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding006.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding006.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding006.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding006.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding006.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding006.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding006.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding006.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding006.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding006.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding006.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding006.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding006.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding006.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding006.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding006.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding006.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding006.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding006.webp"
+            }
+        },
+        {
+            "assetId": "WoodSiding001",
+            "releaseDate": "2018-12-05 00:00:00",
+            "earlyReleaseDate": "2018-12-05 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 46632,
+            "downloadCountMonth": 3609,
+            "downloadCountWeek": 935,
+            "popularityScore": 3.337845853064055,
+            "tags": [
+                "1",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 001",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding001",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_1K-JPG.zip",
+                                    "fileName": "WoodSiding001_1K-JPG.zip",
+                                    "size": 7245494,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_2K-JPG.zip",
+                                    "fileName": "WoodSiding001_2K-JPG.zip",
+                                    "size": 24243071,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_4K-JPG.zip",
+                                    "fileName": "WoodSiding001_4K-JPG.zip",
+                                    "size": 85493421,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_8K-JPG.zip",
+                                    "fileName": "WoodSiding001_8K-JPG.zip",
+                                    "size": 324602035,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_1K-PNG.zip",
+                                    "fileName": "WoodSiding001_1K-PNG.zip",
+                                    "size": 15679849,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_2K-PNG.zip",
+                                    "fileName": "WoodSiding001_2K-PNG.zip",
+                                    "size": 57077708,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_4K-PNG.zip",
+                                    "fileName": "WoodSiding001_4K-PNG.zip",
+                                    "size": 214060593,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding001_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding001_8K-PNG.zip",
+                                    "fileName": "WoodSiding001_8K-PNG.zip",
+                                    "size": 813720154,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Color.jpg?75492&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Displacement.jpg?56522&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_NormalDX.jpg?57448&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Roughness.jpg?98844&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_AmbientOcclusion.jpg?55586&metalness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Metalness.jpg?76239",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Color.jpg?46679,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Displacement.jpg?37916,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_NormalDX.jpg?52746,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Roughness.jpg?1966,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_AmbientOcclusion.jpg?38169,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding001/WoodSiding001_SQ_Metalness.jpg?32145&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion,Metalness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion",
+                "metalness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding001.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding001.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding001.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding001.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding001.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding001.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding001.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding001.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding001.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding001.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding001.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding001.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding001.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding001.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding001.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding001.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding001.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding001.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding001.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding001.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding001.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding001.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding001.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding001.webp"
+            }
+        },
+        {
+            "assetId": "WoodSiding003",
+            "releaseDate": "2018-12-07 00:00:00",
+            "earlyReleaseDate": "2018-12-07 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 39001,
+            "downloadCountMonth": 2691,
+            "downloadCountWeek": 640,
+            "popularityScore": 2.9570142931976937,
+            "tags": [
+                "3",
+                "dark",
+                "grunge",
+                "moss",
+                "nails",
+                "planks",
+                "siding",
+                "wall",
+                "wood"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wood Siding 003",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wood Siding",
+            "shortLink": "https://ambientcg.com/a/WoodSiding003",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_1K-JPG.zip",
+                                    "fileName": "WoodSiding003_1K-JPG.zip",
+                                    "size": 7245766,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_2K-JPG.zip",
+                                    "fileName": "WoodSiding003_2K-JPG.zip",
+                                    "size": 23682996,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_4K-JPG.zip",
+                                    "fileName": "WoodSiding003_4K-JPG.zip",
+                                    "size": 82115175,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_8K-JPG.zip",
+                                    "fileName": "WoodSiding003_8K-JPG.zip",
+                                    "size": 325845076,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_1K-PNG.zip",
+                                    "fileName": "WoodSiding003_1K-PNG.zip",
+                                    "size": 15479625,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_2K-PNG.zip",
+                                    "fileName": "WoodSiding003_2K-PNG.zip",
+                                    "size": 56262500,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_4K-PNG.zip",
+                                    "fileName": "WoodSiding003_4K-PNG.zip",
+                                    "size": 211637966,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=WoodSiding003_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=WoodSiding003_8K-PNG.zip",
+                                    "fileName": "WoodSiding003_8K-PNG.zip",
+                                    "size": 839252466,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Color.jpg?71780&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Displacement.jpg?34269&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_NormalDX.jpg?49586&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Roughness.jpg?54238&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_AmbientOcclusion.jpg?35254&metalness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Metalness.jpg?71160",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Color.jpg?63480,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Displacement.jpg?11135,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_NormalDX.jpg?56527,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Roughness.jpg?28691,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_AmbientOcclusion.jpg?37285,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/WoodSiding003/WoodSiding003_SQ_Metalness.jpg?21785&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion,Metalness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion",
+                "metalness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/WoodSiding003.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/WoodSiding003.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/WoodSiding003.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/WoodSiding003.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/WoodSiding003.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/WoodSiding003.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/WoodSiding003.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/WoodSiding003.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/WoodSiding003.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/WoodSiding003.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/WoodSiding003.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/WoodSiding003.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/WoodSiding003.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/WoodSiding003.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodSiding003.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/WoodSiding003.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/WoodSiding003.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/WoodSiding003.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/WoodSiding003.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/WoodSiding003.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/WoodSiding003.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/WoodSiding003.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/WoodSiding003.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/WoodSiding003.webp"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1178 @@
+{
+    "searchQuery": {
+        "forceSpecificAssetId": false,
+        "category": [],
+        "assetId": [],
+        "dataType": [
+            "Material"
+        ],
+        "creationMethod": null,
+        "queryString": "concrete",
+        "sort": "Popular",
+        "createdUsingAssetId": null,
+        "basedOnAssetId": null,
+        "variationsOfAssetId": null,
+        "limit": 6,
+        "offset": 0
+    },
+    "numberOfResults": 67,
+    "nextPageHttp": "https://ambientcg.com/api/v2/full_json?type=material&q=concrete&sort=popular&limit=6&offset=6&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "currentPageHttp": "https://ambientcg.com/api/v2/full_json?type=material&q=concrete&sort=popular&limit=6&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "foundAssets": [
+        {
+            "assetId": "Concrete049",
+            "releaseDate": "2026-11-04 20:00:00",
+            "earlyReleaseDate": "2026-10-10 15:30:00",
+            "dataType": "Material",
+            "creationMethod": "PBRPhotogrammetry",
+            "category": null,
+            "downloadCount": 41248,
+            "downloadCountMonth": 40664,
+            "downloadCountWeek": 6073,
+            "popularityScore": 755.7849869834341,
+            "tags": [
+                "049",
+                "49",
+                "asphalt",
+                "concrete",
+                "concrete049",
+                "pebbles",
+                "stones"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 049",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete049",
+            "dimensionX": 110,
+            "dimensionY": 110,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_1K-JPG.zip",
+                                    "fileName": "Concrete049_1K-JPG.zip",
+                                    "size": 10406004,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_2K-JPG.zip",
+                                    "fileName": "Concrete049_2K-JPG.zip",
+                                    "size": 36432631,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_4K-JPG.zip",
+                                    "fileName": "Concrete049_4K-JPG.zip",
+                                    "size": 131410218,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_8K-JPG.zip",
+                                    "fileName": "Concrete049_8K-JPG.zip",
+                                    "size": 471858618,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_1K-PNG.zip",
+                                    "fileName": "Concrete049_1K-PNG.zip",
+                                    "size": 20841602,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_2K-PNG.zip",
+                                    "fileName": "Concrete049_2K-PNG.zip",
+                                    "size": 77792375,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_4K-PNG.zip",
+                                    "fileName": "Concrete049_4K-PNG.zip",
+                                    "size": 298063378,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete049_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete049_8K-PNG.zip",
+                                    "fileName": "Concrete049_8K-PNG.zip",
+                                    "size": 1153782498,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Color.jpg?42847&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Displacement.jpg?39611&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_NormalDX.jpg?94169&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Roughness.jpg?57624&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_AmbientOcclusion.jpg?67847",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Color.jpg?27848,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Displacement.jpg?30356,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_NormalDX.jpg?5504,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_Roughness.jpg?79831,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete049/Concrete049_SQ_AmbientOcclusion.jpg?46537&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete049.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete049.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete049.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete049.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete049.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete049.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete049.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete049.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete049.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete049.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete049.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete049.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete049.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete049.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete049.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete049.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete049.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete049.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete049.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete049.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete049.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete049.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete049.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete049.webp"
+            }
+        },
+        {
+            "assetId": "Concrete048",
+            "releaseDate": "2025-10-10 13:00:00",
+            "earlyReleaseDate": "2025-09-23 16:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRPhotogrammetry",
+            "category": null,
+            "downloadCount": 81835,
+            "downloadCountMonth": 24805,
+            "downloadCountWeek": 6239,
+            "popularityScore": 51.85946784781134,
+            "tags": [
+                "048",
+                "48",
+                "beige",
+                "clean",
+                "concrete",
+                "floor",
+                "grey",
+                "hard",
+                "indoor",
+                "industrial",
+                "layered",
+                "minimalist",
+                "modern",
+                "outdoor",
+                "smooth",
+                "stone",
+                "subtle",
+                "uniform",
+                "urban"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 048",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete048",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_1K-JPG.zip",
+                                    "fileName": "Concrete048_1K-JPG.zip",
+                                    "size": 7536748,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_2K-JPG.zip",
+                                    "fileName": "Concrete048_2K-JPG.zip",
+                                    "size": 28990525,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_4K-JPG.zip",
+                                    "fileName": "Concrete048_4K-JPG.zip",
+                                    "size": 117441433,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_8K-JPG.zip",
+                                    "fileName": "Concrete048_8K-JPG.zip",
+                                    "size": 444848460,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_1K-PNG.zip",
+                                    "fileName": "Concrete048_1K-PNG.zip",
+                                    "size": 16914694,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_2K-PNG.zip",
+                                    "fileName": "Concrete048_2K-PNG.zip",
+                                    "size": 66152061,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_4K-PNG.zip",
+                                    "fileName": "Concrete048_4K-PNG.zip",
+                                    "size": 263421240,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete048_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete048_8K-PNG.zip",
+                                    "fileName": "Concrete048_8K-PNG.zip",
+                                    "size": 1031397154,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Color.jpg?35675&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Displacement.jpg?47417&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_NormalDX.jpg?48881&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Roughness.jpg?32555&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_AmbientOcclusion.jpg?67836&metalness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Metalness.jpg?12283",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Color.jpg?60575,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Displacement.jpg?34305,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_NormalDX.jpg?99690,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Roughness.jpg?13751,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_AmbientOcclusion.jpg?63223,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete048/Concrete048_SQ_Metalness.jpg?6857&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion,Metalness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion",
+                "metalness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete048.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete048.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete048.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete048.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete048.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete048.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete048.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete048.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete048.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete048.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete048.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete048.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete048.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete048.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete048.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete048.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete048.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete048.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete048.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete048.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete048.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete048.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete048.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete048.webp"
+            }
+        },
+        {
+            "assetId": "Concrete034",
+            "releaseDate": "2020-11-01 00:00:00",
+            "earlyReleaseDate": "2020-11-01 00:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRApproximated",
+            "category": null,
+            "downloadCount": 602202,
+            "downloadCountMonth": 93164,
+            "downloadCountWeek": 26204,
+            "popularityScore": 44.01933926671681,
+            "tags": [
+                "34",
+                "concrete",
+                "grey",
+                "light",
+                "plaster",
+                "smooth"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 034",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete034",
+            "dimensionX": 110,
+            "dimensionY": 55,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+                                    "fileName": "Concrete034_1K-JPG.zip",
+                                    "size": 3657575,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_2K-JPG.zip",
+                                    "fileName": "Concrete034_2K-JPG.zip",
+                                    "size": 10598720,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_4K-JPG.zip",
+                                    "fileName": "Concrete034_4K-JPG.zip",
+                                    "size": 39352652,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_8K-JPG.zip",
+                                    "fileName": "Concrete034_8K-JPG.zip",
+                                    "size": 170138366,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_12K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_12K-JPG.zip",
+                                    "fileName": "Concrete034_12K-JPG.zip",
+                                    "size": 414302144,
+                                    "filetype": "zip",
+                                    "attribute": "12K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_16K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_16K-JPG.zip",
+                                    "fileName": "Concrete034_16K-JPG.zip",
+                                    "size": 802721807,
+                                    "filetype": "zip",
+                                    "attribute": "16K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_1K-PNG.zip",
+                                    "fileName": "Concrete034_1K-PNG.zip",
+                                    "size": 8081290,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_2K-PNG.zip",
+                                    "fileName": "Concrete034_2K-PNG.zip",
+                                    "size": 28322068,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_4K-PNG.zip",
+                                    "fileName": "Concrete034_4K-PNG.zip",
+                                    "size": 111926466,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_8K-PNG.zip",
+                                    "fileName": "Concrete034_8K-PNG.zip",
+                                    "size": 458863166,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_12K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_12K-PNG.zip",
+                                    "fileName": "Concrete034_12K-PNG.zip",
+                                    "size": 1042511522,
+                                    "filetype": "zip",
+                                    "attribute": "12K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete034_16K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete034_16K-PNG.zip",
+                                    "fileName": "Concrete034_16K-PNG.zip",
+                                    "size": 431185761,
+                                    "filetype": "zip",
+                                    "attribute": "16K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Color.jpg?32915&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Displacement.jpg?56230&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_NormalDX.jpg?49379&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Roughness.jpg?20786",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Color.jpg?98383,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Displacement.jpg?16753,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_NormalDX.jpg?49555,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete034/Concrete034_SQ_Roughness.jpg?95936&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete034.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete034.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete034.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete034.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete034.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete034.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete034.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete034.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete034.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete034.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete034.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete034.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete034.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete034.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete034.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete034.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete034.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete034.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete034.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete034.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete034.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete034.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete034.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete034.webp"
+            }
+        },
+        {
+            "assetId": "Concrete047A",
+            "releaseDate": "2025-10-09 13:00:00",
+            "earlyReleaseDate": "2025-09-23 16:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRPhotogrammetry",
+            "category": null,
+            "downloadCount": 55370,
+            "downloadCountMonth": 12697,
+            "downloadCountWeek": 3638,
+            "popularityScore": 35.305954397814965,
+            "tags": [
+                "047",
+                "47",
+                "beige",
+                "clean",
+                "concrete",
+                "construction",
+                "durable",
+                "floor",
+                "grey",
+                "industrial",
+                "layered",
+                "minimalist",
+                "modern",
+                "neutral",
+                "outdoor",
+                "pavement",
+                "rough",
+                "solid",
+                "stone",
+                "urban"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 047 A",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete047A",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_1K-JPG.zip",
+                                    "fileName": "Concrete047A_1K-JPG.zip",
+                                    "size": 8614118,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_2K-JPG.zip",
+                                    "fileName": "Concrete047A_2K-JPG.zip",
+                                    "size": 32918448,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_4K-JPG.zip",
+                                    "fileName": "Concrete047A_4K-JPG.zip",
+                                    "size": 124769608,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_8K-JPG.zip",
+                                    "fileName": "Concrete047A_8K-JPG.zip",
+                                    "size": 427467459,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_1K-PNG.zip",
+                                    "fileName": "Concrete047A_1K-PNG.zip",
+                                    "size": 18151324,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_2K-PNG.zip",
+                                    "fileName": "Concrete047A_2K-PNG.zip",
+                                    "size": 69893946,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_4K-PNG.zip",
+                                    "fileName": "Concrete047A_4K-PNG.zip",
+                                    "size": 271934860,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete047A_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete047A_8K-PNG.zip",
+                                    "fileName": "Concrete047A_8K-PNG.zip",
+                                    "size": 1033558405,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Color.jpg?25389&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Displacement.jpg?5125&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_NormalDX.jpg?31705&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Roughness.jpg?41667&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_AmbientOcclusion.jpg?50934",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Color.jpg?83049,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Displacement.jpg?67840,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_NormalDX.jpg?51465,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_Roughness.jpg?73846,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete047A/Concrete047A_SQ_AmbientOcclusion.jpg?64199&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete047A.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete047A.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete047A.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete047A.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete047A.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete047A.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete047A.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete047A.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete047A.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete047A.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete047A.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete047A.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete047A.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete047A.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete047A.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete047A.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete047A.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete047A.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete047A.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete047A.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete047A.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete047A.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete047A.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete047A.webp"
+            }
+        },
+        {
+            "assetId": "Concrete046",
+            "releaseDate": "2024-04-25 12:00:00",
+            "earlyReleaseDate": "2024-04-21 10:20:00",
+            "dataType": "Material",
+            "creationMethod": "PBRApproximated",
+            "category": null,
+            "downloadCount": 130509,
+            "downloadCountMonth": 16350,
+            "downloadCountWeek": 4311,
+            "popularityScore": 29.029015648916662,
+            "tags": [
+                "46",
+                "concrete",
+                "gray",
+                "grey",
+                "plain",
+                "smooth",
+                "wall",
+                "white"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 046",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete046",
+            "dimensionX": 240,
+            "dimensionY": 240,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_1K-JPG.zip",
+                                    "fileName": "Concrete046_1K-JPG.zip",
+                                    "size": 5989511,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_2K-JPG.zip",
+                                    "fileName": "Concrete046_2K-JPG.zip",
+                                    "size": 23194538,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_4K-JPG.zip",
+                                    "fileName": "Concrete046_4K-JPG.zip",
+                                    "size": 99777686,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_8K-JPG.zip",
+                                    "fileName": "Concrete046_8K-JPG.zip",
+                                    "size": 446085223,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_1K-PNG.zip",
+                                    "fileName": "Concrete046_1K-PNG.zip",
+                                    "size": 15533155,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_2K-PNG.zip",
+                                    "fileName": "Concrete046_2K-PNG.zip",
+                                    "size": 59708442,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_4K-PNG.zip",
+                                    "fileName": "Concrete046_4K-PNG.zip",
+                                    "size": 241619299,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete046_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete046_8K-PNG.zip",
+                                    "fileName": "Concrete046_8K-PNG.zip",
+                                    "size": 991670016,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Color.jpg?96485&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Displacement.jpg?77853&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_NormalDX.jpg?51900&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Roughness.jpg?20323",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Color.jpg?17581,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Displacement.jpg?27734,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_NormalDX.jpg?56530,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete046/Concrete046_SQ_Roughness.jpg?1997&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete046.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete046.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete046.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete046.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete046.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete046.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete046.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete046.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete046.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete046.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete046.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete046.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete046.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete046.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete046.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete046.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete046.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete046.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete046.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete046.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete046.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete046.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete046.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete046.webp"
+            }
+        },
+        {
+            "assetId": "Concrete042A",
+            "releaseDate": "2023-04-05 11:00:00",
+            "earlyReleaseDate": "2023-03-25 12:00:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 175894,
+            "downloadCountMonth": 13450,
+            "downloadCountWeek": 4014,
+            "popularityScore": 25.29276243103462,
+            "tags": [
+                "42",
+                "concrete",
+                "smooth"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Concrete 042 A",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Concrete",
+            "shortLink": "https://ambientcg.com/a/Concrete042A",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_1K-JPG.zip",
+                                    "fileName": "Concrete042A_1K-JPG.zip",
+                                    "size": 7136271,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_2K-JPG.zip",
+                                    "fileName": "Concrete042A_2K-JPG.zip",
+                                    "size": 26559147,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_4K-JPG.zip",
+                                    "fileName": "Concrete042A_4K-JPG.zip",
+                                    "size": 112903541,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_8K-JPG.zip",
+                                    "fileName": "Concrete042A_8K-JPG.zip",
+                                    "size": 521586127,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_1K-PNG.zip",
+                                    "fileName": "Concrete042A_1K-PNG.zip",
+                                    "size": 16545367,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_2K-PNG.zip",
+                                    "fileName": "Concrete042A_2K-PNG.zip",
+                                    "size": 63775931,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_4K-PNG.zip",
+                                    "fileName": "Concrete042A_4K-PNG.zip",
+                                    "size": 259634719,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Concrete042A_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Concrete042A_8K-PNG.zip",
+                                    "fileName": "Concrete042A_8K-PNG.zip",
+                                    "size": 1081458613,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Color.jpg?53835&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Displacement.jpg?95460&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_NormalDX.jpg?10696&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Roughness.jpg?79787&ambientocclusion_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_AmbientOcclusion.jpg?35902&metalness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Metalness.jpg?91843",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Color.jpg?81258,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Displacement.jpg?48502,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_NormalDX.jpg?21841,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Roughness.jpg?9800,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_AmbientOcclusion.jpg?30552,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Concrete042A/Concrete042A_SQ_Metalness.jpg?10327&texture_name=Color,Displacement,Normal,Roughness,Ambient Occlusion,Metalness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness",
+                "ambient-occlusion",
+                "metalness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Concrete042A.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Concrete042A.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Concrete042A.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Concrete042A.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Concrete042A.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Concrete042A.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Concrete042A.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Concrete042A.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Concrete042A.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Concrete042A.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Concrete042A.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Concrete042A.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Concrete042A.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Concrete042A.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Concrete042A.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Concrete042A.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Concrete042A.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Concrete042A.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Concrete042A.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Concrete042A.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Concrete042A.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Concrete042A.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Concrete042A.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Concrete042A.webp"
+            }
+        }
+    ]
+}

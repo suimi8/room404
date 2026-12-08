@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>低价合租：404室（终极解谜版）</title>
+<!-- 内联兜底样式：Tailwind CDN 不可用时，至少保证模态框默认隐藏、基本可读 -->
+<style>
+html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB","WenQuanYi Micro Hei",system-ui,-apple-system,"Segoe UI",sans-serif;}
+.hidden{display:none!important}
+#rulesModal,#peepholeModal,#lockModal,#endingModal,#confirmModal{position:fixed;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.95);box-sizing:border-box}
+#rulesModal{z-index:58}#peepholeModal{z-index:56}#lockModal{z-index:50}#confirmModal{z-index:59}#endingModal{z-index:60}
+#toastBox{position:fixed;left:50%;bottom:1.25rem;transform:translateX(-50%);z-index:59;display:flex;flex-direction:column;gap:.4rem;align-items:center;pointer-events:none;max-width:92vw}
+.toast-item{background:rgba(20,16,20,.95);border:1px solid #5a2a2a;color:#e5d5d5;font-size:.8rem;padding:.45rem .9rem;border-radius:.4rem;box-shadow:0 0 18px rgba(120,0,0,.35);transition:opacity .4s}
+#peepEmoji{width:150px;height:240px;font-size:0;line-height:0;color:transparent;text-shadow:none;background:no-repeat center/contain url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 160'><path fill='black' d='M50 6c-9 0-16 7-16 17 0 8 4 14 9 17-14 3-24 12-24 28v38c0 4 3 6 6 6h2v42h9V112h6v42h9V112h6v42h9v-42h2c3 0 6-2 6-6V85c0-16-10-25-24-28 5-3 9-9 9-17 0-10-7-17-16-17z' transform='translate(0 0) scale(.95 .98) translate(2.5 0)'/></svg>");filter:drop-shadow(0 0 6px rgba(160,255,190,.35))}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/horror.css">
+</head>
+<body class="min-h-screen">
+<!-- ===== TITLE ===== -->
+<div id="titleScreen" class="min-h-screen flex items-center justify-center p-6 relative overflow-hidden" style="background:radial-gradient(ellipse at 50% 30%, #1a0b2e 0%, #070708 60%)">
+<div class="max-w-2xl w-full border border-red-900/60 bg-black/70 p-8 rounded-xl shadow-[0_0_80px_rgba(255,0,0,0.15)] relative z-10">
+<div class="text-center text-xs tracking-[0.4em] text-red-500">LOW-RENT SHARED · HORROR PUZZLE</div>
+<h1 class="text-4xl md:text-5xl font-black text-center mt-2">低价合租：<span class="blood">404室</span></h1>
+<div class="text-center text-purple-300 tracking-widest mt-1 text-sm">—— 终极解谜版 · 5夜生存 ——</div>
+<div class="mt-4 text-sm leading-6 text-neutral-300 bg-neutral-900/60 border border-neutral-800 p-4 rounded">
+<b class="text-white">五夜须知（只说一半）：</b><br>这间屋子里的东西并不总是和它看上去的一样。<br>有些字只在特定的光下才肯现形，有些人说的话，不能全信。<br>夜深以后，门外的动静会越来越近——想清楚再决定开不开门。<br>你做过的每一个准备，都会在第五天黎明被清算。
+</div>
+<div class="flex flex-col md:flex-row gap-3 mt-5">
+<button id="btnNew" class="flex-1 bg-red-700 hover:bg-red-600 text-white font-bold py-3 rounded">📝 签署合同（新游戏）</button>
+<button id="btnLoad" class="flex-1 bg-neutral-800 hover:bg-neutral-700 border border-neutral-600 py-3 rounded">🌙 继续噩梦（读取存档）</button>
+</div>
+<div class="mt-3 flex items-center justify-between text-xs text-neutral-400">
+<label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="debugToggle" class="accent-red-600"> [调试模式] 自由调理智+一键全道具</label>
+<button id="btnHelp" class="underline">玩法说明</button>
+</div>
+<div id="helpBox" class="hidden mt-3 text-xs leading-5 text-neutral-300 border border-purple-900 p-3 rounded bg-purple-950/30">左栏探索SVG房间（每阶段3点AP，点击耗1点），00:00/03:00为深夜，移动鼠标/手指即手电筒；有紫光笔后开UV，照【书桌守则】【浴室镜】【墙壁】显影。右栏手机按天数解锁新消息，回微信影响理智；守则页可UV照射。密码需要自己推理。每天推进到06:00后点“流转时间”进入下一天并自动存档。理智&lt;50渗红角，&lt;30抖动+故障字+选项扭曲。</div>
+<div class="text-center text-[11px] text-neutral-600 mt-4">⚠ 含闪烁/巨响，建议佩戴耳机 · 画面与音频素材为本地文件，样式使用 Tailwind CDN</div>
+</div>
+</div>
+
+<!-- ===== GAME ===== -->
+<div id="gameScreen" class="hidden flex-col overflow-hidden max-md:!h-auto max-md:overflow-y-auto" style="height:100dvh">
+<div class="flex flex-wrap items-center gap-2 px-3 py-2 bg-black border-b border-red-900/40 text-sm sticky top-0 z-40">
+<span id="stDay" class="font-bold text-red-300">第1天</span><span id="stTime" class="px-2 py-0.5 bg-neutral-800 rounded">21:00</span>
+<span class="px-2 py-0.5 bg-amber-900/60 rounded">AP <b id="stAP">3</b>/3</span>
+<div class="flex items-center gap-1">理智 <div class="w-28 h-3 bg-neutral-800 rounded overflow-hidden"><div id="sanBar" class="h-full bg-green-500" style="width:100%"></div></div><b id="stSan">100</b></div>
+<span id="clueCnt" class="px-2 py-0.5 bg-purple-950 border border-purple-800 rounded text-purple-200">🔦 线索 0/5</span>
+<div id="invBar" class="flex gap-1 text-xs flex-wrap"></div>
+<div class="ml-auto flex items-center gap-2"><button id="btnUV" aria-label="切换紫光灯" class="hidden text-xs px-2 py-1 rounded border border-purple-500 text-purple-200">🔦 切换紫光灯 (UV): 关</button>
+<button id="btnMute" aria-label="静音开关" aria-pressed="false" class="text-xs px-2 py-1 bg-neutral-800 rounded">🔊</button><button id="btnFx" aria-label="恐怖特效开关" aria-pressed="true" class="text-xs px-2 py-1 bg-neutral-800 rounded">👁 特效:开</button><button id="btnDebugPanel" aria-label="调试面板" class="hidden text-xs px-2 py-1 bg-neutral-800 rounded">🛠调试</button>
+<button id="btnTitle" aria-label="保存并回到标题页" class="text-xs px-2 py-1 bg-neutral-800 rounded">回标题</button></div>
+</div>
+
+<div id="goalBar" class="px-3 py-1 bg-neutral-950 border-b border-neutral-800 text-xs text-neutral-400"><span class="text-neutral-500">今日目标 ›</span> <span id="goalText"></span></div>
+
+<div id="debugPanel" class="hidden px-3 py-2 bg-yellow-950/40 border-b border-yellow-700 text-xs flex flex-wrap gap-3 items-center">
+<span>理智调节 <input id="debugSan" aria-label="调节理智" type="range" min="0" max="100" value="100" class="accent-red-600 align-middle"> <b id="debugSanV">100</b></span>
+<button id="dbgAll" class="px-2 py-1 bg-neutral-700 rounded">一键全道具+全线索</button>
+<button id="dbgDay" class="px-2 py-1 bg-neutral-700 rounded">跳到第5天黎明</button>
+<button id="dbgEnd1" class="px-2 py-1 bg-neutral-700 rounded">测结局一</button>
+<button id="dbgEnd2" class="px-2 py-1 bg-neutral-700 rounded">测结局二</button>
+<button id="dbgEnd3" class="px-2 py-1 bg-neutral-700 rounded">测结局三</button>
+<button id="dbgEnd4" class="px-2 py-1 bg-neutral-700 rounded">测结局四</button>
+</div>
+
+<div id="gameMain" class="grid md:grid-cols-[60%_40%] grid-cols-1 md:grid-rows-[minmax(0,1fr)] flex-1 min-h-0 md:overflow-hidden">
+<!-- LEFT -->
+<div class="relative flex flex-col min-h-0 border-b md:border-b-0 md:border-r border-neutral-800 p-3 bg-[#0a0a0c]" id="leftPane">
+<div id="sanVignette" class="pointer-events-none absolute inset-0 z-10 opacity-0 transition"></div>
+<h2 class="text-sm tracking-widest text-neutral-400 relative z-20">◉ 404室 · 房间探索 <span id="modeTag" class="text-amber-300"></span></h2>
+<div id="exploreWrap" class="relative mt-2 flex-1 min-h-0 border border-neutral-800 rounded overflow-hidden bg-black">
+<svg id="roomMap" viewBox="0 0 520 360" preserveAspectRatio="xMidYMid meet" class="w-full h-full select-none" style="background:#0c0c10">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#222" stroke-width="0.7"/></pattern></defs>
+<rect width="520" height="360" fill="url(#grid)"/>
+<rect x="20" y="20" width="480" height="320" fill="none" stroke="#5b5b6b" stroke-width="3"/>
+<text x="30" y="40" fill="#888" font-size="12">404室平面图 · 真实房号？</text>
+<g id="hot-bed" class="hot" role="button" tabindex="0" aria-label="检查床铺/床底"><rect x="30" y="60" width="150" height="110" fill="#15151d" stroke="#777" stroke-width="1.5"/><rect x="40" y="70" width="60" height="90" fill="#22283a" stroke="#8b9cc9"/><text x="110" y="130" fill="#aaa" font-size="13">床铺/床底</text><circle id="alert-bed" cx="160" cy="80" r="6" fill="#f00" class="hidden pulse"/></g>
+<g id="hot-wardrobe" class="hot" role="button" tabindex="0" aria-label="检查双门衣柜"><rect x="190" y="60" width="120" height="110" fill="#1d1515" stroke="#777" stroke-width="1.5"/><line x1="250" y1="60" x2="250" y2="170" stroke="#777"/><text x="200" y="150" fill="#aaa" font-size="13">双门衣柜</text><circle id="alert-wardrobe" cx="295" cy="80" r="6" fill="#f00" class="hidden pulse"/><circle id="rip-wardrobe" cx="250" cy="115" r="8" class="ripple hidden"/></g>
+<g id="hot-ac" class="hot" role="button" tabindex="0" aria-label="检查老旧空调"><rect x="320" y="60" width="170" height="70" fill="#141d1a" stroke="#777" stroke-width="1.5"/><rect x="330" y="75" width="150" height="20" fill="#1e2e2a" stroke="#5a7a70"/><text x="335" y="120" fill="#aaa" font-size="13">老旧空调(滴水)</text><circle id="alert-ac" cx="475" cy="80" r="6" fill="#f00" class="hidden pulse"/></g>
+<g id="hot-mirror" class="hot" role="button" tabindex="0" aria-label="检查浴室镜子"><rect x="320" y="140" width="170" height="110" fill="#101a22" stroke="#777" stroke-width="1.5"/><ellipse cx="405" cy="180" rx="35" ry="45" fill="#1b2e3d" stroke="#9ad"/><text x="350" y="240" fill="#aaa" font-size="13">浴室镜子</text><circle id="alert-mirror" cx="475" cy="155" r="6" fill="#f00" class="hidden pulse"/></g>
+<g id="hot-desk" class="hot" role="button" tabindex="0" aria-label="检查书桌/守则"><rect x="30" y="180" width="150" height="90" fill="#1a1a14" stroke="#777" stroke-width="1.5"/><rect x="40" y="190" width="70" height="30" fill="#2a2a1e" stroke="#887"/><text x="40" y="250" fill="#aaa" font-size="13">书桌/守则</text><circle id="alert-desk" cx="165" cy="195" r="6" fill="#f00" class="hidden pulse"/></g>
+<g id="hot-door" class="hot" role="button" tabindex="0" aria-label="检查防盗门/猫眼"><rect x="190" y="250" width="120" height="90" fill="#201414" stroke="#a33" stroke-width="2"/><circle cx="250" cy="295" r="10" fill="none" stroke="#ffcc00" stroke-width="2"/><text x="205" y="270" fill="#ffb" font-size="13">防盗门/猫眼</text><circle id="alert-door" cx="295" cy="265" r="6" fill="#f00" class="hidden pulse"/><circle id="rip-door" cx="250" cy="295" r="8" class="ripple hidden"/></g>
+<rect x="320" y="250" width="170" height="90" fill="none" stroke="#444" stroke-dasharray="6 4"/><text x="335" y="280" fill="#666" font-size="12">墙壁(UV显影)</text>
+<g id="hot-wall" class="hot" role="button" tabindex="0" aria-label="检查墙壁"><rect x="320" y="250" width="170" height="90" fill="transparent"/><circle id="alert-wall" cx="475" cy="265" r="6" fill="#f00" class="hidden pulse"/></g>
+<g id="hot-hall" class="hot" role="button" tabindex="0" aria-label="走出房门，查看走廊与楼梯间"><rect x="30" y="285" width="150" height="55" fill="#12141a" stroke="#667" stroke-dasharray="5 3"/><text x="42" y="318" fill="#aab" font-size="13">走廊/楼梯间</text></g>
+<g id="hot-r444" class="hot" role="button" tabindex="0" aria-label="检查墙缝里的暗门"><rect x="190" y="182" width="120" height="58" fill="#14100a" stroke="#a84" stroke-dasharray="5 3"/><text x="205" y="216" fill="#ca8" font-size="13">墙缝·暗门</text></g>
+</svg>
+<div id="hallOverlay" aria-hidden="true"></div>
+<div id="darkOverlay" class="off"></div>
+</div>
+<div id="sceneImg" aria-hidden="true" class="hidden mt-2 shrink-0 h-[28%] rounded border border-neutral-800 bg-black bg-cover bg-center relative overflow-hidden"><div id="sceneImgCap" class="absolute left-2 bottom-1 text-[11px] text-neutral-300/80"></div></div>
+<div id="sceneText" aria-live="polite" class="mt-2 shrink-0 h-[30%] text-sm leading-6 bg-neutral-900/70 border border-neutral-800 p-3 rounded scrollthin overflow-y-auto"></div>
+<div class="flex gap-2 mt-2 shrink-0">
+<button id="btnAdvance" class="flex-1 bg-red-900 hover:bg-red-800 py-2 rounded font-bold text-sm">⏭ 流转时间 / 迎接天亮</button>
+<button id="btnBreath" class="px-3 bg-neutral-800 rounded text-sm" aria-label="屏息">🫁屏息</button>
+<button id="btnLookContract" class="px-3 bg-neutral-800 rounded text-sm">📜看守则</button>
+</div>
+</div>
+
+<!-- RIGHT -->
+<div class="p-3 bg-[#0d0d10] flex flex-col min-h-0 overflow-hidden">
+<div class="text-xs tracking-widest text-neutral-500 shrink-0">📜 入住守则 · 📓 档案 · 📝 日志</div>
+<!-- PHONE：右下角浮窗，有新消息时自动弹出并震动，可点击收起 -->
+<button id="phoneFab" aria-label="打开手机" class="fixed bottom-3 right-3 z-[54] w-14 h-14 rounded-full bg-neutral-900 border border-neutral-600 text-2xl shadow-lg">📱<span id="phoneBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">!</span></button>
+<style>#phonePane{width:260px;height:578px;max-height:92vh;padding:104px 54px 101px 54px;box-sizing:border-box;background:transparent}#phonePane>*:not(img){position:relative;z-index:1}#phonePane #phoneFrameImg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;object-fit:fill}#phonePane .cbtn{font-size:10px;padding:4px 0}</style>
+<div id="phonePane" class="hidden fixed bottom-3 right-3 z-[55] flex flex-col"><img id="phoneFrameImg" src="assets/scene/phone_frame.png" alt="" onerror="this.style.display='none'">
+<div class="bg-neutral-900 px-3 py-2 text-xs flex justify-between"><span>微信 · 深夜模式</span><span class="flex items-center gap-2"><span id="phoneClock" class="text-green-300">21:00</span><button id="phoneClose" aria-label="收起手机" class="px-1.5 rounded bg-neutral-700 hover:bg-neutral-600">✕</button></span></div>
+<div class="flex text-xs border-b border-neutral-800 bg-black">
+<button data-c="landlord" class="cbtn flex-1 py-1.5 bg-neutral-800">房东</button>
+<button data-c="agent" class="cbtn flex-1 py-1.5">中介小陈</button>
+<button data-c="delivery" class="cbtn flex-1 py-1.5">外卖员</button>
+<button data-c="neighbor" class="cbtn flex-1 py-1.5">404邻居?</button>
+<button data-c="diary" id="cbtnDiary" class="cbtn flex-1 py-1.5 hidden">备忘录</button>
+</div>
+<div id="chatBox" class="flex-1 min-h-0 overflow-y-auto scrollthin p-2 space-y-2 bg-[#0a0f0d]"></div>
+<div id="choiceBox" class="p-2 space-y-1 bg-black border-t border-neutral-800 max-h-[38%] overflow-y-auto scrollthin"></div>
+</div>
+<!-- CONTRACT -->
+<div id="contractPane" class="mt-2 flex-1 basis-0 min-h-0 border border-yellow-900/60 rounded overflow-y-auto scrollthin">
+<div class="contract-paper p-4 text-sm leading-6">
+<div class="flex justify-between items-center"><b>《404室入住须知》</b><span id="contractVer" class="text-xs border px-1 rounded">v1.0</span></div>
+<div class="text-xs opacity-70">签约人：你 · 房东：吴建国 · 中介：速租</div>
+<ol id="ruleList" class="list-decimal ml-5 mt-2 space-y-1 ink"></ol>
+<div id="uvContractClues" class="mt-2"></div>
+<div class="mt-3 flex items-center gap-2 flex-wrap"><button id="btnUVContract" class="px-2 py-1 text-xs bg-purple-800 text-white rounded">🔦 紫光灯照射合同</button><span class="text-xs opacity-70">需先获得紫光笔</span></div>
+</div>
+</div>
+<!-- NOTES -->
+<div id="notesPane" class="mt-2 flex-1 basis-0 min-h-0 border border-neutral-700 rounded overflow-y-auto scrollthin bg-[#0d0d10]">
+<div class="p-3 text-sm leading-6">
+<div class="flex justify-between items-center"><b>📓 前任遗留档案</b><span id="notesProg" class="text-xs text-purple-300">0/0</span></div>
+<div id="notesList" class="mt-2 space-y-2 overflow-y-auto scrollthin"></div>
+</div>
+</div>
+<!-- LOG -->
+<div id="actionLog" role="log" class="mt-2 flex-1 basis-0 min-h-0 text-xs text-neutral-400 overflow-y-auto scrollthin border border-neutral-800 rounded p-2 bg-black/40"></div>
+</div>
+</div>
+
+</div><!-- /gameScreen -->
+
+<!-- HORROR WARNING -->
+<div id="warnModal" role="dialog" aria-modal="true" aria-label="恐怖内容提醒" style="display:none" class="fixed inset-0 z-[60] bg-black/95 items-center justify-center p-4">
+<div class="max-w-lg w-full max-h-[92vh] overflow-y-auto scrollthin border border-red-900/70 bg-neutral-900 rounded-xl p-5 text-sm leading-7">
+<div class="text-lg font-bold text-red-500 mb-2">⚠ 恐怖内容提醒</div>
+<p class="text-neutral-200">本游戏是一款<b class="text-red-400">高强度恐怖解谜游戏</b>，含有下列内容：</p>
+<ul class="list-disc pl-5 mt-2 text-neutral-300">
+<li>突然的惊吓画面（跳吓）、画面闪烁与抖动</li>
+<li>突发的巨响、低语、心跳声、敲门声</li>
+<li>血腥、尸体、死亡、精神崩溃等压抑情节</li>
+<li>角色配音与阴森的环境音，夜间独自游玩时更具冲击力</li>
+</ul>
+<p class="mt-3 text-red-300"><b>以下人群请勿游玩：</b>心脏或心血管疾病患者、高血压患者、孕妇、癫痫或光敏性癫痫患者、焦虑症或惊恐发作史者、情绪不稳定者，以及未成年人。</p>
+<p class="mt-2 text-neutral-300">游玩中若出现心悸、头晕、胸闷、恶心或强烈不适，请立即停止并休息，必要时就医。建议在光线充足、身体状态良好时游玩，并留出足够的休息时间。</p>
+<p class="mt-2 text-neutral-300">🎧 <b>推荐开启声音并佩戴耳机</b>，配音和环境音是游戏体验的重要部分。你也可以随时关闭声音，游戏中右上角 🔊 按钮和「恐怖特效」开关同样可用。</p>
+<button id="warnSnd" class="mt-3 w-full px-3 py-2 rounded bg-neutral-800 hover:bg-neutral-700 border border-neutral-600">🔊 声音：已开启（点击关闭）</button>
+<div class="mt-3 flex gap-2">
+<button id="warnNo" class="flex-1 px-3 py-2 rounded bg-neutral-800 hover:bg-neutral-700">我还是算了</button>
+<button id="warnYes" class="flex-1 px-3 py-2 rounded bg-red-900 hover:bg-red-800 font-bold">我已了解，继续</button>
+</div>
+</div>
+</div>
+
+<!-- RULES / DIFFICULTY -->
+<div id="rulesModal" role="dialog" aria-modal="true" aria-label="游戏规则与难度" class="hidden fixed inset-0 z-[58] bg-black/95 flex items-center justify-center p-4">
+<div class="max-w-lg w-full max-h-[92vh] overflow-y-auto scrollthin border border-red-900/60 bg-neutral-900 rounded-xl p-5 text-sm leading-6">
+<div class="text-xs tracking-[0.3em] text-red-500">入住前须知 · 30秒读完</div>
+<ol class="list-decimal ml-5 mt-3 space-y-1.5 text-neutral-200">
+<li><b>目标</b>：在404室活过5天（每天4个时段：21:00、00:00、03:00、06:00）。</li>
+<li><b>行动点</b>：每个时段有3点，点击房间里的物件/走廊/暗门消耗1点；点“流转时间”进入下一时段。</li>
+<li><b>理智</b>：几乎所有恐怖的事都会扣理智，归零即死。天亮、聊天里的安抚选项、屏息能回复一些。</li>
+<li><b>入住守则</b>会被悄悄篡改，别全信。找到紫光笔后，开紫光灯能照出真相。</li>
+<li><b>手机</b>里的每个人都在说话，你的回复会改变剧情和结局，有些人说的是真话。</li>
+<li><b>03:00</b>无论谁敲门，想清楚再决定开不开。</li>
+<li>一共有<b>12种结局</b>，每个选择都可能通向不同的结局。</li>
+</ol>
+<div class="mt-4 text-xs text-neutral-400">选择难度开始（难度越高，理智扣得越多、回得越少）：</div>
+<div class="grid grid-cols-2 gap-2 mt-2">
+<button class="diffBtn py-2 rounded bg-neutral-800 hover:bg-neutral-700 border border-neutral-600" data-diff="easy">轻松</button>
+<button class="diffBtn py-2 rounded bg-neutral-700 hover:bg-neutral-600 border border-neutral-500" data-diff="normal">普通</button>
+<button class="diffBtn py-2 rounded bg-neutral-800 hover:bg-neutral-700 border border-red-900/70" data-diff="hard">困难</button>
+<button class="diffBtn py-2 rounded bg-neutral-900 hover:bg-neutral-800 border border-red-700" data-diff="nightmare">噩梦</button>
+</div>
+</div>
+</div>
+
+<!-- PEEPHOLE -->
+<div id="peepholeModal" role="dialog" aria-modal="true" aria-label="防盗门猫眼" class="hidden fixed inset-0 z-[56] bg-black/95 flex items-center justify-center p-4">
+<div class="text-center">
+<div class="text-xs tracking-widest text-neutral-400 mb-2">◉ 防盗门猫眼 · 夜视 <span id="peepInfo" class="text-green-300"></span></div>
+<div class="peephole-circle mx-auto nightvision relative" id="peepView">
+<div class="absolute inset-0" style="background:linear-gradient(#2a332c,#3a463d 60%,#161c17)"></div>
+<div id="peepCorridor" class="absolute inset-0 flex items-end justify-center pb-6" style="background:url('assets/visual/photos/hallway_corridor_720.webp') center/cover no-repeat;filter:grayscale(1) sepia(.5) hue-rotate(60deg) brightness(.75) contrast(1.25)"><div class="w-1/2 h-16" style="background:linear-gradient(rgba(17,17,17,.0),rgba(0,0,0,.55));clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)"></div></div>
+<div class="scanlines absolute inset-0"></div><div class="noise absolute inset-0"></div>
+<div id="peepFigure" class="absolute inset-0 hidden items-center justify-center"><div id="peepEmoji" class="flick" role="img" aria-label="门外的人影"></div></div>
+</div>
+<div id="peepDesc" class="mt-3 text-sm text-neutral-300 max-w-md mx-auto"></div>
+<div class="mt-3 flex gap-2 justify-center flex-wrap"><button id="btnPeepClose" class="px-4 py-2 bg-neutral-800 rounded">离开猫眼</button><button id="btnPeepOpen" class="px-4 py-2 bg-red-800 rounded">开门！</button></div>
+</div>
+</div>
+
+<!-- LOCK -->
+<div id="lockModal" role="dialog" aria-modal="true" aria-label="铁盒密码锁" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4">
+<div id="lockPanel" tabindex="-1" class="bg-neutral-900 border border-neutral-700 rounded-xl p-6 w-full max-w-sm text-center outline-none">
+<div class="text-sm tracking-widest text-neutral-400">🔒 衣柜深处 · 生锈铁盒</div>
+<div class="text-xs text-neutral-500 mt-1">四位数字。有人把它藏在了别处。</div>
+<div class="flex justify-center gap-2 my-4">
+<div><div class="dial text-3xl py-2" id="d0" role="spinbutton" aria-label="第1位数字">0</div><div class="flex flex-col gap-1 mt-1"><button data-d="0" data-v="1" aria-label="第1位加一" class="dbtn bg-neutral-700 rounded px-3">▲</button><button data-d="0" data-v="-1" aria-label="第1位减一" class="dbtn bg-neutral-700 rounded px-3">▼</button></div></div>
+<div><div class="dial text-3xl py-2" id="d1" role="spinbutton" aria-label="第2位数字">0</div><div class="flex flex-col gap-1 mt-1"><button data-d="1" data-v="1" aria-label="第2位加一" class="dbtn bg-neutral-700 rounded px-3">▲</button><button data-d="1" data-v="-1" aria-label="第2位减一" class="dbtn bg-neutral-700 rounded px-3">▼</button></div></div>
+<div><div class="dial text-3xl py-2" id="d2" role="spinbutton" aria-label="第3位数字">0</div><div class="flex flex-col gap-1 mt-1"><button data-d="2" data-v="1" aria-label="第3位加一" class="dbtn bg-neutral-700 rounded px-3">▲</button><button data-d="2" data-v="-1" aria-label="第3位减一" class="dbtn bg-neutral-700 rounded px-3">▼</button></div></div>
+<div><div class="dial text-3xl py-2" id="d3" role="spinbutton" aria-label="第4位数字">0</div><div class="flex flex-col gap-1 mt-1"><button data-d="3" data-v="1" aria-label="第4位加一" class="dbtn bg-neutral-700 rounded px-3">▲</button><button data-d="3" data-v="-1" aria-label="第4位减一" class="dbtn bg-neutral-700 rounded px-3">▼</button></div></div>
+</div>
+<div class="text-[11px] text-neutral-500 mb-1">也可直接键盘输入4位数字</div>
+<div id="lockMsg" class="text-xs h-5 text-red-400"></div>
+<div class="flex gap-2"><button id="btnLockOk" class="flex-1 bg-neutral-700 border border-neutral-500 py-2 rounded font-bold">开锁</button><button id="btnLockClose" class="flex-1 bg-neutral-700 py-2 rounded">放回</button></div>
+</div>
+</div>
+
+<!-- ENDING -->
+<div id="endingModal" role="dialog" aria-modal="true" aria-label="结局" class="hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/95">
+<div id="endingCard" class="max-w-lg w-full border rounded-xl p-6 bg-neutral-900"></div>
+</div>
+
+<!-- CONFIRM / TOAST -->
+<div id="confirmModal" role="alertdialog" aria-modal="true" aria-label="确认" class="hidden fixed inset-0 z-[59] flex items-center justify-center p-4 bg-black/95">
+<div class="max-w-sm w-full border border-red-900/70 bg-neutral-900 rounded-xl p-5 text-sm leading-6">
+<div id="confirmMsg" class="text-neutral-200"></div>
+<div class="mt-4 flex gap-2"><button id="confirmNo" class="flex-1 bg-neutral-700 border border-neutral-500 py-2 rounded">取消</button><button id="confirmYes" class="flex-1 bg-red-900 border border-red-700 py-2 rounded font-bold">确定</button></div>
+</div>
+</div>
+<div id="toastBox" aria-live="polite"></div>
+
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/data.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/sanity.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/lock.js"></script>
+<script src="js/flow.js"></script>
+<script src="js/content.js"></script>
+<script src="js/events.js"></script>
+<script src="js/horror.js"></script>
+<script src="js/sceneimg.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/story.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

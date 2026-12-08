@@ -1,0 +1,105 @@
+/* ============ HORROR FX ============
+ * 恐怖演出浮层样式。所有浮层 position:fixed + pointer-events:none，z-index 60（高于猫眼 56、规则弹窗 58、锁 50）。
+ * 闪光单次 <=0.3s；prefers-reduced-motion 下全部降级为缓慢淡入淡出，无闪烁/抖动。
+ * 开关：body.hz-off 时整层隐藏，并关闭 .flick/.ending-red/胶片颗粒/红边脉动（由 G.Horror.enabled 控制，按钮“特效”）。
+ */
+#horrorLayer{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+#horrorLayer *{pointer-events:none}
+body.hz-off #horrorLayer{display:none}
+
+/* 闪屏：峰值透明度克制，0.28s 内完成 */
+.hz-flash{position:absolute;inset:0;background:#e8e2dc;opacity:0;animation:hzFlash .28s ease-out forwards;z-index:2}
+.hz-flash.red{background:#6a0000}
+@keyframes hzFlash{0%{opacity:0}18%{opacity:.5}100%{opacity:0}}
+.hz-soft{animation:hzSoft 1s ease-in-out forwards}
+@keyframes hzSoft{0%,100%{opacity:0}45%{opacity:.22}}
+
+/* 短暂全黑 / 灯逐盏熄灭（用 --bo 控制峰值） */
+.hz-black{position:absolute;inset:0;background:#000;opacity:0;transition:opacity .14s linear;z-index:1}
+.hz-black.on{opacity:var(--bo,1)}
+.hz-black.slow{transition:opacity .6s ease-in-out}
+
+/* 血色边缘脉动 */
+.hz-edge{position:absolute;inset:0;box-shadow:inset 0 0 150px 55px rgba(140,0,0,.8);opacity:0;transition:opacity .9s ease-in-out;z-index:1}
+.hz-edge.on{opacity:1}
+
+/* 带噪点剪影：人脸 / 手印 / 眼睛 / 人影（SVG 内 feTurbulence 侵蚀边缘；外层再叠对比度与轻微模糊） */
+.hz-face{position:absolute;opacity:0;filter:blur(1.2px) contrast(1.25) brightness(.9);transition:opacity .45s ease-in-out;z-index:2;mix-blend-mode:normal}
+.hz-face.on{opacity:.6}
+.hz-face.strong{filter:blur(.6px) contrast(1.35) brightness(.85)}
+.hz-face.strong.on{opacity:.9}
+.hz-face svg{display:block;width:100%;height:auto;overflow:visible}
+/* 剪影上的颗粒覆盖层 */
+.hz-face::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1px);background-size:3px 3px;mix-blend-mode:overlay;animation:hzGrain .4s steps(3) infinite;opacity:.6}
+
+/* 惊吓：瞬显快消，居中放大，尺寸随视口（vmin）缩放；覆盖 .hz-face 的淡入过渡 */
+.hz-face.hz-jump{left:50% !important;right:auto !important;top:50% !important;transform:translate(-50%,-50%);width:clamp(180px,62vmin,640px) !important;transition:opacity .2s linear;z-index:4}
+.hz-face.hz-jump.tall{width:clamp(110px,34vmin,360px) !important}
+.hz-face.hz-jump.strong{opacity:1;transition:none}
+.hz-face.hz-jump.out{opacity:0;transition:opacity .18s linear}
+
+/* 画面撕裂 / 色差条 */
+.hz-tear{position:absolute;left:0;right:0;height:12%;background:linear-gradient(90deg,rgba(255,0,60,.16),rgba(0,229,255,.16));mix-blend-mode:screen;opacity:0;animation:hzTear .36s steps(4) 1 forwards;z-index:2}
+@keyframes hzTear{0%{opacity:0;transform:translateX(0)}25%{opacity:1;transform:translateX(-14px)}60%{opacity:.8;transform:translateX(11px)}100%{opacity:0;transform:translateX(0)}}
+
+/* 浮层文字（耳语/事件文案），可抖动与乱码 */
+.hz-text{position:absolute;left:50%;bottom:17%;transform:translateX(-50%);max-width:min(88vw,640px);text-align:center;color:#d9c9c9;text-shadow:0 0 8px #000,0 0 2px #700;font-size:clamp(14px,2.4vw,19px);letter-spacing:.08em;line-height:1.8;padding:8px 14px;background:rgba(0,0,0,.42);opacity:0;transition:opacity 1s ease-in-out;z-index:3}
+.hz-text.on{opacity:.95}
+.hz-text.garble{animation:hzJit .5s steps(2) infinite}
+@keyframes hzJit{0%{transform:translateX(-50%) translate(0,0)}50%{transform:translateX(-50%) translate(1.5px,-1px)}100%{transform:translateX(-50%) translate(-1px,1px)}}
+
+/* 屏幕抖动（作用在 #gameMain）。选择器权重高于 style.css 的 body.shake #gameMain，保证 shakeFx 可见 */
+html body #gameMain.hz-shake{animation:hzShake .5s linear 1;will-change:transform}
+@keyframes hzShake{0%,100%{transform:translate(0,0)}15%{transform:translate(-4px,2px)}35%{transform:translate(4px,-3px)}55%{transform:translate(-3px,-2px)}75%{transform:translate(3px,3px)}}
+
+/* 手机震动 */
+#phonePane.hz-buzz{animation:hzBuzz .6s linear 1}
+@keyframes hzBuzz{0%,100%{transform:translate(0,0)}10%{transform:translate(-2px,0)}20%{transform:translate(2px,1px)}30%{transform:translate(-2px,-1px)}40%{transform:translate(2px,0)}50%{transform:translate(-1px,1px)}60%{transform:translate(1px,0)}}
+
+/* 手电筒光圈忽明忽暗（慢速，<=1.6s 内不超过约2次明暗） */
+#darkOverlay.hz-flicker{animation:hzTorch 1.6s linear 1}
+@keyframes hzTorch{0%{opacity:1}22%{opacity:.4}40%{opacity:1}62%{opacity:.2}82%{opacity:.9}100%{opacity:1}}
+
+/* 理智低时红边脉动：由 audio.js 在 body 上加 .san-pulse 并写 --heart-ms；
+ * 指示元素 #sanVignette（index.html，代理B）应加 san-pulse 作用的子类；这里直接给 body.san-pulse #sanVignette 提供动画。 */
+@keyframes sanPulse{0%,100%{filter:brightness(1)}12%{filter:brightness(1.55)}30%{filter:brightness(1.05)}42%{filter:brightness(1.4)}}
+body.san-pulse #sanVignette,.san-pulse-el{animation:sanPulse var(--heart-ms,1600ms) ease-out infinite}
+body.hz-off.san-pulse #sanVignette{animation:none}
+
+/* 全局胶片颗粒：纯 CSS，低透明度，steps() 抖动；挂在 body 伪元素，不拦截点击 */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:59;opacity:.05;background-image:radial-gradient(rgba(255,255,255,.9) 1px,transparent 1.2px),radial-gradient(rgba(0,0,0,.9) 1px,transparent 1.2px);background-size:3px 3px,5px 5px;background-position:0 0,1px 2px;animation:hzGrain .5s steps(4) infinite}
+@keyframes hzGrain{0%{transform:translate(0,0)}25%{transform:translate(-3px,2px)}50%{transform:translate(2px,-3px)}75%{transform:translate(-2px,-2px)}100%{transform:translate(3px,3px)}}
+body.hz-off::after{display:none}
+
+/* 猫眼噪点与扫描线：steps() 动画（定义在 style.css 的 .noise/.scanlines 上，这里追加动画） */
+#peepholeModal .noise{animation:hzNoiseStep .6s steps(5) infinite}
+#peepholeModal .scanlines{animation:hzScanStep 1.2s steps(6) infinite}
+@keyframes hzNoiseStep{0%{background-position:0 0}25%{background-position:2px 1px}50%{background-position:-1px 2px}75%{background-position:1px -2px}100%{background-position:0 0}}
+@keyframes hzScanStep{0%{background-position:0 0}100%{background-position:0 6px}}
+body.hz-off #peepholeModal .noise,body.hz-off #peepholeModal .scanlines{animation:none}
+
+/* 减弱动态：无闪烁/抖动/撕裂，仅淡入淡出 */
+@media (prefers-reduced-motion: reduce){
+.hz-flash,.hz-tear{animation:none !important;display:none}
+.hz-soft{animation:hzSoft 1.4s ease-in-out forwards !important;display:block}
+.hz-text.garble{animation:none !important}
+html body #gameMain.hz-shake,#phonePane.hz-buzz,#darkOverlay.hz-flicker{animation:none !important}
+.hz-face,.hz-edge,.hz-text{transition-duration:1.2s !important}
+.hz-face.hz-jump,.hz-face.hz-jump.out{transition:opacity 1s ease-in-out !important}
+.hz-face::after{animation:none !important}
+.hz-black{transition-duration:.8s !important}
+body::after{animation:none !important;opacity:.03}
+body.san-pulse #sanVignette,.san-pulse-el{animation:none !important}
+#peepholeModal .noise,#peepholeModal .scanlines{animation:none !important}
+}
+
+/* 走廊图叠层：低透明度暗化，理智越低越明显；特效关闭时隐藏；不拦截点击 */
+#hallOverlay{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:0;mix-blend-mode:screen;background-size:cover;background-position:center;filter:grayscale(.7) brightness(.55) contrast(1.15);transition:opacity 1.2s}
+#hallOverlay.ready{opacity:var(--hall-op,.06)}
+body.hz-off #hallOverlay{display:none}
+@media (prefers-reduced-motion: reduce){#hallOverlay{transition:none}}
+
+/* 胶片颗粒 + 暗角（assets/visual/overlays_gen，自生成无版权）：不拦截点击，特效关闭时隐藏 */
+#exploreWrap::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:url("../assets/visual/overlays_gen/grain_tile_256.png") repeat;background-size:256px 256px;opacity:.07;mix-blend-mode:overlay}
+#exploreWrap::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:url("../assets/visual/overlays_gen/vignette_720x1280.webp") center/cover no-repeat;opacity:.55}
+body.hz-off #exploreWrap::before,body.hz-off #exploreWrap::after{display:none}

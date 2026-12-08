@@ -1,0 +1,1094 @@
+{
+    "searchQuery": {
+        "forceSpecificAssetId": false,
+        "category": [],
+        "assetId": [],
+        "dataType": [
+            "Material"
+        ],
+        "creationMethod": null,
+        "queryString": "wallpaper",
+        "sort": "Popular",
+        "createdUsingAssetId": null,
+        "basedOnAssetId": null,
+        "variationsOfAssetId": null,
+        "limit": 6,
+        "offset": 0
+    },
+    "numberOfResults": 6,
+    "currentPageHttp": "https://ambientcg.com/api/v2/full_json?type=material&q=wallpaper&sort=popular&limit=6&include=statisticsData%2ClabelData%2CpreviewData%2CtechnicalData%2CfileData",
+    "foundAssets": [
+        {
+            "assetId": "Wallpaper001A",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 142717,
+            "downloadCountMonth": 11636,
+            "downloadCountWeek": 3101,
+            "popularityScore": 18.825409934096236,
+            "tags": [
+                "1",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 001 A",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper001A",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_1K-JPG.zip",
+                                    "fileName": "Wallpaper001A_1K-JPG.zip",
+                                    "size": 6622896,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_2K-JPG.zip",
+                                    "fileName": "Wallpaper001A_2K-JPG.zip",
+                                    "size": 20346947,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_4K-JPG.zip",
+                                    "fileName": "Wallpaper001A_4K-JPG.zip",
+                                    "size": 59689300,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_8K-JPG.zip",
+                                    "fileName": "Wallpaper001A_8K-JPG.zip",
+                                    "size": 202894156,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_1K-PNG.zip",
+                                    "fileName": "Wallpaper001A_1K-PNG.zip",
+                                    "size": 15167983,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_2K-PNG.zip",
+                                    "fileName": "Wallpaper001A_2K-PNG.zip",
+                                    "size": 55526950,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_4K-PNG.zip",
+                                    "fileName": "Wallpaper001A_4K-PNG.zip",
+                                    "size": 204754348,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001A_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001A_8K-PNG.zip",
+                                    "fileName": "Wallpaper001A_8K-PNG.zip",
+                                    "size": 775920636,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Color.jpg?92163&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Displacement.jpg?54856&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_NormalDX.jpg?59201&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Roughness.jpg?93806",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Color.jpg?32958,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Displacement.jpg?46059,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_NormalDX.jpg?73891,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001A/Wallpaper001A_SQ_Roughness.jpg?39994&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper001A.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper001A.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper001A.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper001A.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper001A.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper001A.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper001A.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper001A.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper001A.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper001A.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper001A.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper001A.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper001A.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper001A.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper001A.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper001A.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper001A.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper001A.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper001A.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper001A.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper001A.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper001A.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper001A.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper001A.webp"
+            }
+        },
+        {
+            "assetId": "Wallpaper002A",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 47529,
+            "downloadCountMonth": 6449,
+            "downloadCountWeek": 1708,
+            "popularityScore": 6.9363909608362,
+            "tags": [
+                "2",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 002 A",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper002A",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_1K-JPG.zip",
+                                    "fileName": "Wallpaper002A_1K-JPG.zip",
+                                    "size": 6514665,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_2K-JPG.zip",
+                                    "fileName": "Wallpaper002A_2K-JPG.zip",
+                                    "size": 19596269,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_4K-JPG.zip",
+                                    "fileName": "Wallpaper002A_4K-JPG.zip",
+                                    "size": 56946003,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_8K-JPG.zip",
+                                    "fileName": "Wallpaper002A_8K-JPG.zip",
+                                    "size": 185117988,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_1K-PNG.zip",
+                                    "fileName": "Wallpaper002A_1K-PNG.zip",
+                                    "size": 15024032,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_2K-PNG.zip",
+                                    "fileName": "Wallpaper002A_2K-PNG.zip",
+                                    "size": 54847366,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_4K-PNG.zip",
+                                    "fileName": "Wallpaper002A_4K-PNG.zip",
+                                    "size": 200988701,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002A_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002A_8K-PNG.zip",
+                                    "fileName": "Wallpaper002A_8K-PNG.zip",
+                                    "size": 743513215,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Color.jpg?4291&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Displacement.jpg?82797&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_NormalDX.jpg?45707&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Roughness.jpg?66488",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Color.jpg?83835,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Displacement.jpg?33271,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_NormalDX.jpg?84795,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002A/Wallpaper002A_SQ_Roughness.jpg?89869&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper002A.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper002A.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper002A.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper002A.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper002A.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper002A.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper002A.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper002A.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper002A.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper002A.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper002A.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper002A.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper002A.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper002A.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper002A.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper002A.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper002A.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper002A.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper002A.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper002A.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper002A.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper002A.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper002A.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper002A.webp"
+            }
+        },
+        {
+            "assetId": "Wallpaper001B",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 37201,
+            "downloadCountMonth": 4486,
+            "downloadCountWeek": 1225,
+            "popularityScore": 5.64641966239701,
+            "tags": [
+                "1",
+                "damaged",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 001 B",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper001B",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_1K-JPG.zip",
+                                    "fileName": "Wallpaper001B_1K-JPG.zip",
+                                    "size": 6547665,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_2K-JPG.zip",
+                                    "fileName": "Wallpaper001B_2K-JPG.zip",
+                                    "size": 20146326,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_4K-JPG.zip",
+                                    "fileName": "Wallpaper001B_4K-JPG.zip",
+                                    "size": 60838284,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_8K-JPG.zip",
+                                    "fileName": "Wallpaper001B_8K-JPG.zip",
+                                    "size": 214052857,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_1K-PNG.zip",
+                                    "fileName": "Wallpaper001B_1K-PNG.zip",
+                                    "size": 15430449,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_2K-PNG.zip",
+                                    "fileName": "Wallpaper001B_2K-PNG.zip",
+                                    "size": 55422959,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_4K-PNG.zip",
+                                    "fileName": "Wallpaper001B_4K-PNG.zip",
+                                    "size": 205960893,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001B_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001B_8K-PNG.zip",
+                                    "fileName": "Wallpaper001B_8K-PNG.zip",
+                                    "size": 785615533,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Color.jpg?7223&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Displacement.jpg?91781&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_NormalDX.jpg?85466&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Roughness.jpg?79943",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Color.jpg?18493,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Displacement.jpg?69586,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_NormalDX.jpg?94839,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001B/Wallpaper001B_SQ_Roughness.jpg?14822&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper001B.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper001B.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper001B.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper001B.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper001B.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper001B.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper001B.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper001B.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper001B.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper001B.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper001B.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper001B.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper001B.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper001B.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper001B.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper001B.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper001B.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper001B.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper001B.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper001B.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper001B.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper001B.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper001B.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper001B.webp"
+            }
+        },
+        {
+            "assetId": "Wallpaper001C",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 34826,
+            "downloadCountMonth": 4275,
+            "downloadCountWeek": 1164,
+            "popularityScore": 5.349781219930601,
+            "tags": [
+                "1",
+                "damaged",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 001 C",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper001C",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_1K-JPG.zip",
+                                    "fileName": "Wallpaper001C_1K-JPG.zip",
+                                    "size": 6602041,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_2K-JPG.zip",
+                                    "fileName": "Wallpaper001C_2K-JPG.zip",
+                                    "size": 20724457,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_4K-JPG.zip",
+                                    "fileName": "Wallpaper001C_4K-JPG.zip",
+                                    "size": 68603127,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_8K-JPG.zip",
+                                    "fileName": "Wallpaper001C_8K-JPG.zip",
+                                    "size": 262458242,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_1K-PNG.zip",
+                                    "fileName": "Wallpaper001C_1K-PNG.zip",
+                                    "size": 15591667,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_2K-PNG.zip",
+                                    "fileName": "Wallpaper001C_2K-PNG.zip",
+                                    "size": 56310718,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_4K-PNG.zip",
+                                    "fileName": "Wallpaper001C_4K-PNG.zip",
+                                    "size": 213361779,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper001C_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper001C_8K-PNG.zip",
+                                    "fileName": "Wallpaper001C_8K-PNG.zip",
+                                    "size": 829528249,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Color.jpg?98549&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Displacement.jpg?27215&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_NormalDX.jpg?61290&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Roughness.jpg?6963",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Color.jpg?46719,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Displacement.jpg?7161,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_NormalDX.jpg?87895,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper001C/Wallpaper001C_SQ_Roughness.jpg?77276&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper001C.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper001C.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper001C.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper001C.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper001C.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper001C.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper001C.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper001C.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper001C.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper001C.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper001C.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper001C.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper001C.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper001C.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper001C.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper001C.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper001C.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper001C.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper001C.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper001C.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper001C.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper001C.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper001C.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper001C.webp"
+            }
+        },
+        {
+            "assetId": "Wallpaper002C",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 23488,
+            "downloadCountMonth": 4251,
+            "downloadCountWeek": 1184,
+            "popularityScore": 3.9336605206951685,
+            "tags": [
+                "2",
+                "mold",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 002 C",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper002C",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_1K-JPG.zip",
+                                    "fileName": "Wallpaper002C_1K-JPG.zip",
+                                    "size": 7107682,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_2K-JPG.zip",
+                                    "fileName": "Wallpaper002C_2K-JPG.zip",
+                                    "size": 21203147,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_4K-JPG.zip",
+                                    "fileName": "Wallpaper002C_4K-JPG.zip",
+                                    "size": 62124468,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_8K-JPG.zip",
+                                    "fileName": "Wallpaper002C_8K-JPG.zip",
+                                    "size": 203342903,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_1K-PNG.zip",
+                                    "fileName": "Wallpaper002C_1K-PNG.zip",
+                                    "size": 15830911,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_2K-PNG.zip",
+                                    "fileName": "Wallpaper002C_2K-PNG.zip",
+                                    "size": 56136396,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_4K-PNG.zip",
+                                    "fileName": "Wallpaper002C_4K-PNG.zip",
+                                    "size": 205827283,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002C_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002C_8K-PNG.zip",
+                                    "fileName": "Wallpaper002C_8K-PNG.zip",
+                                    "size": 761666857,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Color.jpg?97198&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Displacement.jpg?26206&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_NormalDX.jpg?63681&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Roughness.jpg?78398",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Color.jpg?95037,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Displacement.jpg?80033,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_NormalDX.jpg?96844,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002C/Wallpaper002C_SQ_Roughness.jpg?20162&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper002C.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper002C.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper002C.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper002C.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper002C.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper002C.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper002C.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper002C.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper002C.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper002C.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper002C.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper002C.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper002C.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper002C.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper002C.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper002C.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper002C.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper002C.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper002C.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper002C.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper002C.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper002C.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper002C.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper002C.webp"
+            }
+        },
+        {
+            "assetId": "Wallpaper002B",
+            "releaseDate": "2022-12-18 16:00:00",
+            "earlyReleaseDate": "2022-11-27 18:47:00",
+            "dataType": "Material",
+            "creationMethod": "PBRProcedural",
+            "category": null,
+            "downloadCount": 21296,
+            "downloadCountMonth": 3675,
+            "downloadCountWeek": 977,
+            "popularityScore": 3.6598788508482762,
+            "tags": [
+                "2",
+                "mold",
+                "wallpaper",
+                "woodchip"
+            ],
+            "dataTypeName": "Material",
+            "dataTypeDescription": "A photo texture with PBR maps.",
+            "creationMethodName": "Height field photogrammetry",
+            "creationMethodDescription": "Displacement generated using photogrammetry.",
+            "displayName": "Wallpaper 002 B",
+            "customDisplayName": "",
+            "description": "",
+            "displayCategory": "Wallpaper",
+            "shortLink": "https://ambientcg.com/a/Wallpaper002B",
+            "dimensionX": 0,
+            "dimensionY": 0,
+            "dimensionZ": 0,
+            "createdUsing": [],
+            "basedOnThis": [],
+            "variations": [],
+            "nextVariationAssetId": null,
+            "previousVariationAssetId": null,
+            "nextAssetId": null,
+            "previousAssetId": null,
+            "downloadFolders": {
+                "default": {
+                    "title": "default",
+                    "downloadFiletypeCategories": {
+                        "zip": {
+                            "title": "zip",
+                            "downloads": [
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_1K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_1K-JPG.zip",
+                                    "fileName": "Wallpaper002B_1K-JPG.zip",
+                                    "size": 6740553,
+                                    "filetype": "zip",
+                                    "attribute": "1K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_2K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_2K-JPG.zip",
+                                    "fileName": "Wallpaper002B_2K-JPG.zip",
+                                    "size": 20176197,
+                                    "filetype": "zip",
+                                    "attribute": "2K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_4K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_4K-JPG.zip",
+                                    "fileName": "Wallpaper002B_4K-JPG.zip",
+                                    "size": 58736892,
+                                    "filetype": "zip",
+                                    "attribute": "4K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_8K-JPG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_8K-JPG.zip",
+                                    "fileName": "Wallpaper002B_8K-JPG.zip",
+                                    "size": 191170791,
+                                    "filetype": "zip",
+                                    "attribute": "8K-JPG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_1K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_1K-PNG.zip",
+                                    "fileName": "Wallpaper002B_1K-PNG.zip",
+                                    "size": 15553959,
+                                    "filetype": "zip",
+                                    "attribute": "1K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_2K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_2K-PNG.zip",
+                                    "fileName": "Wallpaper002B_2K-PNG.zip",
+                                    "size": 55454311,
+                                    "filetype": "zip",
+                                    "attribute": "2K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_4K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_4K-PNG.zip",
+                                    "fileName": "Wallpaper002B_4K-PNG.zip",
+                                    "size": 203232643,
+                                    "filetype": "zip",
+                                    "attribute": "4K-PNG",
+                                    "zipContent": []
+                                },
+                                {
+                                    "fullDownloadPath": "https://ambientcg.com/get?file=Wallpaper002B_8K-PNG.zip",
+                                    "downloadLink": "https://ambientcg.com/get?file=Wallpaper002B_8K-PNG.zip",
+                                    "fileName": "Wallpaper002B_8K-PNG.zip",
+                                    "size": 751821948,
+                                    "filetype": "zip",
+                                    "attribute": "8K-PNG",
+                                    "zipContent": []
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "previewLinks": [
+                {
+                    "url": "https://releases.pbr.one/main/material-shading.html#normal_type=directx&color_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Color.jpg?77903&displacement_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Displacement.jpg?21843&normal_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_NormalDX.jpg?41750&roughness_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Roughness.jpg?67773",
+                    "name": {
+                        "id": 4,
+                        "slug": "pbr-one-material-shading",
+                        "title": "3D Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                },
+                {
+                    "url": "https://releases.pbr.one/main/texture-tiling.html#texture_url=https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Color.jpg?89677,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Displacement.jpg?26742,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_NormalDX.jpg?75237,https://f003.backblazeb2.com/file/ambientCG-Web/media/surface-preview/Wallpaper002B/Wallpaper002B_SQ_Roughness.jpg?62324&texture_name=Color,Displacement,Normal,Roughness",
+                    "name": {
+                        "id": 3,
+                        "slug": "pbr-one-material-maps",
+                        "title": "Tiling Preview",
+                        "description": "description"
+                    },
+                    "displayName": "",
+                    "iconName": ""
+                }
+            ],
+            "previewType": "Default",
+            "maps": [
+                "color",
+                "displacement",
+                "normal",
+                "roughness"
+            ],
+            "hasUsd": false,
+            "previewImage": {
+                "64-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-PNG/Wallpaper002B.png",
+                "128-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-PNG/Wallpaper002B.png",
+                "256-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wallpaper002B.png",
+                "512-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-PNG/Wallpaper002B.png",
+                "1024-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-PNG/Wallpaper002B.png",
+                "2048-PNG": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-PNG/Wallpaper002B.png",
+                "64-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-FFFFFF/Wallpaper002B.jpg",
+                "128-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-FFFFFF/Wallpaper002B.jpg",
+                "256-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-FFFFFF/Wallpaper002B.jpg",
+                "512-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-FFFFFF/Wallpaper002B.jpg",
+                "1024-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-FFFFFF/Wallpaper002B.jpg",
+                "2048-JPG-FFFFFF": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-FFFFFF/Wallpaper002B.jpg",
+                "64-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-JPG-242424/Wallpaper002B.jpg",
+                "128-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-JPG-242424/Wallpaper002B.jpg",
+                "256-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Wallpaper002B.jpg",
+                "512-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-JPG-242424/Wallpaper002B.jpg",
+                "1024-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-JPG-242424/Wallpaper002B.jpg",
+                "2048-JPG-242424": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-JPG-242424/Wallpaper002B.jpg",
+                "64-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/64-WEBP/Wallpaper002B.webp",
+                "128-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/128-WEBP/Wallpaper002B.webp",
+                "256-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-WEBP/Wallpaper002B.webp",
+                "512-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/512-WEBP/Wallpaper002B.webp",
+                "1024-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/1024-WEBP/Wallpaper002B.webp",
+                "2048-WEBP": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/2048-WEBP/Wallpaper002B.webp"
+            }
+        }
+    ]
+}

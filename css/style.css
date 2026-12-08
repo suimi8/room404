@@ -1,0 +1,51 @@
+:root{--mx:50%;--my:40%;}
+html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC",system-ui,sans-serif;margin:0;}
+.blood{color:#ff2b2b}.neon-purple{color:#c084fc}
+#darkOverlay{position:absolute;inset:0;pointer-events:none;z-index:20;background:radial-gradient(circle 180px at var(--mx) var(--my), rgba(0,0,0,0) 0%, rgba(0,0,0,0.55) 55%, rgba(0,0,0,0.97) 100%);mix-blend-mode:multiply;}
+#darkOverlay.uv{background:radial-gradient(circle 200px at var(--mx) var(--my), rgba(138,43,226,0.35) 0%, rgba(30,0,60,0.55) 55%, rgba(0,0,0,0.97) 100%);}
+#darkOverlay.off{display:none}
+.vignette-red{box-shadow:inset 0 0 180px 60px rgba(120,0,0,0.75);}
+@keyframes shake{0%,100%{transform:translate(0,0)}20%{transform:translate(-3px,2px)}40%{transform:translate(3px,-2px)}60%{transform:translate(-2px,-2px)}80%{transform:translate(2px,2px)}}
+/* sanity.js 仍对 body 切换 .shake；body 本身不产生 transform，只让内容容器抖动，避免影响 position:fixed 弹窗 */
+.shake{animation:none;}
+body.shake #gameMain{animation:shake 0.5s infinite;will-change:transform;}
+body.hz-off.shake #gameMain{animation:none}
+/* 注：#gameMain.hz-shake 在 horror.css 以 html body #gameMain.hz-shake 提高权重，一次性抖动优先于低理智持续抖动 */
+.glitch{text-shadow:2px 0 #ff004c,-2px 0 #00e5ff !important;color:#fff !important;}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+.hot{cursor:pointer;transition:.2s}
+.hot:hover{filter:drop-shadow(0 0 8px #a855f7)}
+.hot .pulse{animation:breathe 1.6s infinite}
+@keyframes ripple{0%{r:6;opacity:1}100%{r:22;opacity:0}}
+.ripple{animation:ripple 1.2s infinite;fill:none;stroke:#ff2222;stroke-width:2}
+/* 光敏安全：低频(约0.6Hz)、小幅度(最低0.7)，远低于3Hz闪烁阈值 */
+@keyframes flick{0%,100%{opacity:1}50%{opacity:.7}}
+.flick{animation:flick 1.6s ease-in-out infinite}
+body.hz-off .flick,body.hz-off .ending-red{animation:none !important}
+.peephole-circle{width:min(78vmin,520px);height:min(78vmin,520px);border-radius:50%;overflow:hidden;position:relative;border:8px solid #111;box-shadow:inset 0 0 60px #000, 0 0 40px rgba(120,255,160,.12);background:#111;}
+#peepholeModal>div{position:relative;z-index:1}
+#peepDesc,#peepholeModal button{position:relative;z-index:2;color:#e5e5e5}
+.nightvision{filter:grayscale(100%) contrast(125%) brightness(1.5);}
+#peepView{background:radial-gradient(circle at 50% 55%,#3a4a3e 0%,#1b241d 60%,#0a0f0b 100%)}
+#peepEmoji{text-shadow:0 0 30px rgba(160,255,190,.55)}
+.scanlines{background:repeating-linear-gradient(0deg, rgba(255,255,255,.08) 0 1px, transparent 1px 3px);mix-blend-mode:overlay}
+.noise{background-image:radial-gradient(rgba(255,255,255,.25) 1px, transparent 1px);background-size:3px 3px;opacity:.35}
+.uv-hidden{display:none;color:#ff4d4d;background:rgba(138,43,226,.12);border:1px dashed #a855f7;padding:6px 8px;margin-top:6px;font-size:13px;line-height:1.6}
+body.uv-on .uv-hidden{display:block;box-shadow:0 0 18px rgba(168,85,247,.35)}
+.contract-paper{background:linear-gradient(#e8e0cc,#d8cdb0);color:#1a1a1a;}
+body.uv-on .contract-paper{background:linear-gradient(#1a0b2e,#0d061a);color:#e9d5ff}
+body.uv-on .contract-paper .ink{color:#ff6b6b !important;text-shadow:0 0 8px #ff0000}
+.chat-bubble-l{background:#1f2937;border:1px solid #333}
+.scrollthin::-webkit-scrollbar{width:6px}.scrollthin::-webkit-scrollbar-thumb{background:#444}
+.dial{background:#111;border:1px solid #444;border-radius:8px;width:52px;text-align:center;font-variant-numeric:tabular-nums}
+button{transition:.15s;font-family:inherit}button:active{transform:scale(.96)}
+@keyframes endingPulse{0%,100%{opacity:1}50%{opacity:.82}}
+.ending-red{background:radial-gradient(circle,#4a0000,#000);animation:endingPulse 2.4s ease-in-out infinite}
+.clue-chip{cursor:help;border:1px dashed #7e22ce}
+.dial.lock-cur{border-color:#a855f7;box-shadow:0 0 8px rgba(168,85,247,.6)}
+.hot:focus-visible{outline:none;filter:drop-shadow(0 0 8px #a855f7)}
+button:focus-visible,input:focus-visible{outline:2px solid #a855f7;outline-offset:2px}
+#gameScreen{overflow-x:hidden}
+#actionLog,#sceneText{overflow-wrap:anywhere}
+@media (max-width:767px){#btnAdvance{min-height:44px}.dbtn{min-height:40px;min-width:44px}#chatBox{max-height:240px}}
+@media (prefers-reduced-motion: reduce){.shake,.flick,.pulse,.ripple,.ending-red,body.shake #gameMain{animation:none !important}.hot,button{transition:none !important}}
