@@ -97,6 +97,19 @@ setTimeout(function(){var go=function(){if(!window.S||S.over)return;pages('第 '
 function finale(done){
 var n=noteCount(),t=noteTotal(),full=n>=Math.min(8,t);
 var arr=['<b>黎明前 · 05:59</b><br>走廊的声控灯，在这一刻同时熄灭。整栋楼安静下来，像是在等你的答案。'];
+/* ---- 碎片回顾：列出你亲手收进来的每一份前任档案；没找到的只给数量，不剧透内容 ---- */
+try{
+var got=(window.S&&S.flags&&Array.isArray(S.flags.notes))?S.flags.notes:[];
+var all=(G.CONTENT&&G.CONTENT.notes)||[];
+var gotT=[];
+for(var i=0;i<all.length;i++)if(got.indexOf(all[i].id)>=0)gotT.push(all[i].title);
+var miss=all.length-gotT.length;
+arr.push('<b>你摊在地板上的东西</b><br>'
++(gotT.length?gotT.map(function(s){return '· '+s;}).join('<br>'):'<span style="color:#666">（什么也没有。你只带走了自己的恐惧。）</span>')
++'<br><br><span style="color:#888">前任遗留档案 '+gotT.length+'/'+all.length+'</span>'
++(miss>0?'<br><span style="color:#888">还有 '+miss+' 份，你始终没能找到。它们不会在天亮前开口。</span>':'')
++(full?'<br><span style="color:#a5b4fc">碎片合拢的那一刻，你听见了像骨头对齐的声音。</span>':''));
+}catch(e){console.error('finale recap failed',e);}
 if(full){
 arr.push('你终于把所有碎片拼完整了。<br><br>三十年前，这栋楼的四层出过一件事，444被封成死胡同。房东吴建国和速租中介签下契约：<b>每逢中元前后补一个人，住满5夜，顶替444的死劫。</b><br>老何是第一个。他没能离开，成了看守。他说自己住了三年，其实是这栋楼里的日子不肯往前走，他自己早就数不清了。');
 arr.push('周明远是第七个。去年7月，他发现了契约，把证据藏进衣柜、写在镜子后面，7月19日凌晨，他开了门。<br><br>“失踪”只是一个说法。他在你脚下的那一层，一直在等一个能看懂他留下的东西的人。<br><br><b>你是第八个。也是第一个，看懂了的人。</b>');
