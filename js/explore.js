@@ -37,15 +37,23 @@ if(!S.over)renderTop();}
 // 已完成的一次性探索：重复点击只给提示，不扣AP/理智。返回提示文字，或 null 表示正常探索
 function repeatHint(where){
 const D=S.day,uv=S.uvOn&&has('紫光验钞笔');
-if(uv&&D>=2){
+const pend=notePending(where); // 该热点还有没收走的档案时，不能用“已看过”的提示把探索挡掉
+if(uv&&D>=2&&!pend){
 if(where==='desk'&&S.examined.desk_uv)return '🔦 守则上的荧光血字你已经抄下来了，再看也不会有新东西。';
 if(where==='mirror'&&S.examined.mirror_uv)return '🪞 镜子背面的刻痕你已经看清了，不必再盯着它。';
 if(where==='wall'&&S.examined.wall_uv)return '🧱 墙上的荧光契约你已经读过了，线索已记录。';}
+if(!pend){
 if(where==='bed'&&uv&&!penAvailable()&&S.examined.bed_uv)return '🛏️ 床单上的荧光指印你已经看过了，它们仍指向衣柜。';
 if(where==='mirror'&&!uv&&S.flags['mirv_'+D])return '🪞 镜子里的东西你今天已经看过了。再盯下去只会让它看清你。';
-if(where==='door'&&D<=3&&S.flags['peep_'+D]&&!S.flags.neighborPending&&!neighborAvailable()&&!doorNotePending())return '👁 猫眼你今天已经看过了，走廊还是那个样子。别再看了。';
+if(where==='door'&&D<=3&&S.flags['peep_'+D]&&!S.flags.neighborPending&&!neighborAvailable())return '👁 猫眼你今天已经看过了，走廊还是那个样子。别再看了。';}
 if(where==='wardrobe'&&!S.boxOpened&&D>=3&&S.flags['wd_'+D])return '🚪 衣柜深处那只生锈铁盒还在。<br><button onclick="openLock()" class="mt-2 px-3 py-1.5 bg-green-800 rounded">🔓 尝试开锁</button>';
 return null;}
+// 该热点还有没收走的档案（天数已到）时，不能用“已看过”的提示把探索挡掉，否则那份档案永远拿不到
+function notePending(where){
+try{var C=CT();if(!C||!C.notes||!Array.isArray(S.flags.notes))return false;
+var list=C.notes.filter(function(x){return x.where===where&&S.day>=x.minDay;});
+for(var i=0;i<list.length;i++)if(!S.flags.notes.includes(list[i].id))return true;
+return false;}catch(e){console.error('notePending failed',e);return false;}}
 // 门这份档案（D3 起）还没收走时，不允许用“猫眼今天看过了”把探索挡掉，否则它永远拿不到
 function doorNotePending(){try{var C=CT();if(!C||!C.notes||!Array.isArray(S.flags.notes))return false;var n=C.notes.find(function(x){return x.where==='door';});return !!(n&&S.day>=n.minDay&&!S.flags.notes.includes(n.id));}catch(e){console.error('doorNotePending failed',e);return false;}}
 // 紫光笔是否仍可在床底拿到：Day1 00:00 首次出现；错过后Day2起被塞回床板缝
