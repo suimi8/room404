@@ -25,9 +25,16 @@ if(old&&!lsGet('room404_'+b+'_'+c.id))lsSet('room404_'+b+'_'+c.id,old);
 lsDel('room404_'+b);
 }
 }
+/* 该玩家名下是否已有任何数据（存档/检查点/结局图鉴） */
+function hasData(id){for(let i=0;i<BASE_KEYS.length;i++)if(lsGet('room404_'+BASE_KEYS[i]+'_'+id))return true;return false;}
+/* 自动生成的占位档案：名字形如“玩家N”且没有任何数据 */
+function isAuto(p){return !!p&&(p.auto===true||(!p.auto&&/^玩家\d+$/.test(p.name)));}
 function create(name){
+const nm=String(name||'').trim();
+/* 新建具名玩家时清掉没有数据的占位档案，避免下拉里出现空的“玩家1” */
+if(nm){const cur=current();if(cur&&isAuto(cur)&&!hasData(cur.id))remove(cur.id);}
 const a=list();
-const p={id:rid(),name:String(name||'').trim().slice(0,12)||('玩家'+(a.length+1)),created:Date.now()};
+const p={id:rid(),name:nm.slice(0,12)||('玩家'+(a.length+1)),created:Date.now(),auto:!nm};
 a.push(p);put(a);lsSet(CUR_KEY,p.id);migrateLegacy();return p;
 }
 function ensure(){let c=current();if(!c)c=create('');else migrateLegacy();return c;}
