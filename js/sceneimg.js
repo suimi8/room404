@@ -1,7 +1,9 @@
 /* ============ SCENE IMAGE ============
  * 点击热点时在场景文字上方显示对应配图。
- * 优先级：assets/scene/<where>_uv > <where>_d<day> > <where>（专属图，按 assets/scene/提示词.md 生成后放入）；
- * 都不存在时使用 CC0 贴图 + 滤镜兜底。加载失败静默。尊重“特效”开关（body.hz-off 时不加滤镜动效，仅静态显示）。
+ * 优先级：assets/scene/<where>_uv > <where>_d<day> > <where>
+ * 只请求下面 HAVE 表登记过的文件，避免无谓的 404 与多余请求（加载更快）。
+ * 新增场景图后，请在 HAVE 表补登记后缀：'' = 基础图，_dN = 第 N 天，_uv = 紫光。
+ * 都不存在时用 CC0 贴图 + 滤镜兜底。加载失败静默。尊重“特效”开关（body.hz-off 时不加滤镜动效）。
  */
 (function(){
 window.G=window.G||{};
@@ -16,6 +18,17 @@ wall:'assets/visual/textures/PaintedPlaster015_768.webp',
 hall:'assets/visual/photos/hallway_corridor_720.webp',
 r444:'assets/visual/photos/old_hall_1024.webp'};
 var CAP={bed:'床铺',wardrobe:'衣柜',ac:'空调',mirror:'镜子',desk:'书桌',door:'防盗门',wall:'墙面',hall:'走廊',r444:'444'};
+/* 已存在的场景图变体登记：'' 基础图 / _dN 第 N 天 / _uv 紫光 */
+var HAVE={
+ac:[''],
+bed:['','_d5','_uv'],
+desk:['','_uv'],
+door:['','_d4','_uv'],
+hall:['','_d3'],
+mirror:['','_d3','_uv'],
+r444:[''],
+wall:['','_d3','_d4','_uv'],
+wardrobe:['','_d3']};
 var cache={};
 function probe(url,cb){
 if(cache[url]!==undefined){cb(cache[url]);return;}
@@ -28,10 +41,13 @@ try{
 var box=document.getElementById('sceneImg');if(!box||!where)return;
 var S=window.S;var day=S&&S.day||1;
 var uv=S&&S.uvOn;
+var vs=HAVE[where];
+if(!vs){apply(FALLBACK[where],true);return;}
 var list=[];
-if(uv)list.push('assets/scene/'+where+'_uv.webp');
-list.push('assets/scene/'+where+'_d'+day+'.webp');
-list.push('assets/scene/'+where+'.webp');
+if(uv&&vs.indexOf('_uv')>=0)list.push('assets/scene/'+where+'_uv.webp');
+var dv='_d'+day;
+if(vs.indexOf(dv)>=0)list.push('assets/scene/'+where+dv+'.webp');
+if(vs.indexOf('')>=0)list.push('assets/scene/'+where+'.webp');
 var tok=(show._t=(show._t||0)+1);
 (function next(i){
 if(tok!==show._t)return;

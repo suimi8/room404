@@ -29,7 +29,7 @@ try{comp.threshold.value=-18;comp.knee.value=24;comp.ratio.value=6;comp.attack.v
 master.connect(comp);comp.connect(AC.destination);
 }else{master.connect(AC.destination);}
 if(AC.state==='suspended'){try{AC.resume();}catch(e){}}
-startDrone();loadSamples();
+startDrone();loadSamples();loadVoiceIndex();
 }catch(e){console.error('[Audio] init failed',e);AC=null;master=null;comp=null;}}
 /* 真实采样（assets/audio，来源见 assets/CREDITS.md）：AC 创建后（首次交互）才加载；任何失败都静默，继续使用合成音效 */
 function loadSamples(){
@@ -200,10 +200,27 @@ try{if(document.visibilityState==='hidden'){if(AC.state==='running')AC.suspend()
 else if(AC.state==='suspended'){AC.resume();}}catch(e){}});}catch(e){}
 /* 配音（assets/voice，小米 MiMo TTS 生成）：按需加载并缓存；同一时间只播一条；走 master 故静音有效；失败静默 */
 const voiceBufs={};let voiceCur=null;
+/* 语音文件优先读 mp3（体积小、加载快），没有再回退 wav；两者都没有则静默跳过 */
+function fetchVoice(id){
+const p='assets/voice/'+id;
+return fetch(p+'.mp3').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();})
+.catch(function(){return fetch(p+'.wav').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();});});
+}
+/* 已知配音清单（assets/voice/index.json）：命中清单外的直接跳过，避免控制台刷一串 404 */
+let voiceIndex=null,voiceIndexTried=false;
+function voiceHas(id){if(!voiceIndex)return true;return !!voiceIndex[id];}
+function loadVoiceIndex(){
+if(voiceIndexTried)return;voiceIndexTried=true;
+try{fetch('assets/voice/index.json').then(function(r){return r.ok?r.json():null;})
+.then(function(j){if(j&&j.ids){voiceIndex={};j.ids.forEach(function(i){voiceIndex[i]=1;});}});}catch(e){}
+}
 function voice(id,vol){
 if(!AC||!id||muted)return;
 try{
+voiceStop(); // 固定台词与文本朗读共用同一个“当前语音源”，杜绝多段声音重叠
+const vtok=voiceTok; // 记录发起时刻：期间若被更新的语音取代，则本次不再播放
 const play=function(buf){try{
+if(vtok!==voiceTok)return; // 已有更新的语音在播，本次放弃
 if(voiceCur){try{voiceCur.stop();}catch(e){}voiceCur=null;}
 const s=AC.createBufferSource(),g=AC.createGain(),lp=AC.createBiquadFilter();
 s.buffer=buf;lp.type='lowpass';
@@ -212,8 +229,8 @@ lp.frequency.value=7000-3500*Math.min(1,Math.max(0,(100-san)/100));
 g.gain.value=vol||0.8;s.connect(lp);lp.connect(g);g.connect(out());
 s.onended=function(){if(voiceCur===s)voiceCur=null;};voiceCur=s;s.start();}catch(e){}};
 if(voiceBufs[id]){play(voiceBufs[id]);return;}
-fetch('assets/voice/'+id+'.wav').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();})
-.then(function(b){return new Promise(function(ok,no){var p=AC.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no);});})
+if(!voiceHas(id))return;
+fetchVoice(id).then(function(b){return new Promise(function(ok,no){var p=AC.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no);});})
 .then(function(buf){voiceBufs[id]=buf;play(buf);}).catch(function(){});
 }catch(e){}}
 /* 文本配音：按文本内容哈希查找 assets/voice/t_<hash>.wav（与 tools/gen_voice_all.mjs 的算法一致）。
@@ -244,8 +261,8 @@ function next(){
 if(tok!==voiceTok||i>=segs.length)return;
 const id='t_'+vHash(segs[i++]);
 if(voiceBufs[id]){playBuf(voiceBufs[id]);return;}
-fetch('assets/voice/'+id+'.wav').then(function(r){if(!r.ok)throw 0;return r.arrayBuffer();})
-.then(function(b){return new Promise(function(ok,no){var p=AC.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no);});})
+if(!voiceHas(id)){next();return;}
+fetchVoice(id).then(function(b){return new Promise(function(ok,no){var p=AC.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no);});})
 .then(function(buf){voiceBufs[id]=buf;if(tok===voiceTok)playBuf(buf);})
 .catch(function(){next();});}
 next();}
