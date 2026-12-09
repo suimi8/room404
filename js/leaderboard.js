@@ -16,6 +16,8 @@ const TOPN=10;
 /* 防污染门槛：一局真实通关至少跨过第 2 夜、耗时 ≥ 60 秒。
  * 秒退 / 探针直调 ending() 的假成绩不写本机记录、也不提交后端。 */
 const MIN_MS=60000, MIN_DAY=2;
+/* 昵称黑名单：与后端 api/lb.js 同一套规则，挡住探针/调试脚本留下的假成绩 */
+const NAME_DENY=/探针|probe|调试/i;
 
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
@@ -32,7 +34,7 @@ function fmtMs(ms){
 }
 function playerName(){try{const p=(window.G&&G.Player&&G.Player.current)?G.Player.current():null;return p&&p.name?p.name:'';}catch(e){return '';}}
 function isAutoName(n){return !n||/^玩家\d+$/.test(n);}
-function localRecs(){try{const a=JSON.parse(lsGet(LS_KEY)||'[]');return Array.isArray(a)?a.filter(function(r){return r&&r.ending&&r.ms&&r.ms>=MIN_MS;}):[];}catch(e){return [];}}
+function localRecs(){try{const a=JSON.parse(lsGet(LS_KEY)||'[]');return Array.isArray(a)?a.filter(function(r){return r&&r.ending&&r.ms&&r.ms>=MIN_MS&&!NAME_DENY.test(r.name||'');}):[];}catch(e){return [];}}
 function pushLocal(r){const a=localRecs();a.push(r);try{lsSet(LS_KEY,JSON.stringify(a.slice(-500)));}catch(e){}}
 
 let cache=null,cacheAt=0,offline=false;
@@ -44,6 +46,7 @@ function merge(){
   for(let i=0;i<all.length;i++){
     const r=all[i];if(!r||!r.ending||!r.ms)continue;
     if(r.ms<MIN_MS)continue;                 // 秒退/探针假成绩（后端已清，本机残留也挡掉）
+    if(NAME_DENY.test(r.name||''))continue;      // 探针/调试昵称：不是真人成绩
     const k=r.name+'|'+r.ending+'|'+r.ms; // 不含 at：本机记录与服务端记录的 at 不同，会被误判成两条
     if(seen[k])continue;seen[k]=1;out.push(r);
   }
