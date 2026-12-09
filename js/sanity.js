@@ -28,7 +28,12 @@ const crashed=!!S.flags.sanityCrash;
  * → 结局 01-B 神志归零。脚本惩罚（没能稳住 -30）不参与打穿判定；
  * 判定用原始伤害而非倍率后的数值——倍率只该放大痛感，不该把一次普通异象变成致命一击。 */
 const raw=before+d;
-if(d<0&&raw<=0&&hit>=8&&!(opts&&opts.noBreak)){
+/* hit 是「这一击的原始伤害量级」——d<0，所以 hit 恒为负数。判定「够不够重」必须用绝对值：
+ * Math.abs(hit)>=8 即「原始伤害 ≥8 点」。
+ * 此前写成 hit>=8，而 hit 永远是负数 → 条件永不成立 → 结局 01-B 神志归零在真实操作下完全够不到
+ * （tools/difficulty_audit.mjs 的 zero=0% 即由此而来）。
+ * 判定用原始量级而非倍率后的数值：难度倍率只该放大痛感，不该把一次普通异象变成致命一击。 */
+if(d<0&&raw<=0&&Math.abs(hit)>=8&&!(opts&&opts.noBreak)){
 S.sanity=0;renderSan();
 log('<span class="blood">🧠 理智 '+d+'（'+why+'）——这一次，没有再爬回来。</span>');
 ending(1,{reason:'sanity'});return;}

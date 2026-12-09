@@ -24,7 +24,8 @@ S.flags.doorFailed=true;
 const df={easy:0.7,normal:1,hard:1.85,nightmare:2.0}[S.diff||'normal']||1;
 const cap=Math.max(10,Math.floor(40/df));
 // noBreak：这一记是「没能稳住」，不是把脑子打穿——不触发结局 01-B 神志归零
-modSan(-Math.min(-DOOR_FAIL_SAN,cap),'没能稳住·真假房东',{noBreak:1});
+// 用 Math.abs 显式表达「惩罚的绝对值」：净效果 = 扣 min(|DOOR_FAIL_SAN|, cap) 点理智（normal 即 30 点）
+modSan(-Math.min(Math.abs(DOOR_FAIL_SAN),cap),'没能稳住·真假房东',{noBreak:1});
 return true;}
 // 当前是否处于 Day4 03:00 且抉择尚未解决（离开该时段会触发惩罚）；
 // 已经回应过门外声音的（dcAns/dcNaked/dcSilent）视为已处理，不再被拦、也不再吃重罚
