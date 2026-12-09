@@ -99,8 +99,12 @@ hbLoopTick(san);
 ambLoop('room',0.05+0.02*(day-1),900+500*k);
 ambLoop('hum',day>=2?0.015+0.012*(day-2)+0.03*k:0,2500);
 ambLoop('motor',day>=4?0.02+0.05*k:0,300);
-if(san<45&&Math.random()<0.12)playSample('breath',0.14,0.85+Math.random()*0.2,(Math.random()<0.5?-1:1)*0.7);
-if(san<30&&Math.random()<0.1)playSample('whisper',0.1,1,(Math.random()<0.5?-1:1)*0.6,undefined,3.5);
+/* 环境音阈值随难度分档（此前写死 45 / 30，等于简单难度和噩梦难度一样在喘）：
+ * breath  easy 40 / normal 45 / hard 55 / nightmare 65
+ * whisper easy 25 / normal 30 / hard 45 / nightmare 55 */
+const AT=(typeof sanT==='function')?sanT():{breath:45,whisper:30};
+if(san<AT.breath&&Math.random()<0.12)playSample('breath',0.14,0.85+Math.random()*0.2,(Math.random()<0.5?-1:1)*0.7);
+if(san<AT.whisper&&Math.random()<0.1)playSample('whisper',0.1,1,(Math.random()<0.5?-1:1)*0.6,undefined,3.5);
 if(day>=3&&Math.random()<0.06)playSample('floor',0.2,0.9+Math.random()*0.2,(Math.random()<0.5?-1:1)*0.8);
 if(Math.random()<0.35)playSample(Math.random()<0.5?'dripA':'dripB',0.18+0.12*k,0.9+Math.random()*0.2,(Math.random()<0.5?-1:1)*(0.2+Math.random()*0.6));}
 /* beep：6~8ms 起音包络，避免点击爆音 */

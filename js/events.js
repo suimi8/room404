@@ -21,8 +21,13 @@ function after(name){return function(S){
 if(!fl(S,'seed_'+name))return false;
 var d=(S.flags&&S.flags['seed_'+name+'_day'])||0;
 return d<S.day;};}
-/* 突发惊吓的抽取条件：Day3~5 且理智<60（次数上限 2 次由 horror.js 控制） */
-function lowSan(S){return !!S&&S.day>=3&&S.day<=5&&S.sanity<60;}
+/* 突发惊吓的抽取条件：Day3~5 且理智低于分档阈值 abrupt（次数上限 2 次由 horror.js 控制）。
+ * 此前写死 <60，等于简单难度和噩梦难度一样挨惊吓；现改为按难度分档：
+ * easy 30（几乎不发生）/ normal 60（维持原行为）/ hard 62 / nightmare 64。 */
+function sanTier(S){
+try{var T=(window.G&&G.SAN_T)||null;var d=(S&&S.diff)||'normal';
+return (T&&(T[d]||T.normal))||{abrupt:60};}catch(e){return {abrupt:60};}}
+function lowSan(S){return !!S&&S.day>=3&&S.day<=5&&S.sanity<sanTier(S).abrupt;}
 /* 遵守假规则：只读 S.flags.obeyedFakeRule（由规则机制设置） */
 function obeyed(S){return fl(S,'obeyedFakeRule');}
 var L=[

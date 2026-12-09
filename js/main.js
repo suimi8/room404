@@ -233,7 +233,8 @@ const ids=['rulesModal','peepholeModal','lockModal','endingModal','confirmModal'
 for(let i=0;i<ids.length;i++){const el=document.getElementById(ids[i]);if(el&&!el.classList.contains('hidden'))return true;}
 return false;}
 // 低理智时随机惊吓文字；任何弹窗（含结局弹窗）打开时不触发
-setInterval(()=>{if(!S||S.over||S.sanity<35||Math.random()>=0.25||anyModalOpen())return;
+// 阈值随难度分档 fright（此前写死 35，等于简单难度和噩梦难度一样被叫名）
+setInterval(()=>{const FT=(typeof sanT==='function')?sanT().fright:35;if(!S||S.over||S.sanity>=FT||Math.random()>=0.25||anyModalOpen())return;
 log('<span class="blood">…你听见柜门后有人轻声念你的名字</span>');beep(70,0.5,'sine',0.12);},12000);
 // 离开/切后台时静默存档
 window.addEventListener('beforeunload',()=>save(true));

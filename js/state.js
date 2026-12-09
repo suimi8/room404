@@ -28,11 +28,18 @@ const CONTACTS=['landlord','agent','delivery','neighbor','diary'];
  *   red 渗血红角 / beat 心跳加速 / garble 低语乱码·疯语 / face 镜中脸扭曲
  *   shock 抖动+故障字 / foot 深夜脚步 / jump 跳脸
  */
+/* 分档阈值：数字越大 = 越早触发 = 越吓人；easy 最安静，nightmare 最先发作。
+ * red 渗红角 / beat 心跳 / garble 故障字 / face 脸部异变 / shock 画面抖动 / foot 深夜脚步 / jump 惊吓跳。
+ * 新增（此前写死在各处，绕过了分档，导致简单难度和噩梦难度一样吓人）：
+ *   abrupt 突发惊吓（events.js 的 kind:'abrupt' 事件池）
+ *   breath 呼吸环境音 / whisper 低语环境音（audio.js）
+ *   fright  理智过低时的随机叫名（main.js）
+ * normal 一列保持旧行为不变（60 / 45 / 30 / 35），难度往上才加密，往下才变安静。 */
 const SAN_T={
-easy:     {red:45,beat:35,garble:35,face:35,shock:25,foot:45,jump:25},
-normal:   {red:64,beat:54,garble:54,face:54,shock:44,foot:64,jump:44},
-hard:     {red:72,beat:62,garble:62,face:62,shock:52,foot:72,jump:52},
-nightmare:{red:80,beat:70,garble:70,face:70,shock:60,foot:80,jump:60}};
+easy:     {red:45,beat:35,garble:35,face:35,shock:25,foot:45,jump:25,abrupt:30,breath:40,whisper:25,fright:30},
+normal:   {red:64,beat:54,garble:54,face:54,shock:44,foot:64,jump:44,abrupt:60,breath:45,whisper:30,fright:35},
+hard:     {red:72,beat:62,garble:62,face:62,shock:52,foot:72,jump:52,abrupt:62,breath:55,whisper:45,fright:50},
+nightmare:{red:80,beat:70,garble:70,face:70,shock:60,foot:80,jump:60,abrupt:64,breath:65,whisper:55,fright:60}};
 function sanT(){try{var d=(window.S&&window.S.diff)||'normal';return SAN_T[d]||SAN_T.normal;}catch(e){return SAN_T.normal;}}
 G.SAN_T=SAN_T;
 function newState(){return {version:SAVE_VERSION,day:1,phaseIdx:0,ap:3,sanity:100,diff:'normal',inv:[],uvOn:false,clues:[],boxOpened:false,evidenceSent:false,doorOpened3am:false,fakeDoorResisted:false,lockFails:0,contact:'landlord',examined:{},flags:{},chat:{landlord:0,agent:0,delivery:0,neighbor:0},dials:[0,0,0,0],over:false,startedAt:0};}
