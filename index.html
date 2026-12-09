@@ -143,17 +143,18 @@ html,body{background:#070708;color:#d6d6d6;font-family:"Noto Sans SC","PingFang 
 <div class="p-3 bg-[#0d0d10] flex flex-col min-h-0 overflow-hidden">
 <div class="text-xs tracking-widest text-neutral-500 shrink-0">📜 入住守则 · 📓 档案 · 📝 日志</div>
 <!-- PHONE：右下角浮窗，有新消息时自动弹出并震动，可点击收起 -->
-<button id="phoneFab" aria-label="打开手机" class="fixed bottom-3 right-3 z-[54] w-14 h-14 rounded-full bg-neutral-900 border border-neutral-600 text-2xl shadow-lg" style="position:fixed;right:12px;bottom:12px;z-index:54;width:56px;height:56px;border-radius:9999px;background:#111;border:1px solid #555;color:#ddd;font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.8)">📱<span id="phoneBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">!</span></button>
+<button id="phoneFab" aria-label="打开手机" class="fixed bottom-3 right-3 z-[54] w-14 h-14 rounded-full bg-neutral-900 border border-neutral-600 text-2xl shadow-lg" style="position:fixed;right:12px;bottom:12px;z-index:58;width:56px;height:56px;border-radius:9999px;background:#111;border:1px solid #555;color:#ddd;font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.8)">📱<span id="phoneBadge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">!</span></button>
 <style>
 /* 关键布局不依赖 Tailwind CDN：CDN 不可用或未加载时，手机浮窗与配图框仍按下面显示 */
-#phonePane{position:fixed;right:12px;bottom:12px;z-index:55;width:min(430px,95vw);height:min(700px,88vh);background:#04070a;border:2px solid #4a4a4a;border-radius:20px;box-shadow:0 14px 50px rgba(0,0,0,.9);overflow:hidden}
+/* 手机浮窗高于剧情弹窗（sceneModal 55 / storyModal 57），否则新消息自动弹出时会被黑色遮罩盖住，看起来像「空白的手机面板」 */
+#phonePane{position:fixed;right:12px;bottom:12px;z-index:58;width:min(430px,95vw);height:min(700px,88vh);background:#04070a;border:2px solid #4a4a4a;border-radius:20px;box-shadow:0 14px 50px rgba(0,0,0,.9);overflow:hidden}
 #phonePane:not(.hidden){display:flex!important;flex-direction:column}
 #phonePane .cbtn{font-size:11px;padding:6px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #phonePane .chat-bubble-l{max-width:94%}
 #sceneImg{display:none}
 #sceneImg:not(.hidden){display:block!important;height:28%;min-height:150px;background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#000;border:1px solid #333;border-radius:8px;overflow:hidden}
 </style>
-<div id="phonePane" class="hidden" style="position:fixed;right:12px;bottom:12px;z-index:55;width:min(430px,95vw);height:min(700px,88vh);display:flex;flex-direction:column;background:#04070a;border:2px solid #4a4a4a;border-radius:20px;overflow:hidden;box-shadow:0 14px 50px rgba(0,0,0,.9)">
+<div id="phonePane" class="hidden" style="position:fixed;right:12px;bottom:12px;z-index:58;width:min(430px,95vw);height:min(700px,88vh);display:flex;flex-direction:column;background:#04070a;border:2px solid #4a4a4a;border-radius:20px;overflow:hidden;box-shadow:0 14px 50px rgba(0,0,0,.9)">
 <div class="bg-neutral-900 px-3 py-2 text-xs flex justify-between" style="background:#171717;padding:8px 12px;font-size:12px;display:flex;justify-content:space-between"><span>微信 · 深夜模式</span><span class="flex items-center gap-2"><span id="phoneClock" class="text-green-300">21:00</span><button id="phoneClose" aria-label="收起手机" class="px-1.5 rounded bg-neutral-700 hover:bg-neutral-600">✕</button></span></div>
 <div class="flex text-xs border-b border-neutral-800 bg-black" style="display:flex;font-size:12px;border-bottom:1px solid #262626;background:#000">
 <button data-c="landlord" class="cbtn flex-1 py-1.5 bg-neutral-800">房东</button>
