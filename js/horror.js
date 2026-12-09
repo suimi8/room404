@@ -186,6 +186,7 @@ var t=now();if(t-lastWeak<10000)return false;lastWeak=t;
 var it=pick(WEAK);
 snd(it[0],it[1]);
 textFx(it[2],2800,false);
+speakEvent(it[2],0.55,420);
 /* 事件配音统一在 trigger() 里播放，这里不重复（weak() 没有事件对象 e，引用它会抛错） */
 safe(function(){if(typeof G.log==='function')G.log('<span class="blood">'+it[2]+'</span>');},'weak.log');
 if(opt&&opt.san===true)safe(function(){if(typeof G.modSan==='function')G.modSan(-1,'异象');},'weak.san');
@@ -255,6 +256,17 @@ sign_pressure:'agent_01',   /* 中介催你按指印 —— 「签这里就行�
 mirror_wait:'mirror_01',    /* 镜子先照你 —— 「快走。」 */
 mirror_broken_smile:'mirror_02' /* 碎镜里的笑脸 —— 「谢谢。那你，替我。」 */
 };
+/* 从事件文案里挑出「真正有人在说话」的那一句：引号里的低语优先（短、最吓人），
+ * 没有引语就整段念。返回原文字符串（含引号），vHash 才能对上音频文件。 */
+function spokenPart(t){
+if(!t)return '';
+var m=String(t).match(/“[^”]*”/g);
+if(m&&m.length)for(var i=0;i<m.length;i++)if(String(m[i]).replace(/[“”]/g,'').length>=4)return m[i];
+return String(t);}
+/* 朗读事件文本：音频文件缺失时 voiceText 会静默跳过，不会报错。 */
+function speakEvent(t,vol,delay){
+try{if(typeof G.voiceText!=='function')return;var s=spokenPart(t);if(!s)return;
+setTimeout(function(){try{G.voiceText(s,vol);}catch(e){}},delay||450);}catch(e){}}
 function trigger(e){
 var s=st();if(!s||s.over)return;
 if(!s.flags)s.flags={};
@@ -268,6 +280,8 @@ safe(function(){if(typeof G.log==='function')G.log(e.kind==='abrupt'?'<span clas
 textFx(e.text,e.kind==='abrupt'?2400:5200,e.kind==='abrupt');
 var vid=EVT_VOICE[e.id];
 if(vid)try{if(typeof G.voice==='function')setTimeout(function(){try{G.voice(vid,0.9);}catch(e){}},350);}catch(e){}
+/* 事件正文第一次出声。理智低时屏幕上是乱码，声音念的却是原话。 */
+speakEvent(e.text,e.kind==='abrupt'?0.85:0.72,vid?1500:450);
 runFx(e.fx,e);
 applyEffect(s,e);
 /* 以 events.js 数据为准：正负均视为扣减，仅设宽松安全下限 -5 */
