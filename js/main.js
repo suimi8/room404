@@ -78,13 +78,15 @@ var cur0=null;
 if(P0!==null){if(typeof P0.current==='function'){cur0=P0.current();}}
 var inp0=document.getElementById('playerName');
 var typed0=inp0?String(inp0.value||'').trim():'';
-if(cur0!==null){
 if(typed0!==''){
-if(typeof P0.rename==='function'){
+if(cur0===null){
+/* 全新浏览器：还没有任何玩家档案 → 直接按输入的昵称建档 */
+if(typeof P0.create==='function'){P0.create(typed0);inp0.value='';try{if(window.G){if(typeof G.paintPlayers==='function')G.paintPlayers();}}catch(e){}return true;}}
+else if(typeof P0.rename==='function'){
 P0.rename(cur0.id,typed0);
 inp0.value='';
 try{if(window.G){if(typeof G.paintPlayers==='function')G.paintPlayers();}}catch(e){}
-return true;}}}
+return true;}}
 }catch(e){console.error('auto rename failed',e);}
 const nm=document.getElementById('playerName');
 if(nm){nm.focus();nm.classList.add('border-red-500');nm.classList.remove('border-neutral-700');}
