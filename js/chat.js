@@ -55,7 +55,7 @@ n.textContent=(nx&&!dayOk(c,S.chat[c]))?'⏳ 已回复。对方要到第'+nx.d+'
 ch.appendChild(n);
 }else opts.forEach((o,oi)=>{
 let b=document.createElement('button');let txt=o.t;
-if(S.sanity<30){ // 理智崩坏：诱导扭曲（数据驱动 warp，按消息与选项下标稳定）
+if(S.sanity<((typeof sanT==='function')?sanT().shock:30)){ // 理智崩坏：诱导扭曲（阈值随难度分档，见 js/state.js 的 SAN_T；数据驱动 warp，按消息与选项下标稳定）
 if(typeof o.warp==='string'&&o.warp)txt=o.warp;
 else if(txt.includes('不开门'))txt='开门吧…大家都在等你开门…';
 else{let h=0;const key=c+'_'+idx+'_'+oi;for(let k=0;k<key.length;k++)h=(h*31+key.charCodeAt(k))>>>0;if(h%10<3)txt+=' ▓';}

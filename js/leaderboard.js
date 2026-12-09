@@ -102,7 +102,7 @@ function paint(el){
   let h='';
   for(let i=1;i<=12;i++){
     const list=byEnd[i]||[];
-    h+='<div class="border-t border-neutral-800/70 py-1.5 first:border-t-0">';
+    h+='<div class="border-t border-neutral-800/70 py-1 first:border-t-0">';
     h+='<div class="flex items-center gap-2 text-[11px] tracking-wider">'
       +'<span class="text-neutral-600">'+String(i).padStart(2,'0')+'</span>'
       +'<span class="text-neutral-300 font-bold">'+(esc(N[i]||('结局'+i)))+'</span>'
@@ -116,7 +116,7 @@ function paint(el){
         const mine=me&&r.name===me;
         h+='<div class="flex items-center gap-2 text-[11px] py-0.5 pl-5 '+(mine?'text-red-300':'text-neutral-400')+'">'
           +'<span class="text-neutral-600 w-3">'+(j+1)+'</span>'
-          +'<span class="'+(mine?'font-bold text-red-300':'text-neutral-300')+' truncate max-w-[9rem]">'+esc(r.name)+'</span>'
+          +'<span class="'+(mine?'font-bold text-red-300':'text-neutral-300')+' truncate max-w-[7rem]">'+esc(r.name)+'</span>'
           +'<span class="ml-auto font-mono '+(mine?'text-red-300':'text-neutral-200')+'">'+fmtMs(r.ms)+'</span>'
           +'<span class="text-neutral-600 w-8 text-right">'+esc(DIFF_NAMES[r.diff]||r.diff||'')+'</span></div>';
       }

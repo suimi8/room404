@@ -5,7 +5,7 @@
  * 对话约定：每个联系人是一条消息链；o.next 为回复后指向的下标（末条指向自身）；
  * d 为解锁天数（需随下标单调不减）；o.flag 会写入 S.flags。
  * 选项可选字段：o.reply=NPC 即时回应(HTML 字符串，点击后由 chat.js 追加为对方气泡)；
- *               o.warp=理智<30 时显示的扭曲文案（点击仍执行原选项）。
+ *               o.warp=理智低于分档阈值（js/state.js 的 SAN_T.shock）时显示的扭曲文案（点击仍执行原选项）。
  * 消息可选字段 truth:'true'|'false'|'half'（隐藏，不显示给玩家，仅标注该 NPC 说法的真伪，与 NPC_CLAIMS 对应）。
  * 个别消息的 m 为 getter（按 S.flags 动态取文案），读取方式仍是 msg.m，无需改动 chat.js。
  *
