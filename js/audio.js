@@ -223,7 +223,7 @@ if(voiceIndexTried)return;voiceIndexTried=true;
 try{fetch('assets/voice/index.json').then(function(r){return r.ok?r.json():null;})
 .then(function(j){if(j&&j.ids){voiceIndex={};j.ids.forEach(function(i){voiceIndex[i]=1;});}});}catch(e){}
 }
-function voice(id,vol){
+function voice(id,vol,onend){
 if(!AC||!id||muted)return;
 try{
 voiceStop(); // 固定台词与文本朗读共用同一个“当前语音源”，杜绝多段声音重叠
@@ -236,7 +236,7 @@ s.buffer=buf;lp.type='lowpass';
 const st=curS(),san=(st&&typeof st.sanity==='number')?st.sanity:100;
 lp.frequency.value=7000-3500*Math.min(1,Math.max(0,(100-san)/100));
 g.gain.value=vol||0.8;s.connect(lp);lp.connect(g);g.connect(out());
-s.onended=function(){if(voiceCur===s)voiceCur=null;};voiceCur=s;s.start();}catch(e){}};
+s.onended=function(){if(voiceCur===s)voiceCur=null;if(typeof onend==='function'){try{onend();}catch(e){console.error('voice onend failed',e);}}};voiceCur=s;s.start();}catch(e){}};
 if(voiceBufs[id]){play(voiceBufs[id]);return;}
 if(!voiceHas(id))return;
 fetchVoice(id).then(function(b){return new Promise(function(ok,no){var p=AC.decodeAudioData(b,ok,no);if(p&&p.catch)p.catch(no);});})

@@ -109,7 +109,13 @@ if(n===1&&opts.reason==='sanity'&&G.ENDINGS_SANITY&&G.ENDINGS_SANITY.html)E=G.EN
 if(!E)E=ENDINGS[2];
 const sfx=ENDING_SFX[n]||(n>=5?ENDING_SFX[3]:null);
 if(sfx)sfx();
-try{const _ev={1:'door_01',2:'agent_02',4:'ghost_02',6:'laohe_04',7:'mirror_03'}[n];if(_ev&&G.voice&&!opts.debug)setTimeout(function(){G.voice(_ev,0.9);},900);}catch(e){}
+try{const _ev={1:'door_01',2:'agent_02',4:'ghost_02',6:'laohe_04',7:'mirror_03'}[n];
+if(!opts.debug&&G.voice){
+var _narrated=false;
+var _narrate=function(){if(_narrated)return;_narrated=true;playEndingNarration(n,opts);};
+if(_ev){setTimeout(function(){G.voice(_ev,0.9,function(){_narrate();});},900);
+setTimeout(function(){_narrate();},14000); /* 固定台词加载失败/被打断时的兜底：判词旁白绝不能哑掉 */
+}else _narrate();}}catch(e){console.error('ending voice failed',e);}
 c.className=E.cls||ENDINGS[1].cls;
 var _ei={1:'door',5:'door',7:'mirror'}[n]||'dawn';
 var _eimg='<img src="assets/scene/special/ending_'+_ei+'.webp" alt="" onerror="this.style.display=\'none\'" class="w-full h-40 object-cover rounded mb-3 border border-neutral-800">';
@@ -117,6 +123,15 @@ c.innerHTML=_eimg+E.html+endingEpilogues(n)+again;
 if(!opts.debug){try{G.Scene&&G.Scene.recordEnding(n);}catch(e){console.error('recordEnding failed',e);}}
 if(!opts.debug){try{G.Leaderboard&&G.Leaderboard.onEnding(n,opts);}catch(e){console.error('leaderboard submit failed',e);}}
 }
+/* 结局旁白：end_NN.mp3 整篇朗读结局正文，判词在最后一句落地。
+ * 素材由 tools/_gen_end_voice.mjs 生成（edge-tts 神经语音，文件名 end_01…end_12 / end_01b）。
+ * 固定台词（door_01 等）先响，念完再接旁白 —— 两者共用同一个语音源，不会叠音。 */
+function playEndingNarration(n,opts){
+try{
+if(!G.voice)return;
+var key=(n===1&&opts&&opts.reason==='sanity')?'01b':(n<10?'0'+n:''+n);
+G.voice('end_'+key,0.92);
+}catch(e){console.error('ending narration failed',e);}}
 /* 结局尾声：按 flags 追加叙事尾注（纯氛围文案，不含玩法/数值提示） */
 function endingEpilogues(n){
 if(!S)return '';
