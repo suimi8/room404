@@ -208,7 +208,7 @@ if(D===5&&has('黄铜备用钥匙'))t+='<br><span class="neon-purple">安全通�
 scene(t);
 if(D>=2&&!S.flags.knockCode)modSan(-1,'走廊的寒意');
 if(D>=4&&S.flags.neighborTrust===true&&(S.flags.contractOriginal||has('契约原件'))&&!S.flags.sc_roll_names){
-show({key:'roll_names',title:'走廊尽头 · 名单',text:'你手里的契约原件，页脚的名字被血洇开了。走廊尽头，老何背对你站着，手里捏着那张被划掉六个名字的纸。他没有回头：“我一个人念了三十年，没人应过。你……能念一遍吗？”',choices:[
+G.Scene.show({key:'roll_names',title:'走廊尽头 · 名单',text:'你手里的契约原件，页脚的名字被血洇开了。走廊尽头，老何背对你站着，手里捏着那张被划掉六个名字的纸。他没有回头：“我一个人念了三十年，没人应过。你……能念一遍吗？”',choices:[
 {t:'把名字一个一个念出来：老何、老刀、许晴、孙浩、阿坤、方遥、周明远',san:3,res:'念到“周明远”时，墙里有人轻轻应了一声：“在。”你看见老何的肩膀抖了一下。他没有擦眼睛，只说：“再念一遍。这回，天亮之前，我想把每一个都听全。”'},
 {t:'只念最后一个：周明远',san:1,res:'墙里很静。老何低声说：“还有六个。”他把那张纸折好，塞进你手里：“别丢。”'},
 {t:'把名单收好，转身离开',res:'老何点点头，什么也没说。你走出很远，才听见他在身后，一个一个，用很低的声音念了起来。'}]});}}
@@ -225,7 +225,7 @@ if(!took)ch.push({t:'取走契约原件',san:-3,item:'契约原件',set:{contrac
 if(!S.flags.photo444)ch.push({t:'只拍下照片',san:-2,set:{photo444:true},inc:{courage:1},res:'你拍了十几张。回放时，每一张的角落里，都多了一个背对你的人。'});
 ch.push({t:'转身离开',res:'你带上暗门。门缝合拢时，里面有人轻轻说了句：“慢走。”'});
 S.flags.in444=true;
-show({title:'444 · 真正的房间',text:text,choices:ch,key:'x444_'+D+'_'+(took?1:0)+'_'+(S.flags.photo444?1:0)});}
+G.Scene.show({title:'444 · 真正的房间',text:text,choices:ch,key:'x444_'+D+'_'+(took?1:0)+'_'+(S.flags.photo444?1:0)});}
 function place(where){var D=S.day;if(where==='hall')return hall(D);return room444(D);}
 
 /* ---------- 新结局 8~12 ---------- */

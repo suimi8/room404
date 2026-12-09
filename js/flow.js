@@ -13,11 +13,21 @@ const DAY_GAIN={1:[25,10],2:[22,8],3:[19,7],4:[16,6],5:[13,5]};
 function dayGain(h){const t=DAY_GAIN[S.day]||DAY_GAIN[5];return h===6?t[0]:t[1];}
 function doorFailPenalty(){
 if(S.fakeDoorResisted||S.flags.doorFailed)return false;
+/* 回过话 / 空口念过 / 扣死门链沉默对峙，都算「你给出了回应」——当场已经付过代价
+ *（-3 ~ -8），门外的东西确实没走，但不该再追加「一句不吭」的重罚。
+ * 真正从头到尾一声不吭的人，才吃这一记。 */
+if(S.flags.dcAns||S.flags.dcNaked||S.flags.dcSilent)return false;
 S.flags.doorFailed=true;
-modSan(DOOR_FAIL_SAN,'没能稳住·真假房东');
+// 失败代价设绝对上限：难度倍率下最终最多扣 40 点理智，保证「低理智线」结局(5/12)仍可抵达
+// 注意 modSan 内部还会再乘一次难度倍率，这里按 40/df 反推传入值，避免倍率被乘两次
+const df={easy:0.7,normal:1,hard:1.85,nightmare:2.0}[S.diff||'normal']||1;
+const cap=Math.max(10,Math.floor(40/df));
+// noBreak：这一记是「没能稳住」，不是把脑子打穿——不触发结局 01-B 神志归零
+modSan(-Math.min(-DOOR_FAIL_SAN,cap),'没能稳住·真假房东',{noBreak:1});
 return true;}
-// 当前是否处于 Day4 03:00 且抉择尚未解决（离开该时段会触发惩罚）
-function doorUnresolved(){return !!S&&S.day===4&&S.phaseIdx===2&&!S.fakeDoorResisted&&!S.flags.doorFailed;}
+// 当前是否处于 Day4 03:00 且抉择尚未解决（离开该时段会触发惩罚）；
+// 已经回应过门外声音的（dcAns/dcNaked/dcSilent）视为已处理，不再被拦、也不再吃重罚
+function doorUnresolved(){return !!S&&S.day===4&&S.phaseIdx===2&&!S.fakeDoorResisted&&!S.flags.doorFailed&&!S.flags.dcAns&&!S.flags.dcNaked&&!S.flags.dcSilent;}
 function doForceOpen(){
 if(!S||S.over)return;
 const pm=document.getElementById('peepholeModal');if(pm)pm.classList.add('hidden');
@@ -62,16 +72,16 @@ renderTop();renderChat();renderContract();
 if(PHASES[S.phaseIdx]===6){save();saveCheckpoint();} // 每日清晨自动存档+检查点副本：放在理智回复与界面刷新之后；检查点供结局后“回到当天清晨”的重试入口使用
 runPhaseHooks();}
 
-/* ---- 今日目标提示条：只给模糊方向，不剧透答案 ---- */
+/* ---- 今日目标提示条：分阶段指路。只给“下一步去哪/看什么”，不直接给完整答案 ---- */
 function goalText(){
 if(!S)return '';
 const n=S.clues.length;let t='';
-if(n>=5&&!S.evidenceSent)t='真相的碎片已经齐了，别让它烂在你手里——天亮之前想想该把它交给谁。';
-else if(S.day===1)t=has('紫光验钞笔')?'试试用特殊的光，照一照房间里的文字与角落。':'先熟悉这间屋子；夜深时，留意床边有没有遗落的东西。';
-else if(S.day===2)t='有些东西被人动过手脚。换一种光看看，也留意镜子与墙壁。';
-else if(S.day===3)t=S.boxOpened?'铁盒里的东西不该只有你知道，想想该让谁看见。':'衣柜深处似乎藏着什么，打开它的线索散落在房间与手机里。';
-else if(S.day===4)t='深夜门外的声音未必可信，对照手机里的消息再做决定。';
-else t='黎明将至。你做过的每一个准备，都会在天亮时被清算。';
+if(n>=5&&!S.evidenceSent)t=(S.boxOpened&&S.day>=4)?'证据攒齐了。打开手机，右下角有「发送证据给警方」的入口——黎明前一定要发出去。':'证据攒得差不多了。留意手机里能把它们发出去的入口——天亮之前。';
+else if(S.day===1)t=has('紫光验钞笔')?'右上角亮起了 [切换紫光灯 (UV)]——开着它，去照【书桌/守则】【浴室镜】【墙壁】。':'先熟悉这间屋子。夜深（00:00）之后，摸一摸床底——地图上的红点在提醒你。';
+else if(S.day===2)t=has('紫光验钞笔')?'合同被人动过手脚。开紫光去书桌照一照《入住须知》，再照照镜子背面和墙壁。':'那支笔被人重新粘回了床板缝，先去床底把它拿回来——再开紫光照守则。';
+else if(S.day===3)t=S.boxOpened?'铁盒里的东西不该只有你知道，想想该让谁看见。':'衣柜深处的铁盒是四位数字锁。前两位在镜子背面，后两位是前任出事的日子——手机里有人提起过。';
+else if(S.day===4)t='深夜门外的声音未必可信，对照手机里真房东的消息再做决定；手里若有那张退租单，就贴着门缝念出来。';
+else t='黎明将至。如果证据还没发出去，打开手机——天亮后就晚了。';
 return t+'（线索 '+n+'/5）';}
 function renderGoal(){
 const el=document.getElementById('goalText');
@@ -120,7 +130,7 @@ return out.length?'<div class="mt-3 border-t border-neutral-800 pt-3">'+out.join
 /* 结算优先级链（自上而下，先命中者生效）：
  * 理智归零/开门→1；真相线(线索5+钥匙+证据，Day4抉择成功，且未按血指印)：契约原件未焚毁+邻居信任→11，否则→4；
  * 焚毁(未签约)→10；签约（收下工牌且胆识过人可替代中介盟友）→9；签约→8；邻居（敲墙暗号可放宽理智门槛）→6；
- * 沉迷镜中（gaze≥3 且理智≤50；letHeIn 计 1 分）→7；低理智无钥匙→5；
+ * 沉迷镜中（gaze≥3 且理智≤50 或本周最低≤50）→7；低理智无钥匙→5；
  * 有钥匙低理智→12；有钥匙→3；其余→2（尾声按 flags 追加）。
  * 4/11 的判定条件保持不变；新增分支只消费 scenes/story/explore/data 已写入的 flags */
 function settle(){
@@ -129,6 +139,7 @@ if(S.sanity<=0)return ending(1,{reason:'sanity'});
 doorFailPenalty(); // 兜底：读档/调试跳过Day4时仍检查
 if(S.over)return;
 const hasKey=has('黄铜备用钥匙');
+const minSan=(S.flags&&S.flags.minSan!=null)?S.flags.minSan:S.sanity; // 本周最低理智：低理智线(5/7/12)判定依据
 // Day4 抉择失败（doorFailed 且未反锁）时，不得进入真结局4 / 完美结局11，降级到下方较差结局
 const doorOk=!!S.fakeDoorResisted&&!S.flags.doorFailed;
 // 签约线（已按血指印）不得进入真结局：只能落到 8/9
@@ -143,10 +154,10 @@ if(S.flags.signed===true)return ending(8);
 if(S.flags.neighborTrust===true&&!S.evidenceSent&&(S.sanity>=40||(S.flags.wallKnock&&S.sanity>=25)))return ending(6);
 // 镜中侵蚀：来源=2-0/3-0/5-0/ag_mirror/Day5照做守则2条；老何进屋对镜鞠躬(letHeIn)也算一分
 const gaze=(S.flags.mirrorGaze||0)+(S.flags.letHeIn?1:0);
-if(gaze>=3&&S.sanity<=50)return ending(7);
+if(gaze>=3&&(S.sanity<=50||minSan<=50))return ending(7);
 // （原“已发证据+线索齐+无钥匙→5”是死分支：sendEvidence 要求持有钥匙，已删除）
-if(S.sanity<=20&&!hasKey)return ending(5);
-if(hasKey&&S.sanity<=30)return ending(12);
+if(minSan<=20&&!hasKey)return ending(5);
+if(hasKey&&minSan<=30)return ending(12);
 if(hasKey)return ending(3);
 return ending(2);
 }
