@@ -12,7 +12,7 @@ window.G=window.G||{};
 const API='https://room404-api.vercel.app/api/lb';
 const LS_KEY='room404_lb_local';
 const DIFF_NAMES={easy:'轻松',normal:'普通',hard:'困难',nightmare:'噩梦'};
-const TOPN=5;
+const TOPN=10;
 /* 防污染门槛：一局真实通关至少跨过第 2 夜、耗时 ≥ 60 秒。
  * 秒退 / 探针直调 ending() 的假成绩不写本机记录、也不提交后端。 */
 const MIN_MS=60000, MIN_DAY=2;
@@ -32,7 +32,7 @@ function fmtMs(ms){
 }
 function playerName(){try{const p=(window.G&&G.Player&&G.Player.current)?G.Player.current():null;return p&&p.name?p.name:'';}catch(e){return '';}}
 function isAutoName(n){return !n||/^玩家\d+$/.test(n);}
-function localRecs(){try{const a=JSON.parse(lsGet(LS_KEY)||'[]');return Array.isArray(a)?a.filter(function(r){return r&&r.ending&&r.ms;}):[];}catch(e){return [];}}
+function localRecs(){try{const a=JSON.parse(lsGet(LS_KEY)||'[]');return Array.isArray(a)?a.filter(function(r){return r&&r.ending&&r.ms&&r.ms>=MIN_MS;}):[];}catch(e){return [];}}
 function pushLocal(r){const a=localRecs();a.push(r);try{lsSet(LS_KEY,JSON.stringify(a.slice(-500)));}catch(e){}}
 
 let cache=null,cacheAt=0,offline=false;
@@ -43,6 +43,7 @@ function merge(){
   const seen={},out=[];
   for(let i=0;i<all.length;i++){
     const r=all[i];if(!r||!r.ending||!r.ms)continue;
+    if(r.ms<MIN_MS)continue;                 // 秒退/探针假成绩（后端已清，本机残留也挡掉）
     const k=r.name+'|'+r.ending+'|'+r.ms; // 不含 at：本机记录与服务端记录的 at 不同，会被误判成两条
     if(seen[k])continue;seen[k]=1;out.push(r);
   }
