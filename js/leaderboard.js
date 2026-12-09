@@ -13,6 +13,9 @@ const API='https://room404-api.vercel.app/api/lb';
 const LS_KEY='room404_lb_local';
 const DIFF_NAMES={easy:'轻松',normal:'普通',hard:'困难',nightmare:'噩梦'};
 const TOPN=5;
+/* 防污染门槛：一局真实通关至少跨过第 2 夜、耗时 ≥ 60 秒。
+ * 秒退 / 探针直调 ending() 的假成绩不写本机记录、也不提交后端。 */
+const MIN_MS=60000, MIN_DAY=2;
 
 function lsGet(k){try{return localStorage.getItem(k);}catch(e){return null;}}
 function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
@@ -77,6 +80,9 @@ function onEnding(n,opts){
     const st=(window.S&&window.S.startedAt)?window.S.startedAt:0;
     if(!st)return;                    // 老存档没有起始时间 → 不上榜
     const ms=Math.max(1000,Date.now()-st);
+    if(ms<MIN_MS)return;                      // 用时过短 → 不是通关
+    const day=(window.S&&window.S.day)||0;
+    if(day<MIN_DAY)return;                    // 没跨过第 2 夜 → 不是通关
     const rec={name:nm,ending:n,ms:ms,diff:(window.S&&window.S.diff)||'normal',at:Date.now()};
     pushLocal(rec);
     submit(rec);
