@@ -22,15 +22,17 @@ const CONTACTS=['landlord','agent','delivery','neighbor','diary'];
  * 背景：低理智演出原本全部写死在固定数值上（渗红角 <50、心跳 <40、低语乱码 <40、
  *       镜中脸扭曲 <40、深夜脚步 <50、跳脸/抖动/故障字 <30），而 normal 难度真实通关的
  *       理智谷底只有 57 —— 最吓人的那几层画面在 normal/hard 档一次都不会出现。
- * 规则：easy 最晚触发（几乎看不到），nightmare 最早触发。
+ * 规则：阈值 =「理智低于多少时演出开始出现」；数值越高 = 越早出现 = 越吓人。
+ *   easy 最晚（几乎看不到这些画面）→ nightmare 最早（整周都泡在里面）。
+ * 各档真实理智谷底：easy≈96 / normal≈60 / hard≈43 / nightmare≈37。
  *   red 渗血红角 / beat 心跳加速 / garble 低语乱码·疯语 / face 镜中脸扭曲
  *   shock 抖动+故障字 / foot 深夜脚步 / jump 跳脸
  */
 const SAN_T={
-easy:     {red:70,beat:60,garble:60,face:60,shock:50,foot:70,jump:50},
+easy:     {red:45,beat:35,garble:35,face:35,shock:25,foot:45,jump:25},
 normal:   {red:64,beat:54,garble:54,face:54,shock:44,foot:64,jump:44},
-hard:     {red:56,beat:46,garble:46,face:46,shock:36,foot:56,jump:36},
-nightmare:{red:48,beat:38,garble:38,face:38,shock:28,foot:48,jump:28}};
+hard:     {red:72,beat:62,garble:62,face:62,shock:52,foot:72,jump:52},
+nightmare:{red:80,beat:70,garble:70,face:70,shock:60,foot:80,jump:60}};
 function sanT(){try{var d=(window.S&&window.S.diff)||'normal';return SAN_T[d]||SAN_T.normal;}catch(e){return SAN_T.normal;}}
 G.SAN_T=SAN_T;
 function newState(){return {version:SAVE_VERSION,day:1,phaseIdx:0,ap:3,sanity:100,diff:'normal',inv:[],uvOn:false,clues:[],boxOpened:false,evidenceSent:false,doorOpened3am:false,fakeDoorResisted:false,lockFails:0,contact:'landlord',examined:{},flags:{},chat:{landlord:0,agent:0,delivery:0,neighbor:0},dials:[0,0,0,0],over:false,startedAt:0};}

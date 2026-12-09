@@ -338,8 +338,9 @@ if(n===0&&ph===3&&sanity()<sT().foot)laterCtx(function(){snd('footsteps',4);},90
 if(s.day>=4&&sanity()<sT().jump&&Math.random()<0.35*PF.jump)laterCtx(function(){jump();},3200);
 /* 高难度：深夜追加一次高强度演出链 */
 if(PF.aggro>=1&&ph===3&&Math.random()<0.18*PF.aggro){laterCtx(function(){jump();},2600);laterCtx(function(){blackout(520);},3500);laterCtx(function(){shakeScreen();},4400);}
-/* 最后一夜（Day5 00:00 / 03:00）：不管你还剩多少理智，这一夜都不给你安全感。
+/* 最后一夜（Day5 21:00 起，00:00 / 03:00 加重）：不管你还剩多少理智，这一夜都不给你安全感。
  * 纯演出层，不扣理智、不改结算——只负责把最后一夜压成真正的「最后一夜」。 */
+if(s.day===5&&ph===21){later(function(){snd('lowRumble');},300);laterCtx(function(){snd('footsteps',2);},2600);safe(function(){if(typeof G.log==='function')G.log('<span class="blood">第五个夜晚。你数着门外的脚步，一共七下。</span>');},'finalNightStart.log');}
 if(s.day===5&&(ph===0||ph===3)){
 later(function(){snd('lowRumble');},300);
 laterCtx(function(){snd('footsteps',3);},2200);
