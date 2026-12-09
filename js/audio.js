@@ -106,6 +106,11 @@ if(Math.random()<0.35)playSample(Math.random()<0.5?'dripA':'dripB',0.18+0.12*k,0
 /* beep：6~8ms 起音包络，避免点击爆音 */
 function beep(f,d,type='sine',v=0.15,pan){
 if(!AC)return;
+// 参数兜底：频率/时长/音量一旦是 NaN 或 Infinity，写进 AudioParam 会抛
+// "The provided float value is non-finite"，并中断整条音效链（真浏览器实测过）。
+if(!isFinite(f)||f<=0)f=440;
+if(!isFinite(d)||d<=0)d=0.1;
+if(!isFinite(v)||v<0)v=0;
 if(AC.state==='suspended'){try{AC.resume();}catch(e){}}
 try{
 const t0=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();
