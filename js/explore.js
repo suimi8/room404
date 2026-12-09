@@ -263,7 +263,7 @@ const k='look_'+where+'_'+S.day;const n=S.flags[k]||0;S.flags[k]=n+1;
 const e=arr[Math.min(n,arr.length-1)];if(!e)return;
 sceneAppend('<div class="mt-2 pt-2 border-t border-neutral-800">'+e.t+'</div>');
 if(e.flag)S.flags[e.flag]=true;
-if(e.san&&n%2===0)modSan(Math.max(e.san,-1),'异样');}
+if(e.san)modSan(Math.max(e.san,-1),'异样');}
 // 前任遗留档案：对应热点、天数够、未收集则必得
 function collectNote(where){
 const C=CT();if(!C||!C.notes)return;

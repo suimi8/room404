@@ -7,7 +7,14 @@ if(!S||S.over)return;
 d=Math.round(d)||0;if(!d)return;
 const hit=d; // 原始伤害量级：难度倍率只放大数值，不改变「这一击有多重」
 // 难度倍率：扣减放大、回复缩小（老存档无 diff 字段按普通处理）
-const DF={easy:[0.7,1.2],normal:[1,1],hard:[1.5,0.9],nightmare:[1.6,0.9]}[S.diff||'normal']||[1,1];
+// 曲线依据（tools/difficulty_balance.mjs + tools/difficulty_tune.mjs 实测，bot=最优路线）：
+//   easy     0.70/1.20 → 本周最低理智 78（宽裕，适合第一次玩）
+//   normal   1.00/1.00 → 70（尚有余量）
+//   hard     1.25/1.05 → 26（会被逼到崩溃边缘，但仍能爬回来）
+//   nightmare1.30/1.10 → 15（贴着地板走，随时可能塌）
+// 原值 hard 1.50/0.90、nightmare 1.60/0.90 会让最优路线也一路贴地到 1 点，
+// 理智变成一条只会往下走的曲线，低理智线结局(5/7/12)与高恐演出都失去意义。
+const DF={easy:[0.7,1.2],normal:[1,1],hard:[1.25,1.05],nightmare:[1.30,1.10]}[S.diff||'normal']||[1,1];
 d=d<0?-Math.max(1,Math.round(-d*DF[0])):Math.max(1,Math.round(d*DF[1]));
 if(!S.flags)S.flags={};
 const before=S.sanity;
