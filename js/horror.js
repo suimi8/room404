@@ -186,6 +186,7 @@ var t=now();if(t-lastWeak<10000)return false;lastWeak=t;
 var it=pick(WEAK);
 snd(it[0],it[1]);
 textFx(it[2],2800,false);
+/* 事件配音统一在 trigger() 里播放，这里不重复（weak() 没有事件对象 e，引用它会抛错） */
 safe(function(){if(typeof G.log==='function')G.log('<span class="blood">'+it[2]+'</span>');},'weak.log');
 if(opt&&opt.san===true)safe(function(){if(typeof G.modSan==='function')G.modSan(-1,'异象');},'weak.san');
 return true;}
@@ -237,6 +238,23 @@ var OPEN_FALLBACK={id:'hz_open_fallback',text:'窗外很远的地方，有人敲
 function applyEffect(s,e){
 if(!e||!e.effect)return;
 if(e.effect==='lockAP'){s.apPenalty=Math.min(2,(s.apPenalty||0)+1);}}
+/* 事件配音：把现成的固定台词绑到最该响的那一刻。
+ * events.js 的 105 条随机恐怖事件此前全靠音效与文字撑气氛，却几乎不开口——
+ * 玩家看见「门外有两个房东的声音」，却听不见任何人在说话。
+ * 这里给其中最关键的 11 条接上 assets/voice/ 里已有的固定配音（不新增素材，只接线）。 */
+var EVT_VOICE={
+door_knob:'door_01',        /* 门把手被试探 —— 「查水表。开一下门。」 */
+mimic_voice:'door_03',      /* 门外学你说话 —— 「你睡了吗？我知道你醒着。」 */
+landlord_double:'door_02',  /* 两个「房东」同时开口 —— 「快开门，是我，房东。」 */
+obey_door:'door_04',        /* 照做假规则的回响 —— 「多亏你按我说的做了。」 */
+wall_help:'laohe_03',       /* 敲墙暗号 —— 「你要是需要有人带你走另一条路，敲墙三下。」 */
+neighbor_gone:'laohe_04',   /* 对门一整夜没声 —— 「我是第一个。三十年了，门不认我。」 */
+ab_eighth:'ghost_01',       /* 「第八个……是你。」 —— 「其实我就在你脚下的那一层。」 */
+one_more:'agent_03',        /* 「还差一个。」 —— 「听话的租客，我们最疼了。」 */
+sign_pressure:'agent_01',   /* 中介催你按指印 —— 「签这里就行，别看了，都是格式条款。」 */
+mirror_wait:'mirror_01',    /* 镜子先照你 —— 「快走。」 */
+mirror_broken_smile:'mirror_02' /* 碎镜里的笑脸 —— 「谢谢。那你，替我。」 */
+};
 function trigger(e){
 var s=st();if(!s||s.over)return;
 if(!s.flags)s.flags={};
@@ -248,6 +266,8 @@ if(e.kind==='abrupt'){s.flags.abruptCount=(+s.flags.abruptCount||0)+1;}
 if(e.seed){s.flags['seed_'+e.seed]=true;s.flags['seed_'+e.seed+'_day']=s.day;}
 safe(function(){if(typeof G.log==='function')G.log(e.kind==='abrupt'?'<span class="blood">'+e.text+'</span>':e.text);},'trigger.log');
 textFx(e.text,e.kind==='abrupt'?2400:5200,e.kind==='abrupt');
+var vid=EVT_VOICE[e.id];
+if(vid)try{if(typeof G.voice==='function')setTimeout(function(){try{G.voice(vid,0.9);}catch(e){}},350);}catch(e){}
 runFx(e.fx,e);
 applyEffect(s,e);
 /* 以 events.js 数据为准：正负均视为扣减，仅设宽松安全下限 -5 */
@@ -363,7 +383,7 @@ scheduleIdle();
 var Horror={
 init:init,onPhase:onPhase,onExplore:onExplore,onQuiet:onQuiet,refresh:scheduleIdle,
 jump:jump,whisper:whisper,flash:flash,blackout:blackout,shakeScreen:shakeScreen,mirrorFace:mirrorFace,phoneBuzz:phoneBuzz,
-weak:weak,reset:reset,stop:clearAll};
+weak:weak,reset:reset,stop:clearAll,trigger:trigger};
 Object.defineProperty(Horror,'enabled',{enumerable:true,configurable:true,
 get:function(){return enabledFlag;},
 set:function(v){enabledFlag=!!v;safe(function(){localStorage.setItem(KEY,enabledFlag?'1':'0');},'enabled.store');
