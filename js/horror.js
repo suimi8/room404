@@ -23,6 +23,9 @@ function doc(){return typeof document!=='undefined'?document:null;}
 function st(){return safe(function(){return G.S||null;},'st');}
 function over(){var s=st();return !!(s&&s.over);}
 function sanity(){var s=st();return s&&typeof s.sanity==='number'?s.sanity:100;}
+/* 理智阈值（按难度分档，见 js/state.js 的 SAN_T）：越难的档位越早触发这些演出。 */
+var SAN_T_DEF={red:50,beat:40,garble:40,face:40,shock:30,foot:50,jump:30};
+function sT(){try{return (typeof sanT==='function')?sanT():SAN_T_DEF;}catch(e){return SAN_T_DEF;}}
 function curPhase(){var s=st();if(!s)return 21;var P=G.PHASES||[21,0,3,6];return P[s.phaseIdx];}
 function isOn(){return enabledFlag;}
 /* ---- 难度档演出配置（easy/normal/hard/nightmare）----
@@ -136,9 +139,9 @@ later(function(){e.classList.add('on');},500,true);later(function(){e.classList.
 function textFx(t,ms,bad){
 if(!isOn()||!layer)return;
 var txt=stripTags(t);if(!txt)return;
-var lo=sanity()<40||bad;
+var lo=sanity()<sT().garble||bad;
 var e=el('hz-text'+(lo?' garble':''));if(!e)return;
-e.textContent=lo?garble(txt,sanity()<25?0.12:0.05):txt;
+e.textContent=lo?garble(txt,sanity()<sT().shock?0.12:0.05):txt;
 later(function(){e.classList.add('on');},20,true);
 later(function(){e.classList.remove('on');},ms||4200,true);drop(e,(ms||4200)+1200);}
 
@@ -152,7 +155,7 @@ function blackout(ms){if(!isOn())return;blackoutFx(ms);snd('heartbeat',1.6);}
 function shakeScreen(){if(!isOn())return;shakeFx();snd('lowRumble');}
 function mirrorFace(){
 if(!isOn())return;
-faceFx('face',sanity()<40,900);tearFx();snd('waterDrip');}
+faceFx('face',sanity()<sT().face,900);tearFx();snd('waterDrip');}
 function phoneBuzz(){
 var d=doc();if(!isOn())return;
 snd('phoneRing');snd('buzz');
@@ -208,7 +211,7 @@ case 'breath':snd('breathSound');edgeFx(2200);break;
 case 'phone':phoneBuzz();break;
 case 'lights':torchFx(Math.random()<0.4&&(p===0||p===3));blackoutFx(380);snd('waterDrip');break;
 default:break;}
-var AG=dfp().aggro;if(AG>=1&&Math.random()<0.2*AG){edgeFx(1400);if(AG>=2)tearFx();}if(sanity()<35)snd('heartbeat',1.5);}
+var AG=dfp().aggro;if(AG>=1&&Math.random()<0.2*AG){edgeFx(1400);if(AG>=2)tearFx();}if(sanity()<sT().beat)snd('heartbeat',1.5);}
 
 /* ---- 事件抽取 ---- */
 function flg(k){var s=st();return !!(s&&s.flags&&s.flags[k]);}
@@ -331,10 +334,21 @@ var e=c[wpick(c)];
 c.splice(c.indexOf(e),1);
 /* 同一时段最多抽一条突发惊吓，避免两条同时触发突破整局2次上限 */
 if(e.kind==='abrupt')c=c.filter(function(x){return x.kind!=='abrupt';});}
-if(n===0&&ph===3&&sanity()<50)laterCtx(function(){snd('footsteps',4);},900);
-if(s.day>=4&&sanity()<30&&Math.random()<0.35*PF.jump)laterCtx(function(){jump();},3200);
+if(n===0&&ph===3&&sanity()<sT().foot)laterCtx(function(){snd('footsteps',4);},900);
+if(s.day>=4&&sanity()<sT().jump&&Math.random()<0.35*PF.jump)laterCtx(function(){jump();},3200);
 /* 高难度：深夜追加一次高强度演出链 */
 if(PF.aggro>=1&&ph===3&&Math.random()<0.18*PF.aggro){laterCtx(function(){jump();},2600);laterCtx(function(){blackout(520);},3500);laterCtx(function(){shakeScreen();},4400);}
+/* 最后一夜（Day5 00:00 / 03:00）：不管你还剩多少理智，这一夜都不给你安全感。
+ * 纯演出层，不扣理智、不改结算——只负责把最后一夜压成真正的「最后一夜」。 */
+if(s.day===5&&(ph===0||ph===3)){
+later(function(){snd('lowRumble');},300);
+laterCtx(function(){snd('footsteps',3);},2200);
+laterCtx(function(){snd('breathSound');},4200);
+laterCtx(function(){snd('heartbeat',1.5);},6200);
+laterCtx(function(){textFx(pick(['……还差一个。','别回头。','你听见了吧。','404。']),4200,true);},8200);
+if(ph===3&&Math.random()<0.5)laterCtx(function(){jump();},10500);
+safe(function(){if(typeof G.log==='function')G.log('<span class="blood">这是最后一夜。整栋楼都在听你的呼吸。</span>');},'finalNight.log');
+}
 }catch(e){fail('onPhase',e);}}
 
 var EXPLORE={
@@ -378,8 +392,8 @@ if(r<0.22)snd('waterDrip');
 else if(r<0.42)snd('footsteps',3);
 else if(r<0.60)snd('breathSound');
 else if(r<0.74)snd('doorCreak');
-else if(r<0.86){snd('whisperSound');if(sa<50)textFx(pick(['……还差一个。','别回头。','你听见了吧。','404。']),3600,true);}
-else if(sa<45)torchFx(Math.random()<0.25);
+else if(r<0.86){snd('whisperSound');if(sa<sT().garble)textFx(pick(['……还差一个。','别回头。','你听见了吧。','404。']),3600,true);}
+else if(sa<sT().shock)torchFx(Math.random()<0.25);
 else snd('lowRumble');
 }catch(e){fail('onQuiet',e);}}
 

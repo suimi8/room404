@@ -68,7 +68,8 @@ const $=id=>document.getElementById(id);
 const st=$('stSan'),b=$('sanBar'),v=$('sanVignette'),sc=$('sceneText');
 if(st)st.textContent=S.sanity;
 if(b){b.style.width=S.sanity+'%';b.className='h-full '+(S.sanity>60?'bg-green-500':S.sanity>30?'bg-yellow-500':'bg-red-600');}
-if(v){v.style.opacity=S.sanity<50?((50-S.sanity)/50*0.9+0.1):0;v.className='pointer-events-none absolute inset-0 z-10 transition '+(S.sanity<50?'vignette-red':'');}
-document.body.classList.toggle('shake',S.sanity<30&&S.sanity>0);
-if(sc)sc.classList.toggle('glitch',S.sanity<30);}
+const ST=(typeof sanT==='function')?sanT():{red:50,shock:30}; // 分档阈值：见 js/state.js 的 SAN_T
+if(v){v.style.opacity=S.sanity<ST.red?((ST.red-S.sanity)/ST.red*0.9+0.1):0;v.className='pointer-events-none absolute inset-0 z-10 transition '+(S.sanity<ST.red?'vignette-red':'');}
+document.body.classList.toggle('shake',S.sanity<ST.shock&&S.sanity>0);
+if(sc)sc.classList.toggle('glitch',S.sanity<ST.shock);}
 Object.assign(G,{modSan,renderSan});

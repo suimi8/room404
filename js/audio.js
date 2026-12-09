@@ -155,14 +155,14 @@ o.connect(g);const p=panNode(pan);g.connect(p||out());o.start(t0);o.stop(t0+0.4)
 function heartbeat(s){s=(typeof s==='number'&&s>0)?s:1;const v=Math.min(0.9,0.5*s);beep(55,0.18,'sine',v);setTimeout(()=>beep(50,0.22,'sine',v),280);if(s>1){setTimeout(()=>tn(42,0.3,'sine',Math.min(0.7,0.3*s),0,30),20);setTimeout(()=>tn(38,0.35,'sine',Math.min(0.7,0.28*s),0,28),300);}}
 function scare(){if(!AC)return;playSample(Math.random()<0.5?'scream':'flute',0.22,0.9+Math.random()*0.2,0,0,2.5);beep(200,0.6,'sawtooth',0.4);beep(60,0.8,'square',0.3);knock();}
 /* 心率：理智<40 起跳，间隔 1600ms（san=40）线性加速到 700ms（san=0）；用 setTimeout 链以便每拍重算 */
-function heartMs(){const s=curS();const san=(s&&typeof s.sanity==='number')?s.sanity:100;const k=Math.min(1,Math.max(0,(40-san)/40));return Math.round(1600-900*k);}
+function heartMs(){const s=curS();const san=(s&&typeof s.sanity==='number')?s.sanity:100;const T=(typeof sanT==='function')?sanT():{beat:40};const k=Math.min(1,Math.max(0,(T.beat-san)/T.beat));return Math.round(1600-900*k);}
 function setPulse(on,ms){
 try{const b=document.body;if(!b)return;b.classList.toggle('san-pulse',!!on);if(on)b.style.setProperty('--heart-ms',ms+'ms');else b.style.removeProperty('--heart-ms');}catch(e){}}
 function startHeart(){
 stopHeart();
 const tick=()=>{
 const s=curS();
-if(s&&!s.over&&typeof s.sanity==='number'&&s.sanity<40){const ms=heartMs();setPulse(true,ms);heartbeat();heartTimer=setTimeout(tick,ms);}
+const BT=(typeof sanT==='function')?sanT().beat:40;if(s&&!s.over&&typeof s.sanity==='number'&&s.sanity<BT){const ms=heartMs();setPulse(true,ms);heartbeat();heartTimer=setTimeout(tick,ms);}
 else{setPulse(false);heartTimer=setTimeout(tick,1000);}
 };
 heartTimer=setTimeout(tick,1000);}

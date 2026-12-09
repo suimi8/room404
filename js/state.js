@@ -18,6 +18,21 @@ const SAVE_VERSION=2;
 const LOG_MAX=100;
 const DIFFS=['easy','normal','hard','nightmare'];
 const CONTACTS=['landlord','agent','delivery','neighbor','diary'];
+/* ---- 理智阈值分档（恐性演出按难度提前/推后）----
+ * 背景：低理智演出原本全部写死在固定数值上（渗红角 <50、心跳 <40、低语乱码 <40、
+ *       镜中脸扭曲 <40、深夜脚步 <50、跳脸/抖动/故障字 <30），而 normal 难度真实通关的
+ *       理智谷底只有 57 —— 最吓人的那几层画面在 normal/hard 档一次都不会出现。
+ * 规则：easy 最晚触发（几乎看不到），nightmare 最早触发。
+ *   red 渗血红角 / beat 心跳加速 / garble 低语乱码·疯语 / face 镜中脸扭曲
+ *   shock 抖动+故障字 / foot 深夜脚步 / jump 跳脸
+ */
+const SAN_T={
+easy:     {red:70,beat:60,garble:60,face:60,shock:50,foot:70,jump:50},
+normal:   {red:64,beat:54,garble:54,face:54,shock:44,foot:64,jump:44},
+hard:     {red:56,beat:46,garble:46,face:46,shock:36,foot:56,jump:36},
+nightmare:{red:48,beat:38,garble:38,face:38,shock:28,foot:48,jump:28}};
+function sanT(){try{var d=(window.S&&window.S.diff)||'normal';return SAN_T[d]||SAN_T.normal;}catch(e){return SAN_T.normal;}}
+G.SAN_T=SAN_T;
 function newState(){return {version:SAVE_VERSION,day:1,phaseIdx:0,ap:3,sanity:100,diff:'normal',inv:[],uvOn:false,clues:[],boxOpened:false,evidenceSent:false,doorOpened3am:false,fakeDoorResisted:false,lockFails:0,contact:'landlord',examined:{},flags:{},chat:{landlord:0,agent:0,delivery:0,neighbor:0},dials:[0,0,0,0],over:false,startedAt:0};}
 function clampInt(v,lo,hi,def){v=Math.round(Number(v));if(!isFinite(v))return def;return Math.max(lo,Math.min(hi,v));}
 function isObj(o){return !!o&&typeof o==='object'&&!Array.isArray(o);}
