@@ -71,6 +71,21 @@ document.getElementById('warnYes').onclick=()=>{close();cb();};}
 function playerHasName(){try{const p=(window.G&&G.Player&&G.Player.current)?G.Player.current():null;return !!(p&&p.name&&!/^玩家\d+$/.test(p.name));}catch(e){return false;}}
 function requirePlayerName(){
 if(playerHasName())return true;
+/* 自动改名：输入框里已经填了昵称 → 直接给当前档案改名（同一个 id，进度不动），不用另建档案 */
+try{
+var P0=(window.G&&G.Player)?G.Player:null;
+var cur0=null;
+if(P0!==null){if(typeof P0.current==='function'){cur0=P0.current();}}
+var inp0=document.getElementById('playerName');
+var typed0=inp0?String(inp0.value||'').trim():'';
+if(cur0!==null){
+if(typed0!==''){
+if(typeof P0.rename==='function'){
+P0.rename(cur0.id,typed0);
+inp0.value='';
+try{if(window.G){if(typeof G.paintPlayers==='function')G.paintPlayers();}}catch(e){}
+return true;}}}
+}catch(e){console.error('auto rename failed',e);}
 const nm=document.getElementById('playerName');
 if(nm){nm.focus();nm.classList.add('border-red-500');nm.classList.remove('border-neutral-700');}
 toast('请先在上方「玩家档案」填昵称并点「新建」——排行榜要记的就是这个名字');
@@ -176,6 +191,15 @@ var c=P.current();if(!c)return;
 gameConfirm('删除玩家 <b>'+esc(c.name)+'</b>？<br>该玩家的存档、检查点与结局图鉴会被<b class="blood">永久删除</b>，无法找回。',function(){
 P.remove(c.id);P.ensure();paint();toast('已删除该玩家');
 },{yes:'永久删除',no:'取消'});
+};
+/* 改名当前玩家：排行榜记的就是这个名字；只改昵称，进度不动 */
+var rnm=document.getElementById('btnPlayerRename');
+if(rnm)rnm.onclick=function(){
+var c=P.current();
+if(!c){toast('先新建一个玩家档案');return;}
+var v=String(nm.value||'').trim();
+if(!v){toast('请先在输入框里填新昵称');nm.focus();return;}
+P.rename(c.id,v);nm.value='';paint();toast('已改名为 '+v);
 };
 var back=document.getElementById('btnTitle');
 if(back)back.addEventListener('click',function(){setTimeout(paint,60);});

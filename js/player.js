@@ -39,12 +39,20 @@ a.push(p);put(a);lsSet(CUR_KEY,p.id);migrateLegacy();return p;
 }
 function ensure(){let c=current();if(!c)c=create('');else migrateLegacy();return c;}
 function select(id){const a=list();for(let i=0;i<a.length;i++)if(a[i].id===id){lsSet(CUR_KEY,id);migrateLegacy();return true;}return false;}
+/* 改名：只改昵称，存档 / 检查点 / 图鉴都跟着同一个 id，进度不受影响。 */
+function rename(id,name){
+const nm=String(name||'').trim().slice(0,12);
+if(!nm)return null;
+const a=list();
+const p=a.find(function(x){return x.id===id;});
+if(!p)return null;
+p.name=nm;p.auto=false;put(a);return p;}
 function remove(id){
 put(list().filter(p=>p.id!==id));
 for(let i=0;i<BASE_KEYS.length;i++)lsDel('room404_'+BASE_KEYS[i]+'_'+id);
 if(!current()){const a=list();if(a.length)lsSet(CUR_KEY,a[0].id);}
 }
 function key(base){const c=ensure();return 'room404_'+base+'_'+(c?c.id:'default');}
-G.Player={list:list,current:current,ensure:ensure,create:create,select:select,remove:remove,key:key,
+G.Player={list:list,current:current,ensure:ensure,create:create,select:select,remove:remove,rename:rename,key:key,
 id:function(){return ensure().id;}};
 })();
