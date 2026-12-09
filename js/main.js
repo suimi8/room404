@@ -67,18 +67,28 @@ paintSnd();m.style.display='flex';
 snd.onclick=()=>{try{initAudio();let mu=false;try{mu=!!(G.isMuted&&G.isMuted());}catch(e){}if(G.setMute)G.setMute(!mu);}catch(e){console.error(e);}paintSnd();};
 document.getElementById('warnNo').onclick=()=>{close();};
 document.getElementById('warnYes').onclick=()=>{close();cb();};}
-document.getElementById('btnNew').onclick=()=>{warnFirst(()=>{initAudio();document.getElementById('rulesModal').classList.remove('hidden');});};
+/* 昵称是排行榜的刚需：默认的「玩家N」不算名字，没有自定义昵称就不开局。 */
+function playerHasName(){try{const p=(window.G&&G.Player&&G.Player.current)?G.Player.current():null;return !!(p&&p.name&&!/^玩家\d+$/.test(p.name));}catch(e){return false;}}
+function requirePlayerName(){
+if(playerHasName())return true;
+const nm=document.getElementById('playerName');
+if(nm){nm.focus();nm.classList.add('border-red-500');nm.classList.remove('border-neutral-700');}
+toast('请先在上方「玩家档案」填昵称并点「新建」——排行榜要记的就是这个名字');
+return false;}
+
+document.getElementById('btnNew').onclick=()=>{if(!requirePlayerName())return;warnFirst(()=>{initAudio();document.getElementById('rulesModal').classList.remove('hidden');});};
 document.querySelectorAll('.diffBtn').forEach(b=>b.onclick=()=>{
 const diff=b.dataset.diff;
 if(hasSave()){
 gameConfirm('已有一份存档。<br><b class="blood">开始新游戏会覆盖它，旧的进度将无法找回。</b><br>确定要重新签署合同吗？',()=>{hideModal('rulesModal');startNew(diff);},{yes:'覆盖并重新开始',no:'保留存档'});
 return;}
 hideModal('rulesModal');startNew(diff);});
-function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}S.dials=[0,0,0,0];dialPaint();enterGame();renderTop();renderChat();renderContract();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
+function startNew(diff){initAudio();S=newState();S.diff=diff||'normal';S.startedAt=Date.now();try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}S.dials=[0,0,0,0];dialPaint();enterGame();renderTop();renderChat();renderContract();scene(STORY['1-21'],true);log('📝 已签署《404室入住须知》，欢迎入住。');renderTop();renderChat();renderContract();save(true);saveCheckpoint();ding();
 const _go=()=>{try{G.Scene&&G.Scene.onPhase()}catch(e){console.error(e);}};
 try{if(G.Story)G.Story.prologue(_go);else _go();}catch(e){console.error('Story.prologue failed',e);_go();}}
 document.getElementById('btnLoad').onclick=()=>{
 if(!hasSave()){toast('没有存档，先签署合同吧。');return;}
+if(!requirePlayerName())return;
 warnFirst(doLoad);};
 function doLoad(){
 const s=load();
@@ -98,7 +108,7 @@ document.getElementById('btnHelp').onclick=()=>document.getElementById('helpBox'
 function retryFromCheckpoint(){
 const s=loadCheckpoint();
 if(!s){toast('没有可用的检查点。');return;}
-initAudio();S=s;try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}dialPaint();enterGame();
+s.startedAt=Date.now();initAudio();S=s;try{if(G.Horror&&G.Horror.refresh)G.Horror.refresh();}catch(e){console.error('Horror.refresh failed',e);}dialPaint();enterGame();
 scene(STORY[S.day+'-'+PHASES[S.phaseIdx]]||'时间退回了清晨…');
 renderTop();renderChat();renderContract();
 log('🌅 时间退回了 '+fmtT()+'。');

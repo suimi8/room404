@@ -113,6 +113,7 @@ var _ei={1:'door',5:'door',7:'mirror'}[n]||'dawn';
 var _eimg='<img src="assets/scene/special/ending_'+_ei+'.webp" alt="" onerror="this.style.display=\'none\'" class="w-full h-40 object-cover rounded mb-3 border border-neutral-800">';
 c.innerHTML=_eimg+E.html+endingEpilogues(n)+again;
 if(!opts.debug){try{G.Scene&&G.Scene.recordEnding(n);}catch(e){console.error('recordEnding failed',e);}}
+if(!opts.debug){try{G.Leaderboard&&G.Leaderboard.onEnding(n,opts);}catch(e){console.error('leaderboard submit failed',e);}}
 }
 /* 结局尾声：按 flags 追加叙事尾注（纯氛围文案，不含玩法/数值提示） */
 function endingEpilogues(n){

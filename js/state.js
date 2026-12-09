@@ -18,7 +18,7 @@ const SAVE_VERSION=2;
 const LOG_MAX=100;
 const DIFFS=['easy','normal','hard','nightmare'];
 const CONTACTS=['landlord','agent','delivery','neighbor','diary'];
-function newState(){return {version:SAVE_VERSION,day:1,phaseIdx:0,ap:3,sanity:100,diff:'normal',inv:[],uvOn:false,clues:[],boxOpened:false,evidenceSent:false,doorOpened3am:false,fakeDoorResisted:false,lockFails:0,contact:'landlord',examined:{},flags:{},chat:{landlord:0,agent:0,delivery:0,neighbor:0},dials:[0,0,0,0],over:false};}
+function newState(){return {version:SAVE_VERSION,day:1,phaseIdx:0,ap:3,sanity:100,diff:'normal',inv:[],uvOn:false,clues:[],boxOpened:false,evidenceSent:false,doorOpened3am:false,fakeDoorResisted:false,lockFails:0,contact:'landlord',examined:{},flags:{},chat:{landlord:0,agent:0,delivery:0,neighbor:0},dials:[0,0,0,0],over:false,startedAt:0};}
 function clampInt(v,lo,hi,def){v=Math.round(Number(v));if(!isFinite(v))return def;return Math.max(lo,Math.min(hi,v));}
 function isObj(o){return !!o&&typeof o==='object'&&!Array.isArray(o);}
 /* migrate：补全缺失字段、校验类型、钳制范围；旧存档（无 version）可直接读取 */
@@ -45,7 +45,7 @@ if(!Array.isArray(s.dials)||s.dials.length!==4)s.dials=[0,0,0,0];
 s.dials=s.dials.map(d=>clampInt(d,0,9,0));
 ['uvOn','boxOpened','evidenceSent','doorOpened3am','fakeDoorResisted'].forEach(k=>{s[k]=!!s[k];});
 s.over=false;
-s.version=SAVE_VERSION;
+s.version=SAVE_VERSION;if(!s.startedAt)s.startedAt=Date.now();
 return s;}
 /* save(silent)：silent 为真时不写日志（自动存档用）；未传参（如每日06:00）则显示日志 */
 function save(silent){
