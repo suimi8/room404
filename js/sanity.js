@@ -72,8 +72,13 @@ paintHall();
 const $=id=>document.getElementById(id);
 const st=$('stSan'),b=$('sanBar'),v=$('sanVignette'),sc=$('sceneText');
 if(st)st.textContent=S.sanity;
-if(b){b.style.width=S.sanity+'%';b.className='h-full '+(S.sanity>60?'bg-green-500':S.sanity>30?'bg-yellow-500':'bg-red-600');}
-const ST=(typeof sanT==='function')?sanT():{red:50,shock:30}; // 分档阈值：见 js/state.js 的 SAN_T
+const ST=(typeof sanT==='function')?sanT():{red:50,garble:50,shock:30}; // 分档阈值：见 js/state.js 的 SAN_T
+/* 理智条配色随难度分档（此前写死 60/30，等于简单难度和噩梦难度一样早变红）：
+ * 绿 = 还清醒（未触发任何低理智演出，阈值 garble）
+ * 黄 = 开始出现心跳/故障字/深夜脚步（阈值 garble）
+ * 红 = 画面抖动、故障字、突发惊吓已经上场（阈值 shock）
+ * easy 35/25、normal 54/44、hard 62/52、nightmare 70/60 —— 数字越大 = 越晚变红 = 越安静。 */
+if(b){b.style.width=S.sanity+'%';b.className='h-full '+(S.sanity>ST.garble?'bg-green-500':S.sanity>ST.shock?'bg-yellow-500':'bg-red-600');}
 if(v){v.style.opacity=S.sanity<ST.red?((ST.red-S.sanity)/ST.red*0.9+0.1):0;v.className='pointer-events-none absolute inset-0 z-10 transition '+(S.sanity<ST.red?'vignette-red':'');}
 document.body.classList.toggle('shake',S.sanity<ST.shock&&S.sanity>0);
 if(sc)sc.classList.toggle('glitch',S.sanity<ST.shock);}
