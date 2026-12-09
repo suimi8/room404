@@ -8,8 +8,9 @@ const DOOR_FAIL_SAN=-30;
 const ADV_GUARD_MS=700; // 防连点：700ms 内重复推进无效
 let _lastAdv=0;
 /* 每日理智回复量：随天数递减（Day5 约为 Day1 的一半），让后几天有真实的理智压力；
+ * 天亮只够「喘一口气」，不再是一夜满血复活——恐惧要能跨夜累积。
  * 难度倍率由 modSan 内按 S.diff 应用。t[0]=06:00 天亮回复、t[1]=21:00 入夜回复 */
-const DAY_GAIN={1:[25,10],2:[22,8],3:[19,7],4:[16,6],5:[13,5]};
+const DAY_GAIN={1:[18,7],2:[15,6],3:[12,5],4:[10,4],5:[8,3]};
 function dayGain(h){const t=DAY_GAIN[S.day]||DAY_GAIN[5];return h===6?t[0]:t[1];}
 function doorFailPenalty(){
 if(S.fakeDoorResisted||S.flags.doorFailed)return false;

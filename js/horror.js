@@ -284,8 +284,17 @@ if(vid)try{if(typeof G.voice==='function')setTimeout(function(){try{G.voice(vid,
 speakEvent(e.text,e.kind==='abrupt'?0.85:0.72,vid?1500:450);
 runFx(e.fx,e);
 applyEffect(s,e);
-/* 以 events.js 数据为准：正负均视为扣减，仅设宽松安全下限 -5 */
-var d=-Math.abs(Math.round(e.san)||0);if(d<-5)d=-5;
+/* 以 events.js 数据为准：正负均视为扣减；伤害按【时段】加权——越深的夜越疼。
+/* 以 events.js 数据为准：正负均视为扣减；伤害按【时段】加权——越深的夜越疼。
+ * 03:00 ×1.5 / 00:00 ×1.2 / 06:00 ×0.8 / 21:00 ×0.6。
+ * 上限 -7：事件永远不足以一击打死你——当场判死(结局 01-B) 只留给剧情里的重击。 */
+var rawEv=Math.round(e.san)||0;
+var d=0;
+if(rawEv){
+var phEv=curPhase();
+var fEv=(phEv===3?1.5:(phEv===0?1.2:(phEv===6?0.8:0.6)));
+d=-Math.min(7,Math.max(1,Math.round(rawEv*fEv)));
+}
 if(d)safe(function(){if(typeof G.modSan==='function')G.modSan(d,'异象');},'trigger.san');}
 
 function onPhase(){
@@ -351,7 +360,7 @@ var it=pick(arr);
 safe(function(){if(typeof G.log==='function')G.log('<span class="blood">'+it[0]+'</span>');},'explore.log');
 textFx(it[0],4200,false);
 runFx(it[1]);
-safe(function(){if(typeof G.modSan==='function')G.modSan(-1,'异象');},'explore.san');
+var exPh=curPhase();safe(function(){if(typeof G.modSan==='function')G.modSan(exPh===3?-2:-1,'异象');},'explore.san');
 }catch(e){fail('onExplore',e);}}
 
 function onQuiet(){
